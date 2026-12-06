@@ -1,0 +1,400 @@
+{
+  "protocol": {
+    "horizons": [
+      1,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "prefix_frames": 8,
+    "damping_tau_frames": 12.0,
+    "point_limit_per_scene": 512,
+    "moving_prefix_min_world_units_per_frame": 0.001
+  },
+  "macro_by_scene": {
+    "all": {
+      "1": {
+        "scenes": 2,
+        "events": 19973,
+        "tracks": 998,
+        "mean": {
+          "hold": 0.015978223836640836,
+          "constant_velocity": 0.009617194227164918,
+          "damped_velocity": 0.009607300880562079
+        }
+      },
+      "4": {
+        "scenes": 2,
+        "events": 4421,
+        "tracks": 901,
+        "mean": {
+          "hold": 0.0561055901383967,
+          "constant_velocity": 0.046802859707485725,
+          "damped_velocity": 0.04326134410658147
+        }
+      },
+      "8": {
+        "scenes": 2,
+        "events": 2035,
+        "tracks": 797,
+        "mean": {
+          "hold": 0.08706927395849406,
+          "constant_velocity": 0.0902900347647669,
+          "damped_velocity": 0.07458987479900601
+        }
+      },
+      "16": {
+        "scenes": 2,
+        "events": 1052,
+        "tracks": 597,
+        "mean": {
+          "hold": 0.1291638226082247,
+          "constant_velocity": 0.1919595849108321,
+          "damped_velocity": 0.12707716037652167
+        }
+      },
+      "32": {
+        "scenes": 2,
+        "events": 522,
+        "tracks": 398,
+        "mean": {
+          "hold": 0.14520926637453227,
+          "constant_velocity": 0.36986730977282617,
+          "damped_velocity": 0.16734126301419996
+        }
+      },
+      "64": {
+        "scenes": 2,
+        "events": 210,
+        "tracks": 184,
+        "mean": {
+          "hold": 0.13733851449713522,
+          "constant_velocity": 0.7728510942342506,
+          "damped_velocity": 0.18967287720086173
+        }
+      }
+    },
+    "moving_prefix": {
+      "1": {
+        "scenes": 2,
+        "events": 11878,
+        "tracks": 750,
+        "mean": {
+          "hold": 0.021281230022655473,
+          "constant_velocity": 0.012687646124480595,
+          "damped_velocity": 0.012671195683181776
+        }
+      },
+      "4": {
+        "scenes": 2,
+        "events": 2631,
+        "tracks": 673,
+        "mean": {
+          "hold": 0.07483262174660742,
+          "constant_velocity": 0.06206398011534142,
+          "damped_velocity": 0.05723656242365345
+        }
+      },
+      "8": {
+        "scenes": 2,
+        "events": 1219,
+        "tracks": 557,
+        "mean": {
+          "hold": 0.11665818573178165,
+          "constant_velocity": 0.1204312412134363,
+          "damped_velocity": 0.09926035835343144
+        }
+      },
+      "16": {
+        "scenes": 2,
+        "events": 684,
+        "tracks": 415,
+        "mean": {
+          "hold": 0.1750540248233053,
+          "constant_velocity": 0.25774253851685075,
+          "damped_velocity": 0.17040067182503413
+        }
+      },
+      "32": {
+        "scenes": 2,
+        "events": 343,
+        "tracks": 283,
+        "mean": {
+          "hold": 0.2091185476382123,
+          "constant_velocity": 0.5242070262536838,
+          "damped_velocity": 0.2367356408273265
+        }
+      },
+      "64": {
+        "scenes": 2,
+        "events": 109,
+        "tracks": 102,
+        "mean": {
+          "hold": 0.2395918162057802,
+          "constant_velocity": 1.4759107801892806,
+          "damped_velocity": 0.3420723885085746
+        }
+      }
+    }
+  },
+  "scenes": [
+    {
+      "scene": "r4_new_f",
+      "frames": 849,
+      "tracks_total": 11721,
+      "tracks_sampled": 512,
+      "image_size": [
+        960,
+        540
+      ],
+      "projection_residual_p50_p95": [
+        0.12589449386750667,
+        0.3014994823139299
+      ],
+      "groups": {
+        "all": {
+          "1": {
+            "events": 3651,
+            "tracks": 496,
+            "mean": {
+              "hold": 0.029342940227321333,
+              "constant_velocity": 0.017355043803285907,
+              "damped_velocity": 0.017354142240400824
+            }
+          },
+          "4": {
+            "events": 1490,
+            "tracks": 437,
+            "mean": {
+              "hold": 0.10373174414216624,
+              "constant_velocity": 0.08612600667840753,
+              "damped_velocity": 0.07950922707257349
+            }
+          },
+          "8": {
+            "events": 928,
+            "tracks": 387,
+            "mean": {
+              "hold": 0.15842005123145528,
+              "constant_velocity": 0.16523478312725948,
+              "damped_velocity": 0.13559200990748466
+            }
+          },
+          "16": {
+            "events": 648,
+            "tracks": 336,
+            "mean": {
+              "hold": 0.22604373380436107,
+              "constant_velocity": 0.34786873158083237,
+              "damped_velocity": 0.2258412334047087
+            }
+          },
+          "32": {
+            "events": 335,
+            "tracks": 244,
+            "mean": {
+              "hold": 0.21883419021116704,
+              "constant_velocity": 0.6415839729158451,
+              "damped_velocity": 0.2749687985417077
+            }
+          },
+          "64": {
+            "events": 106,
+            "tracks": 91,
+            "mean": {
+              "hold": 0.16501884757329793,
+              "constant_velocity": 1.310485376272737,
+              "damped_velocity": 0.28017080242188264
+            }
+          }
+        },
+        "moving_prefix": {
+          "1": {
+            "events": 2752,
+            "tracks": 412,
+            "mean": {
+              "hold": 0.03858542393361412,
+              "constant_velocity": 0.022689069412386756,
+              "damped_velocity": 0.02268784927826283
+            }
+          },
+          "4": {
+            "events": 1117,
+            "tracks": 355,
+            "mean": {
+              "hold": 0.13544296273038964,
+              "constant_velocity": 0.11192206945874038,
+              "damped_velocity": 0.10310562832288289
+            }
+          },
+          "8": {
+            "events": 707,
+            "tracks": 311,
+            "mean": {
+              "hold": 0.20334820839174172,
+              "constant_velocity": 0.21220720987586617,
+              "damped_velocity": 0.17333039799957023
+            }
+          },
+          "16": {
+            "events": 497,
+            "tracks": 279,
+            "mean": {
+              "hold": 0.2863464885675686,
+              "constant_velocity": 0.4450128672615712,
+              "damped_velocity": 0.28600279328692696
+            }
+          },
+          "32": {
+            "events": 243,
+            "tracks": 193,
+            "mean": {
+              "hold": 0.29263627128154507,
+              "constant_velocity": 0.8749951142525562,
+              "damped_velocity": 0.36990247172030144
+            }
+          },
+          "64": {
+            "events": 54,
+            "tracks": 49,
+            "mean": {
+              "hold": 0.2860529167343786,
+              "constant_velocity": 2.5296085767896015,
+              "damped_velocity": 0.5112268948429906
+            }
+          }
+        }
+      }
+    },
+    {
+      "scene": "scene_d78_0318_3rd",
+      "frames": 2750,
+      "tracks_total": 23602,
+      "tracks_sampled": 512,
+      "image_size": [
+        960,
+        540
+      ],
+      "projection_residual_p50_p95": [
+        0.13885088450603728,
+        0.3625091379147671
+      ],
+      "groups": {
+        "all": {
+          "1": {
+            "events": 16322,
+            "tracks": 502,
+            "mean": {
+              "hold": 0.002613507445960337,
+              "constant_velocity": 0.0018793446510439273,
+              "damped_velocity": 0.001860459520723335
+            }
+          },
+          "4": {
+            "events": 2931,
+            "tracks": 464,
+            "mean": {
+              "hold": 0.008479436134627169,
+              "constant_velocity": 0.007479712736563917,
+              "damped_velocity": 0.007013461140589448
+            }
+          },
+          "8": {
+            "events": 1107,
+            "tracks": 410,
+            "mean": {
+              "hold": 0.015718496685532855,
+              "constant_velocity": 0.015345286402274316,
+              "damped_velocity": 0.01358773969052736
+            }
+          },
+          "16": {
+            "events": 404,
+            "tracks": 261,
+            "mean": {
+              "hold": 0.03228391141208832,
+              "constant_velocity": 0.036050438240831824,
+              "damped_velocity": 0.028313087348334626
+            }
+          },
+          "32": {
+            "events": 187,
+            "tracks": 154,
+            "mean": {
+              "hold": 0.07158434253789749,
+              "constant_velocity": 0.09815064662980721,
+              "damped_velocity": 0.05971372748669225
+            }
+          },
+          "64": {
+            "events": 104,
+            "tracks": 93,
+            "mean": {
+              "hold": 0.10965818142097251,
+              "constant_velocity": 0.23521681219576418,
+              "damped_velocity": 0.09917495197984082
+            }
+          }
+        },
+        "moving_prefix": {
+          "1": {
+            "events": 9126,
+            "tracks": 338,
+            "mean": {
+              "hold": 0.003977036111696831,
+              "constant_velocity": 0.0026862228365744346,
+              "damped_velocity": 0.002654542088100725
+            }
+          },
+          "4": {
+            "events": 1514,
+            "tracks": 318,
+            "mean": {
+              "hold": 0.014222280762825189,
+              "constant_velocity": 0.012205890771942464,
+              "damped_velocity": 0.011367496524424004
+            }
+          },
+          "8": {
+            "events": 512,
+            "tracks": 246,
+            "mean": {
+              "hold": 0.02996816307182156,
+              "constant_velocity": 0.028655272551006444,
+              "damped_velocity": 0.025190318707292648
+            }
+          },
+          "16": {
+            "events": 187,
+            "tracks": 136,
+            "mean": {
+              "hold": 0.06376156107904193,
+              "constant_velocity": 0.07047220977213034,
+              "damped_velocity": 0.054798550363141296
+            }
+          },
+          "32": {
+            "events": 100,
+            "tracks": 90,
+            "mean": {
+              "hold": 0.12560082399487954,
+              "constant_velocity": 0.17341893825481147,
+              "damped_velocity": 0.10356880993435157
+            }
+          },
+          "64": {
+            "events": 55,
+            "tracks": 53,
+            "mean": {
+              "hold": 0.19313071567718182,
+              "constant_velocity": 0.4222129835889597,
+              "damped_velocity": 0.17291788217415857
+            }
+          }
+        }
+      }
+    }
+  ]
+}
