@@ -1,0 +1,130 @@
+[
+  {
+    "case": "dynamic/Autos_Vehicles_1WTwuMeY0W0_0000003/obj_0007",
+    "subset": "dynamic",
+    "frames": 301,
+    "max_baseline_translation": 0.0,
+    "variants": {
+      "0": {
+        "invisible_frames": 169,
+        "offscreen_coverage_percent": 3.1082103159927676,
+        "offscreen_rgb_mae": 77.22101593017578,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 0.0,
+        "masked_rgb_mae": 32.13528060913086
+      },
+      "12": {
+        "invisible_frames": 169,
+        "offscreen_coverage_percent": 72.72348364220359,
+        "offscreen_rgb_mae": 48.549747467041016,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 70.2102606842746,
+        "masked_rgb_mae": 39.89066696166992
+      },
+      "bidirectional": {
+        "invisible_frames": 169,
+        "offscreen_coverage_percent": 90.2474354265971,
+        "offscreen_rgb_mae": 39.71116256713867,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 88.77984846125119,
+        "masked_rgb_mae": 39.92005920410156
+      }
+    }
+  },
+  {
+    "case": "dynamic/Autos_Vehicles_1WTwuMeY0W0_0000003/obj_0012",
+    "subset": "dynamic",
+    "frames": 301,
+    "max_baseline_translation": 0.0,
+    "variants": {
+      "0": {
+        "invisible_frames": 113,
+        "offscreen_coverage_percent": 3.761710107853982,
+        "offscreen_rgb_mae": 117.0697021484375,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 0.0,
+        "masked_rgb_mae": 29.884546279907227
+      },
+      "12": {
+        "invisible_frames": 113,
+        "offscreen_coverage_percent": 3.7665113000860373,
+        "offscreen_rgb_mae": 117.05752563476562,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 0.0,
+        "masked_rgb_mae": 29.884546279907227
+      },
+      "bidirectional": {
+        "invisible_frames": 113,
+        "offscreen_coverage_percent": 33.09335374160112,
+        "offscreen_rgb_mae": 83.3288803100586,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 33.33333333333333,
+        "masked_rgb_mae": 38.6909065246582
+      }
+    }
+  },
+  {
+    "case": "static/Autos_Vehicles_1WTwuMeY0W0_0000003/obj_0002",
+    "subset": "static",
+    "frames": 301,
+    "max_baseline_translation": 0.0,
+    "variants": {
+      "0": {
+        "invisible_frames": 112,
+        "offscreen_coverage_percent": 0.011851800181878307,
+        "offscreen_rgb_mae": 107.16617584228516,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 0.0,
+        "masked_rgb_mae": 60.94069290161133
+      },
+      "12": {
+        "invisible_frames": 112,
+        "offscreen_coverage_percent": 73.74264348751653,
+        "offscreen_rgb_mae": 76.53856658935547,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 81.5668259023416,
+        "masked_rgb_mae": 51.72254943847656
+      },
+      "bidirectional": {
+        "invisible_frames": 112,
+        "offscreen_coverage_percent": 87.23718552362352,
+        "offscreen_rgb_mae": 64.56397247314453,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 98.09151828142983,
+        "masked_rgb_mae": 45.03226089477539
+      }
+    }
+  },
+  {
+    "case": "static/Autos_Vehicles_1WTwuMeY0W0_0000003/obj_0003",
+    "subset": "static",
+    "frames": 301,
+    "max_baseline_translation": 0.0,
+    "variants": {
+      "0": {
+        "invisible_frames": 87,
+        "offscreen_coverage_percent": 15.411654976186675,
+        "offscreen_rgb_mae": 111.73649597167969,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 0.0,
+        "masked_rgb_mae": 194.5688018798828
+      },
+      "12": {
+        "invisible_frames": 87,
+        "offscreen_coverage_percent": 70.74876235565665,
+        "offscreen_rgb_mae": 69.50547790527344,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 75.0,
+        "masked_rgb_mae": 79.74662017822266
+      },
+      "bidirectional": {
+        "invisible_frames": 87,
+        "offscreen_coverage_percent": 82.26752283218923,
+        "offscreen_rgb_mae": 56.81508255004883,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 100.0,
+        "masked_rgb_mae": 40.74342727661133
+      }
+    }
+  }
+]
