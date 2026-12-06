@@ -26,3 +26,25 @@ class BidirectionalRayMemory(CausalRayMemory):
         frames, _ = bidirectional_ray_memory(sample.input_frames, sample.input_cameras, sample.target_cameras,
                                              self.memory_size, self.keyframe_angle_deg)
         return ModelOutput(frames=frames)
+
+
+class DepthPatchCache(BaseModel):
+    resolution = (288, 384)
+
+    def __init__(self, device="cpu", stride=8, slots=4, bidirectional=False):
+        super().__init__(device)
+        self.stride = stride
+        self.slots = slots
+        self.bidirectional = bidirectional
+
+    def predict(self, sample):
+        from scripts.persistbench_patch_cache import patch_cache
+
+        frames, _ = patch_cache(sample.input_frames, sample.input_cameras, sample.target_cameras,
+                                stride=self.stride, slots=self.slots, bidirectional=self.bidirectional)
+        return ModelOutput(frames=frames)
+
+
+class BidirectionalDepthPatchCache(DepthPatchCache):
+    def __init__(self, device="cpu", stride=8, slots=4):
+        super().__init__(device, stride, slots, bidirectional=True)
