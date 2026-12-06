@@ -1,0 +1,514 @@
+[
+  {
+    "case": "dynamic/People_Blogs_LvCm7CKpf8U_0000014/obj_0009",
+    "subset": "dynamic",
+    "frames": 251,
+    "max_baseline_translation": 0.0,
+    "variants": {
+      "0": {
+        "invisible_frames": 120,
+        "offscreen_coverage_percent": 0.9910451630015433,
+        "offscreen_rgb_mae": 64.87140655517578,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 0.0,
+        "masked_rgb_mae": 38.264835357666016
+      },
+      "12": {
+        "invisible_frames": 120,
+        "offscreen_coverage_percent": 7.297333140432098,
+        "offscreen_rgb_mae": 64.53395080566406,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 0.0,
+        "masked_rgb_mae": 38.264835357666016
+      },
+      "bidirectional": {
+        "invisible_frames": 120,
+        "offscreen_coverage_percent": 18.21009506413966,
+        "offscreen_rgb_mae": 62.03379440307617,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 10.430321184508335,
+        "masked_rgb_mae": 42.7852783203125
+      }
+    }
+  },
+  {
+    "case": "dynamic/People_Blogs_BTQyg0K0yxo_0000001/obj_0001",
+    "subset": "dynamic",
+    "frames": 259,
+    "max_baseline_translation": 0.0,
+    "variants": {
+      "0": {
+        "invisible_frames": 91,
+        "offscreen_coverage_percent": 2.758471093432031,
+        "offscreen_rgb_mae": 34.173583984375,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 0.0,
+        "masked_rgb_mae": 23.4035587310791
+      },
+      "12": {
+        "invisible_frames": 91,
+        "offscreen_coverage_percent": 10.511163099053725,
+        "offscreen_rgb_mae": 31.607990264892578,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 0.0,
+        "masked_rgb_mae": 23.4035587310791
+      },
+      "bidirectional": {
+        "invisible_frames": 91,
+        "offscreen_coverage_percent": 25.39636831629019,
+        "offscreen_rgb_mae": 22.966161727905273,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 24.683767960971327,
+        "masked_rgb_mae": 26.39378547668457
+      }
+    }
+  },
+  {
+    "case": "dynamic/Nonprofits_Activism_gAs9Dkx-jwc_0000042/obj_0000",
+    "subset": "dynamic",
+    "frames": 300,
+    "max_baseline_translation": 0.0,
+    "variants": {
+      "0": {
+        "invisible_frames": 91,
+        "offscreen_coverage_percent": 12.948952450905576,
+        "offscreen_rgb_mae": 106.63961029052734,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 0.0,
+        "masked_rgb_mae": 190.8855438232422
+      },
+      "12": {
+        "invisible_frames": 91,
+        "offscreen_coverage_percent": 20.196014019256207,
+        "offscreen_rgb_mae": 94.24141693115234,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 32.86104503452984,
+        "masked_rgb_mae": 134.99285888671875
+      },
+      "bidirectional": {
+        "invisible_frames": 91,
+        "offscreen_coverage_percent": 34.85704110704111,
+        "offscreen_rgb_mae": 75.03736877441406,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 49.527711701196516,
+        "masked_rgb_mae": 104.7398910522461
+      }
+    }
+  },
+  {
+    "case": "dynamic/People_Blogs_BJIFh7pE4kU_0000004/obj_0002",
+    "subset": "dynamic",
+    "frames": 301,
+    "max_baseline_translation": 0.0,
+    "variants": {
+      "0": {
+        "invisible_frames": 156,
+        "offscreen_coverage_percent": 6.531897795732432,
+        "offscreen_rgb_mae": 84.91471099853516,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 0.0,
+        "masked_rgb_mae": 90.29369354248047
+      },
+      "12": {
+        "invisible_frames": 156,
+        "offscreen_coverage_percent": 58.759518702145655,
+        "offscreen_rgb_mae": 63.591217041015625,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 65.56552352304556,
+        "masked_rgb_mae": 72.1430435180664
+      },
+      "bidirectional": {
+        "invisible_frames": 156,
+        "offscreen_coverage_percent": 85.61819860851436,
+        "offscreen_rgb_mae": 50.72757339477539,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 98.89885685637888,
+        "masked_rgb_mae": 63.05283737182617
+      }
+    }
+  },
+  {
+    "case": "dynamic/People_Blogs_LPb9c-u1UYc_0000004/obj_0001",
+    "subset": "dynamic",
+    "frames": 301,
+    "max_baseline_translation": 0.0,
+    "variants": {
+      "0": {
+        "invisible_frames": 134,
+        "offscreen_coverage_percent": 6.051812875725539,
+        "offscreen_rgb_mae": 57.59246063232422,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 0.0,
+        "masked_rgb_mae": 77.6058349609375
+      },
+      "12": {
+        "invisible_frames": 134,
+        "offscreen_coverage_percent": 61.08015829057835,
+        "offscreen_rgb_mae": 54.49401092529297,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 73.57590227450768,
+        "masked_rgb_mae": 74.24862670898438
+      },
+      "bidirectional": {
+        "invisible_frames": 134,
+        "offscreen_coverage_percent": 73.3737724139718,
+        "offscreen_rgb_mae": 48.37059020996094,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 98.57590227450768,
+        "masked_rgb_mae": 64.37257385253906
+      }
+    }
+  },
+  {
+    "case": "dynamic/People_Blogs_AEGFG9338M8_0000001/obj_0000",
+    "subset": "dynamic",
+    "frames": 239,
+    "max_baseline_translation": 0.0,
+    "variants": {
+      "0": {
+        "invisible_frames": 183,
+        "offscreen_coverage_percent": 3.21035286695507,
+        "offscreen_rgb_mae": 86.49060821533203,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 0.0,
+        "masked_rgb_mae": 54.2562255859375
+      },
+      "12": {
+        "invisible_frames": 183,
+        "offscreen_coverage_percent": 24.597867136902956,
+        "offscreen_rgb_mae": 74.92572021484375,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 19.526638551740557,
+        "masked_rgb_mae": 49.50861740112305
+      },
+      "bidirectional": {
+        "invisible_frames": 183,
+        "offscreen_coverage_percent": 54.12211260846742,
+        "offscreen_rgb_mae": 63.245018005371094,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 60.33886169195182,
+        "masked_rgb_mae": 66.75862884521484
+      }
+    }
+  },
+  {
+    "case": "dynamic/People_Blogs_6ioUDGGu-rU_0000035/obj_0014",
+    "subset": "dynamic",
+    "frames": 300,
+    "max_baseline_translation": 0.0,
+    "variants": {
+      "0": {
+        "invisible_frames": 198,
+        "offscreen_coverage_percent": 7.184666763117284,
+        "offscreen_rgb_mae": 88.22357177734375,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 0.0,
+        "masked_rgb_mae": 90.62393188476562
+      },
+      "12": {
+        "invisible_frames": 198,
+        "offscreen_coverage_percent": 57.17561538416574,
+        "offscreen_rgb_mae": 62.28306579589844,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 57.68442665865167,
+        "masked_rgb_mae": 56.742218017578125
+      },
+      "bidirectional": {
+        "invisible_frames": 198,
+        "offscreen_coverage_percent": 70.99779716289048,
+        "offscreen_rgb_mae": 50.921966552734375,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 74.35109332531833,
+        "masked_rgb_mae": 43.39664840698242
+      }
+    }
+  },
+  {
+    "case": "dynamic/People_Blogs_-e0pGo8P7i0_0000042/obj_0022",
+    "subset": "dynamic",
+    "frames": 301,
+    "max_baseline_translation": 0.0,
+    "variants": {
+      "0": {
+        "invisible_frames": 121,
+        "offscreen_coverage_percent": 6.557025331439394,
+        "offscreen_rgb_mae": 65.8294906616211,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 0.0,
+        "masked_rgb_mae": 76.77689361572266
+      },
+      "12": {
+        "invisible_frames": 121,
+        "offscreen_coverage_percent": 80.4870362598523,
+        "offscreen_rgb_mae": 32.23421859741211,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 75.0,
+        "masked_rgb_mae": 43.2477912902832
+      },
+      "bidirectional": {
+        "invisible_frames": 121,
+        "offscreen_coverage_percent": 95.71529093013467,
+        "offscreen_rgb_mae": 24.13886070251465,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 100.0,
+        "masked_rgb_mae": 30.16118812561035
+      }
+    }
+  },
+  {
+    "case": "static/Film_Animation_qpJz9VcfYBA_0000000/obj_0000",
+    "subset": "static",
+    "frames": 301,
+    "max_baseline_translation": 0.0,
+    "variants": {
+      "0": {
+        "invisible_frames": 171,
+        "offscreen_coverage_percent": 10.260754032312649,
+        "offscreen_rgb_mae": 123.97208404541016,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 0.0,
+        "masked_rgb_mae": 88.69222259521484
+      },
+      "12": {
+        "invisible_frames": 171,
+        "offscreen_coverage_percent": 86.91424228733486,
+        "offscreen_rgb_mae": 41.961334228515625,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 83.33333333333334,
+        "masked_rgb_mae": 43.597259521484375
+      },
+      "bidirectional": {
+        "invisible_frames": 171,
+        "offscreen_coverage_percent": 96.33956687750434,
+        "offscreen_rgb_mae": 30.951997756958008,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 100.0,
+        "masked_rgb_mae": 31.97462272644043
+      }
+    }
+  },
+  {
+    "case": "static/Film_Animation_mqaZLr_gkZw_0000040/obj_0003",
+    "subset": "static",
+    "frames": 301,
+    "max_baseline_translation": 0.0,
+    "variants": {
+      "0": {
+        "invisible_frames": 193,
+        "offscreen_coverage_percent": 2.3604617560808867,
+        "offscreen_rgb_mae": 83.30087280273438,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 0.0,
+        "masked_rgb_mae": 92.48970794677734
+      },
+      "12": {
+        "invisible_frames": 193,
+        "offscreen_coverage_percent": 62.330019842340725,
+        "offscreen_rgb_mae": 54.99233627319336,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 66.66666666666666,
+        "masked_rgb_mae": 69.90189361572266
+      },
+      "bidirectional": {
+        "invisible_frames": 193,
+        "offscreen_coverage_percent": 89.69490901908223,
+        "offscreen_rgb_mae": 47.69751739501953,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 98.37191180125427,
+        "masked_rgb_mae": 59.25169372558594
+      }
+    }
+  },
+  {
+    "case": "static/Music_hwg9IQrZIvY_0000028/obj_0000",
+    "subset": "static",
+    "frames": 301,
+    "max_baseline_translation": 0.0,
+    "variants": {
+      "0": {
+        "invisible_frames": 129,
+        "offscreen_coverage_percent": 1.3635215354041057,
+        "offscreen_rgb_mae": 147.18482971191406,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 0.0,
+        "masked_rgb_mae": 168.56800842285156
+      },
+      "12": {
+        "invisible_frames": 129,
+        "offscreen_coverage_percent": 58.94435079762418,
+        "offscreen_rgb_mae": 90.14523315429688,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 58.333333333333336,
+        "masked_rgb_mae": 102.37946319580078
+      },
+      "bidirectional": {
+        "invisible_frames": 129,
+        "offscreen_coverage_percent": 98.47380917133218,
+        "offscreen_rgb_mae": 48.166194915771484,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 100.0,
+        "masked_rgb_mae": 58.34003829956055
+      }
+    }
+  },
+  {
+    "case": "static/Film_Animation_cIHGdkIT92A_0000001/obj_0003",
+    "subset": "static",
+    "frames": 251,
+    "max_baseline_translation": 0.0,
+    "variants": {
+      "0": {
+        "invisible_frames": 73,
+        "offscreen_coverage_percent": 16.169169758371385,
+        "offscreen_rgb_mae": 96.54923248291016,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 0.0,
+        "masked_rgb_mae": 50.99737548828125
+      },
+      "12": {
+        "invisible_frames": 73,
+        "offscreen_coverage_percent": 57.70845224505328,
+        "offscreen_rgb_mae": 68.20024871826172,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 66.66666666666666,
+        "masked_rgb_mae": 32.011539459228516
+      },
+      "bidirectional": {
+        "invisible_frames": 73,
+        "offscreen_coverage_percent": 79.06255697853247,
+        "offscreen_rgb_mae": 52.43724060058594,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 100.0,
+        "masked_rgb_mae": 18.41634750366211
+      }
+    }
+  },
+  {
+    "case": "static/Film_Animation_r2AqTzNJBf4_0000010/obj_0010",
+    "subset": "static",
+    "frames": 251,
+    "max_baseline_translation": 0.0,
+    "variants": {
+      "0": {
+        "invisible_frames": 136,
+        "offscreen_coverage_percent": 22.140935095826524,
+        "offscreen_rgb_mae": 105.43878173828125,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 0.0,
+        "masked_rgb_mae": 146.5654296875
+      },
+      "12": {
+        "invisible_frames": 136,
+        "offscreen_coverage_percent": 61.23497657526552,
+        "offscreen_rgb_mae": 64.70172119140625,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 83.33333333333334,
+        "masked_rgb_mae": 77.7477798461914
+      },
+      "bidirectional": {
+        "invisible_frames": 136,
+        "offscreen_coverage_percent": 71.5888195827376,
+        "offscreen_rgb_mae": 52.767520904541016,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 100.0,
+        "masked_rgb_mae": 61.551448822021484
+      }
+    }
+  },
+  {
+    "case": "static/Film_Animation_jdrcbxA_i0w_0000001/obj_0005",
+    "subset": "static",
+    "frames": 301,
+    "max_baseline_translation": 0.0,
+    "variants": {
+      "0": {
+        "invisible_frames": 168,
+        "offscreen_coverage_percent": 8.285447108892747,
+        "offscreen_rgb_mae": 111.00951385498047,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 0.0,
+        "masked_rgb_mae": 148.7341766357422
+      },
+      "12": {
+        "invisible_frames": 168,
+        "offscreen_coverage_percent": 54.901472895654216,
+        "offscreen_rgb_mae": 72.49359130859375,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 66.66666666666666,
+        "masked_rgb_mae": 87.5434341430664
+      },
+      "bidirectional": {
+        "invisible_frames": 168,
+        "offscreen_coverage_percent": 81.90260791273974,
+        "offscreen_rgb_mae": 49.20107650756836,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 100.0,
+        "masked_rgb_mae": 58.708709716796875
+      }
+    }
+  },
+  {
+    "case": "static/Nonprofits_Activism_jppuERHw_CE_0000054/obj_0009",
+    "subset": "static",
+    "frames": 251,
+    "max_baseline_translation": 0.0,
+    "variants": {
+      "0": {
+        "invisible_frames": 122,
+        "offscreen_coverage_percent": 1.719634954178051,
+        "offscreen_rgb_mae": 167.89390563964844,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 0.0,
+        "masked_rgb_mae": 157.21498107910156
+      },
+      "12": {
+        "invisible_frames": 122,
+        "offscreen_coverage_percent": 75.76484054815575,
+        "offscreen_rgb_mae": 59.16465377807617,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 75.0,
+        "masked_rgb_mae": 68.77538299560547
+      },
+      "bidirectional": {
+        "invisible_frames": 122,
+        "offscreen_coverage_percent": 97.44337182661657,
+        "offscreen_rgb_mae": 26.45574378967285,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 100.0,
+        "masked_rgb_mae": 36.119930267333984
+      }
+    }
+  },
+  {
+    "case": "static/Entertainment_s9ok1-2AoNU_0000007/obj_0006",
+    "subset": "static",
+    "frames": 301,
+    "max_baseline_translation": 0.0,
+    "variants": {
+      "0": {
+        "invisible_frames": 172,
+        "offscreen_coverage_percent": 4.888674188132536,
+        "offscreen_rgb_mae": 114.39575958251953,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 0.0,
+        "masked_rgb_mae": 155.8118133544922
+      },
+      "12": {
+        "invisible_frames": 172,
+        "offscreen_coverage_percent": 69.80730133976637,
+        "offscreen_rgb_mae": 58.133975982666016,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 66.66666666666666,
+        "masked_rgb_mae": 82.7197036743164
+      },
+      "bidirectional": {
+        "invisible_frames": 172,
+        "offscreen_coverage_percent": 99.40944674916558,
+        "offscreen_rgb_mae": 31.118999481201172,
+        "sampled_mask_frames": 12,
+        "masked_coverage_percent": 100.0,
+        "masked_rgb_mae": 44.26778030395508
+      }
+    }
+  }
+]

@@ -24,6 +24,17 @@ Four [released sample cases](https://huggingface.co/datasets/persistbench-neurip
 
 The added colors lowered masked RGB error on both static cases and raised it on both dynamic cases. Filling a pixel from a known ray does not establish the object is really there at that time. Dynamic motion is the next model improvement, and these cases are not a leaderboard evaluation. [Per-case diagnostics](benchmarks/persistbench-ray-memory-samples.json).
 
+## Diverse-source diagnostic
+
+Freeze the same three configurations. Select eight static and eight dynamic cases from checksum-verified rendered archives 7 and 3, with one case per source and excluding the original sample source. Within each subset, sort case paths by SHA-256 of `ray-diagnostic-v1/<case path>`, then take the first eight not already represented. Evaluate 12 evenly spaced invisible frames per case. The earlier four samples were not included.
+
+| Cases | Frame-only masked MAE | Causal masked MAE | Bidirectional masked MAE | Bidirectional mask coverage |
+|---|---:|---:|---:|---:|
+| Static (8) | 126.13 | 70.58 | 46.08 | 99.80% |
+| Dynamic (8) | 80.26 | 61.57 | 55.21 | 64.60% |
+
+Masked MAE is mean absolute RGB error on 0–255 channel values, where smaller is better. The offline memory candidate is worth an official pilot; unseen moving-foreground gaps remain. No score here is comparable to the leaderboard. [Per-case diagnostic results](benchmarks/persistbench-ray-memory-external.json).
+
 ## Evaluation gate
 
 Use the [official inference and scoring pipeline](https://github.com/guangzhaohe/PersistBench#evaluation), initially on a small pilot, followed by the published 2,000-case run only for a promising candidate. For inference, use either `scripts/persistbench_adapter.py:CausalRayMemory` or `scripts/persistbench_adapter.py:BidirectionalRayMemory` as `--model`. Keep throughput, all three official metrics, and dynamic failure cases. Do not select on or train on benchmark labels. The scorer needs a CUDA metric worker, the pinned SAM2 and DINO models, and the [default Qwen judge](https://github.com/guangzhaohe/PersistBench/blob/main/serving/qwen/README.md) through DashScope or separate self-hosting. The [official submission instructions](https://github.com/guangzhaohe/PersistBench/blob/main/docs/submissions.md) require full coverage and the packaged report from the unmodified scoring tool. If the verified comparable score clears the live gate, package and submit; a diagnostic score cannot clear it.
