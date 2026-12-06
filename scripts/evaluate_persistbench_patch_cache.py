@@ -80,6 +80,8 @@ def score_case(archive, case):
     if len(available) < 12:
         raise ValueError(f"Too few invisible frames in {case}")
     frames = available[np.rint(np.linspace(0, len(available) - 1, 12)).astype(int)]
+    seen = np.flatnonzero(visible > 0)
+    nearest = np.abs(frames[:, None] - seen).min(axis=1) if len(seen) else None
     masks = []
     for i in frames:
         im = cv2.imdecode(np.frombuffer(read(f"center/masks/mask_{i:04d}.png"), np.uint8), cv2.IMREAD_GRAYSCALE)
@@ -110,6 +112,7 @@ def score_case(archive, case):
             inference_seconds=elapsed,
         )
     return dict(case=case, input_frames=len(source), scored_frames=frames.tolist(),
+                nearest_visible_frame_distances=None if nearest is None else nearest.tolist(),
                 max_same_time_camera_offset=float(np.linalg.norm(delta, axis=1).max()),
                 camera_displacement=float(np.linalg.norm(centers - centers[0], axis=1).max()), methods=methods)
 

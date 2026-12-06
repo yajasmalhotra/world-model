@@ -1,0 +1,1420 @@
+{
+  "static": {
+    "archive_sha256": "d095f97aedb27921006a7e707be8fd5826b2e70b94ed7af30b3a0f1eb2ed3186",
+    "excluded_sources": [
+      "-e0pGo8P7i0",
+      "1WTwuMeY0W0",
+      "3OtPcrFM9AA",
+      "4AEMa_Zt4_4",
+      "4_d3uDbwcOs",
+      "5PaaU2AFHaI",
+      "6ioUDGGu-rU",
+      "AEGFG9338M8",
+      "Ayn3e977Yak",
+      "B7bxxrEw4PI",
+      "BJIFh7pE4kU",
+      "BTQyg0K0yxo",
+      "H7IE7iA2Izg",
+      "Hhs77r6ajXk",
+      "LPb9c-u1UYc",
+      "LvCm7CKpf8U",
+      "cIHGdkIT92A",
+      "gAs9Dkx-jwc",
+      "hwg9IQrZIvY",
+      "jdrcbxA_i0w",
+      "jppuERHw_CE",
+      "lNWTIBEbqlk",
+      "mqaZLr_gkZw",
+      "qUH6PpshQvk",
+      "qXGbc-bRUKE",
+      "qpJz9VcfYBA",
+      "r2AqTzNJBf4",
+      "rhTc8urBzBw",
+      "s9ok1-2AoNU"
+    ],
+    "cases": [
+      {
+        "case": "static/People_Blogs_A-Yf3mzTjJs_0000000/obj_0015",
+        "input_frames": 250,
+        "scored_frames": [
+          0,
+          12,
+          25,
+          37,
+          163,
+          175,
+          188,
+          200,
+          212,
+          224,
+          237,
+          249
+        ],
+        "max_same_time_camera_offset": 0.0,
+        "camera_displacement": 32.997851510757584,
+        "methods": {
+          "ray": {
+            "mae": 32.466581165251895,
+            "coverage_percent": 100.0,
+            "changed_percent": 0.0,
+            "inference_seconds": 7.919646875000126
+          },
+          "patch_rotation": {
+            "mae": 32.46423811613853,
+            "coverage_percent": 100.0,
+            "changed_percent": 0.08303269770371643,
+            "inference_seconds": 9.039545342999872
+          },
+          "patch_depth": {
+            "mae": 32.43110138896298,
+            "coverage_percent": 100.0,
+            "changed_percent": 0.08589589417625838,
+            "inference_seconds": 8.77891793699996
+          }
+        },
+        "nearest_visible_frame_distances": [
+          44,
+          32,
+          19,
+          7,
+          6,
+          18,
+          31,
+          43,
+          55,
+          67,
+          80,
+          92
+        ]
+      },
+      {
+        "case": "static/People_Blogs_6NnKZE9rYLU_0000018/obj_0018",
+        "input_frames": 301,
+        "scored_frames": [
+          0,
+          10,
+          19,
+          224,
+          233,
+          243,
+          252,
+          262,
+          271,
+          281,
+          290,
+          300
+        ],
+        "max_same_time_camera_offset": 0.0,
+        "camera_displacement": 16.688185693088393,
+        "methods": {
+          "ray": {
+            "mae": 38.15717394131891,
+            "coverage_percent": 77.49436400914345,
+            "changed_percent": 0.0,
+            "inference_seconds": 8.53272886700006
+          },
+          "patch_rotation": {
+            "mae": 38.15717394131891,
+            "coverage_percent": 77.49436400914345,
+            "changed_percent": 0.0,
+            "inference_seconds": 10.437448929999846
+          },
+          "patch_depth": {
+            "mae": 38.15689918377671,
+            "coverage_percent": 77.49436400914345,
+            "changed_percent": 0.0012584314909896304,
+            "inference_seconds": 10.848242231000086
+          }
+        },
+        "nearest_visible_frame_distances": [
+          22,
+          12,
+          3,
+          8,
+          17,
+          27,
+          36,
+          46,
+          55,
+          65,
+          74,
+          84
+        ]
+      },
+      {
+        "case": "static/People_Blogs_47gm7LDEXwM_0000017/obj_0002",
+        "input_frames": 300,
+        "scored_frames": [
+          0,
+          7,
+          14,
+          244,
+          251,
+          258,
+          265,
+          272,
+          279,
+          285,
+          292,
+          299
+        ],
+        "max_same_time_camera_offset": 0.0,
+        "camera_displacement": 0.8843302626932463,
+        "methods": {
+          "ray": {
+            "mae": 7.622513822876424,
+            "coverage_percent": 100.0,
+            "changed_percent": 0.0,
+            "inference_seconds": 8.489550323000003
+          },
+          "patch_rotation": {
+            "mae": 7.622513822876424,
+            "coverage_percent": 100.0,
+            "changed_percent": 0.0,
+            "inference_seconds": 9.542530028999863
+          },
+          "patch_depth": {
+            "mae": 7.622513822876424,
+            "coverage_percent": 100.0,
+            "changed_percent": 0.0,
+            "inference_seconds": 9.6650733030001
+          }
+        },
+        "nearest_visible_frame_distances": [
+          15,
+          8,
+          1,
+          6,
+          13,
+          20,
+          27,
+          34,
+          41,
+          47,
+          54,
+          61
+        ]
+      },
+      {
+        "case": "static/People_Blogs_Aq2o-n_0AqQ_0000001/obj_0003",
+        "input_frames": 250,
+        "scored_frames": [
+          0,
+          9,
+          18,
+          178,
+          187,
+          196,
+          204,
+          213,
+          222,
+          231,
+          240,
+          249
+        ],
+        "max_same_time_camera_offset": 0.0,
+        "camera_displacement": 14.38678242358733,
+        "methods": {
+          "ray": {
+            "mae": 12.16369710195404,
+            "coverage_percent": 97.3690474224893,
+            "changed_percent": 0.0,
+            "inference_seconds": 9.316982547999942
+          },
+          "patch_rotation": {
+            "mae": 12.163783186371747,
+            "coverage_percent": 97.3690474224893,
+            "changed_percent": 0.007595683915379741,
+            "inference_seconds": 10.763304245999961
+          },
+          "patch_depth": {
+            "mae": 12.162843856508852,
+            "coverage_percent": 97.3690474224893,
+            "changed_percent": 0.03041673961858471,
+            "inference_seconds": 10.261913192999828
+          }
+        },
+        "nearest_visible_frame_distances": [
+          22,
+          13,
+          4,
+          6,
+          15,
+          24,
+          32,
+          41,
+          50,
+          59,
+          68,
+          77
+        ]
+      },
+      {
+        "case": "static/People_Blogs_3I-jry9N0ik_0000002/obj_0009",
+        "input_frames": 300,
+        "scored_frames": [
+          0,
+          11,
+          201,
+          212,
+          223,
+          234,
+          244,
+          255,
+          266,
+          277,
+          288,
+          299
+        ],
+        "max_same_time_camera_offset": 0.0,
+        "camera_displacement": 9.279324960611254,
+        "methods": {
+          "ray": {
+            "mae": 29.854973791044333,
+            "coverage_percent": 100.0,
+            "changed_percent": 0.0,
+            "inference_seconds": 7.428326096999854
+          },
+          "patch_rotation": {
+            "mae": 29.851377381264083,
+            "coverage_percent": 100.0,
+            "changed_percent": 0.02785515320334262,
+            "inference_seconds": 9.912038519000134
+          },
+          "patch_depth": {
+            "mae": 29.861694091947456,
+            "coverage_percent": 100.0,
+            "changed_percent": 0.049406612563908915,
+            "inference_seconds": 10.246548436000012
+          }
+        },
+        "nearest_visible_frame_distances": [
+          18,
+          7,
+          5,
+          16,
+          27,
+          38,
+          48,
+          59,
+          70,
+          81,
+          92,
+          103
+        ]
+      },
+      {
+        "case": "static/People_Blogs_-qF9ckLOlD8_0000002/obj_0007",
+        "input_frames": 241,
+        "scored_frames": [
+          0,
+          16,
+          32,
+          47,
+          63,
+          79,
+          161,
+          177,
+          193,
+          208,
+          224,
+          240
+        ],
+        "max_same_time_camera_offset": 0.0,
+        "camera_displacement": 7.040944076477924,
+        "methods": {
+          "ray": {
+            "mae": 23.96607713307682,
+            "coverage_percent": 100.0,
+            "changed_percent": 0.0,
+            "inference_seconds": 6.674286273000007
+          },
+          "patch_rotation": {
+            "mae": 23.96607713307682,
+            "coverage_percent": 100.0,
+            "changed_percent": 0.0,
+            "inference_seconds": 8.879656274000126
+          },
+          "patch_depth": {
+            "mae": 23.96607713307682,
+            "coverage_percent": 100.0,
+            "changed_percent": 0.0,
+            "inference_seconds": 8.791547315999878
+          }
+        },
+        "nearest_visible_frame_distances": [
+          88,
+          72,
+          56,
+          41,
+          25,
+          9,
+          8,
+          24,
+          40,
+          55,
+          71,
+          87
+        ]
+      },
+      {
+        "case": "static/People_Blogs_BWVa_4mdt2c_0000005/obj_0015",
+        "input_frames": 300,
+        "scored_frames": [
+          0,
+          8,
+          16,
+          235,
+          243,
+          251,
+          259,
+          267,
+          275,
+          283,
+          291,
+          299
+        ],
+        "max_same_time_camera_offset": 0.0,
+        "camera_displacement": 10.285415416754867,
+        "methods": {
+          "ray": {
+            "mae": 30.85835479524654,
+            "coverage_percent": 86.11007082129052,
+            "changed_percent": 0.0,
+            "inference_seconds": 6.659601608999992
+          },
+          "patch_rotation": {
+            "mae": 30.85835479524654,
+            "coverage_percent": 86.11007082129052,
+            "changed_percent": 0.0,
+            "inference_seconds": 9.557677334000118
+          },
+          "patch_depth": {
+            "mae": 30.85835479524654,
+            "coverage_percent": 86.11007082129052,
+            "changed_percent": 0.0,
+            "inference_seconds": 10.088404487999924
+          }
+        },
+        "nearest_visible_frame_distances": [
+          18,
+          10,
+          2,
+          7,
+          15,
+          23,
+          31,
+          39,
+          47,
+          55,
+          63,
+          71
+        ]
+      },
+      {
+        "case": "static/People_Blogs_Cp1qxSladuY_0000006/obj_0012",
+        "input_frames": 301,
+        "scored_frames": [
+          0,
+          16,
+          33,
+          49,
+          65,
+          202,
+          219,
+          235,
+          251,
+          267,
+          284,
+          300
+        ],
+        "max_same_time_camera_offset": 0.0,
+        "camera_displacement": 9.327318511664725,
+        "methods": {
+          "ray": {
+            "mae": 44.97790398954651,
+            "coverage_percent": 98.42688655901762,
+            "changed_percent": 0.0,
+            "inference_seconds": 9.637953595999988
+          },
+          "patch_rotation": {
+            "mae": 44.97790398954651,
+            "coverage_percent": 98.42688655901762,
+            "changed_percent": 0.0,
+            "inference_seconds": 12.138309374000073
+          },
+          "patch_depth": {
+            "mae": 44.97790398954651,
+            "coverage_percent": 98.42688655901762,
+            "changed_percent": 0.0,
+            "inference_seconds": 11.946529607999992
+          }
+        },
+        "nearest_visible_frame_distances": [
+          79,
+          63,
+          46,
+          30,
+          14,
+          3,
+          20,
+          36,
+          52,
+          68,
+          85,
+          101
+        ]
+      },
+      {
+        "case": "static/People_Blogs_4oVqSYePskI_0000053/obj_0013",
+        "input_frames": 251,
+        "scored_frames": [
+          0,
+          15,
+          31,
+          126,
+          142,
+          157,
+          173,
+          188,
+          204,
+          219,
+          235,
+          250
+        ],
+        "max_same_time_camera_offset": 0.0,
+        "camera_displacement": 0.22536183136818666,
+        "methods": {
+          "ray": {
+            "mae": 28.865506693317887,
+            "coverage_percent": 78.45049822216423,
+            "changed_percent": 0.0,
+            "inference_seconds": 8.856803667999884
+          },
+          "patch_rotation": {
+            "mae": 28.865506693317887,
+            "coverage_percent": 78.45049822216423,
+            "changed_percent": 0.0,
+            "inference_seconds": 9.886850109000079
+          },
+          "patch_depth": {
+            "mae": 28.865506693317887,
+            "coverage_percent": 78.45049822216423,
+            "changed_percent": 0.0,
+            "inference_seconds": 11.14064225900006
+          }
+        },
+        "nearest_visible_frame_distances": [
+          44,
+          29,
+          13,
+          3,
+          19,
+          34,
+          50,
+          65,
+          81,
+          96,
+          112,
+          127
+        ]
+      },
+      {
+        "case": "static/People_Blogs_6QHspJjfR9U_0000021/obj_0022",
+        "input_frames": 301,
+        "scored_frames": [
+          0,
+          17,
+          34,
+          51,
+          180,
+          197,
+          215,
+          232,
+          249,
+          266,
+          283,
+          300
+        ],
+        "max_same_time_camera_offset": 0.0,
+        "camera_displacement": 0.14977216034963858,
+        "methods": {
+          "ray": {
+            "mae": 59.84322874180085,
+            "coverage_percent": 100.0,
+            "changed_percent": 0.0,
+            "inference_seconds": 8.586162867999974
+          },
+          "patch_rotation": {
+            "mae": 59.84322874180085,
+            "coverage_percent": 100.0,
+            "changed_percent": 0.0,
+            "inference_seconds": 10.314336805000039
+          },
+          "patch_depth": {
+            "mae": 59.84322874180085,
+            "coverage_percent": 100.0,
+            "changed_percent": 0.0,
+            "inference_seconds": 10.612384729000041
+          }
+        },
+        "nearest_visible_frame_distances": [
+          59,
+          42,
+          25,
+          8,
+          10,
+          27,
+          45,
+          62,
+          79,
+          96,
+          113,
+          130
+        ]
+      },
+      {
+        "case": "static/People_Blogs_3SMJcMIwI1c_0000018/obj_0003",
+        "input_frames": 301,
+        "scored_frames": [
+          0,
+          15,
+          161,
+          176,
+          192,
+          207,
+          223,
+          238,
+          254,
+          269,
+          285,
+          300
+        ],
+        "max_same_time_camera_offset": 0.0,
+        "camera_displacement": 1.4946858432251946,
+        "methods": {
+          "ray": {
+            "mae": 93.18991600583867,
+            "coverage_percent": 97.83431967180806,
+            "changed_percent": 0.0,
+            "inference_seconds": 7.056749018000119
+          },
+          "patch_rotation": {
+            "mae": 93.19013428818467,
+            "coverage_percent": 97.83431967180806,
+            "changed_percent": 0.07167645020049664,
+            "inference_seconds": 8.89899784599993
+          },
+          "patch_depth": {
+            "mae": 93.00935824796083,
+            "coverage_percent": 97.83431967180806,
+            "changed_percent": 0.36479858204567994,
+            "inference_seconds": 9.41704956600006
+          }
+        },
+        "nearest_visible_frame_distances": [
+          18,
+          3,
+          14,
+          29,
+          45,
+          60,
+          76,
+          91,
+          107,
+          122,
+          138,
+          153
+        ]
+      },
+      {
+        "case": "static/People_Blogs_ArfQ1ZBJqp8_0000003/obj_0001",
+        "input_frames": 301,
+        "scored_frames": [
+          0,
+          102,
+          122,
+          141,
+          161,
+          181,
+          201,
+          221,
+          241,
+          260,
+          280,
+          300
+        ],
+        "max_same_time_camera_offset": 0.0,
+        "camera_displacement": 0.7823405928308538,
+        "methods": {
+          "ray": {
+            "mae": 31.155884421609255,
+            "coverage_percent": 100.0,
+            "changed_percent": 0.0,
+            "inference_seconds": 6.764966749999985
+          },
+          "patch_rotation": {
+            "mae": 31.155884421609255,
+            "coverage_percent": 100.0,
+            "changed_percent": 0.0,
+            "inference_seconds": 7.390794829000015
+          },
+          "patch_depth": {
+            "mae": 31.155884421609255,
+            "coverage_percent": 100.0,
+            "changed_percent": 0.0,
+            "inference_seconds": 7.165414964000092
+          }
+        },
+        "nearest_visible_frame_distances": [
+          17,
+          4,
+          24,
+          43,
+          63,
+          83,
+          103,
+          123,
+          143,
+          162,
+          182,
+          202
+        ]
+      }
+    ],
+    "summary": {
+      "ray": {
+        "mae": 36.09348430024018,
+        "coverage_percent": 94.64043222549276,
+        "changed_percent": 0.0,
+        "inference_seconds": 7.993646540999994
+      },
+      "patch_rotation": {
+        "mae": 36.09301470922935,
+        "coverage_percent": 94.64043222549276,
+        "changed_percent": 0.015846665418577953,
+        "inference_seconds": 9.730124136500004
+      },
+      "patch_depth": {
+        "mae": 36.07594719721926,
+        "coverage_percent": 94.64043222549276,
+        "changed_percent": 0.04431468832461846,
+        "inference_seconds": 9.91355566916667
+      }
+    },
+    "depth_minus_ray_source_bootstrap_ci95": [
+      -0.04825883748807323,
+      0.0010489463634213436
+    ],
+    "scored_frames_outside_32_of_any_visible_input": 83
+  },
+  "dynamic": {
+    "archive_sha256": "9ab877f3fd255401c69870904fe4b54a2172185b46ea3d5598f6a6b2c55ad133",
+    "excluded_sources": [
+      "-e0pGo8P7i0",
+      "1WTwuMeY0W0",
+      "3OtPcrFM9AA",
+      "4AEMa_Zt4_4",
+      "4_d3uDbwcOs",
+      "5PaaU2AFHaI",
+      "6ioUDGGu-rU",
+      "AEGFG9338M8",
+      "Ayn3e977Yak",
+      "B7bxxrEw4PI",
+      "BJIFh7pE4kU",
+      "BTQyg0K0yxo",
+      "H7IE7iA2Izg",
+      "Hhs77r6ajXk",
+      "LPb9c-u1UYc",
+      "LvCm7CKpf8U",
+      "cIHGdkIT92A",
+      "gAs9Dkx-jwc",
+      "hwg9IQrZIvY",
+      "jdrcbxA_i0w",
+      "jppuERHw_CE",
+      "lNWTIBEbqlk",
+      "mqaZLr_gkZw",
+      "qUH6PpshQvk",
+      "qXGbc-bRUKE",
+      "qpJz9VcfYBA",
+      "r2AqTzNJBf4",
+      "rhTc8urBzBw",
+      "s9ok1-2AoNU"
+    ],
+    "cases": [
+      {
+        "case": "dynamic/People_Blogs_efQyfZKt-74_0000004/obj_0007",
+        "input_frames": 241,
+        "scored_frames": [
+          0,
+          10,
+          153,
+          163,
+          173,
+          182,
+          192,
+          201,
+          211,
+          221,
+          230,
+          240
+        ],
+        "max_same_time_camera_offset": 0.0,
+        "camera_displacement": 2.7395282187163286,
+        "methods": {
+          "ray": {
+            "mae": 51.203337362965236,
+            "coverage_percent": 36.22283999254307,
+            "changed_percent": 0.0,
+            "inference_seconds": 4.468270185999927
+          },
+          "patch_rotation": {
+            "mae": 51.203337362965236,
+            "coverage_percent": 36.22283999254307,
+            "changed_percent": 0.0,
+            "inference_seconds": 8.228982655999971
+          },
+          "patch_depth": {
+            "mae": 51.203337362965236,
+            "coverage_percent": 36.22283999254307,
+            "changed_percent": 0.0,
+            "inference_seconds": 8.361967099999902
+          }
+        },
+        "nearest_visible_frame_distances": [
+          19,
+          9,
+          1,
+          11,
+          21,
+          30,
+          40,
+          49,
+          59,
+          69,
+          78,
+          88
+        ]
+      },
+      {
+        "case": "dynamic/People_Blogs_M88b1xY2yg0_0000001/obj_0015",
+        "input_frames": 251,
+        "scored_frames": [
+          0,
+          9,
+          18,
+          179,
+          188,
+          197,
+          205,
+          214,
+          223,
+          232,
+          241,
+          250
+        ],
+        "max_same_time_camera_offset": 0.0,
+        "camera_displacement": 6.15464506795999,
+        "methods": {
+          "ray": {
+            "mae": 74.3234666054632,
+            "coverage_percent": 25.31298904538341,
+            "changed_percent": 0.0,
+            "inference_seconds": 7.000170747999846
+          },
+          "patch_rotation": {
+            "mae": 74.3234666054632,
+            "coverage_percent": 25.31298904538341,
+            "changed_percent": 0.0,
+            "inference_seconds": 10.256908872000167
+          },
+          "patch_depth": {
+            "mae": 74.3234666054632,
+            "coverage_percent": 25.31298904538341,
+            "changed_percent": 0.0,
+            "inference_seconds": 10.007727129999921
+          }
+        },
+        "nearest_visible_frame_distances": [
+          23,
+          14,
+          5,
+          5,
+          14,
+          23,
+          31,
+          40,
+          49,
+          58,
+          67,
+          76
+        ]
+      },
+      {
+        "case": "dynamic/People_Blogs_fT-Zw4lwPEY_0000013/obj_0012",
+        "input_frames": 300,
+        "scored_frames": [
+          0,
+          7,
+          15,
+          240,
+          247,
+          255,
+          262,
+          270,
+          277,
+          284,
+          292,
+          299
+        ],
+        "max_same_time_camera_offset": 0.0,
+        "camera_displacement": 2.4212041460334124,
+        "methods": {
+          "ray": {
+            "mae": 99.57919033755304,
+            "coverage_percent": 34.16616946127108,
+            "changed_percent": 0.0,
+            "inference_seconds": 8.482592420999936
+          },
+          "patch_rotation": {
+            "mae": 99.57919033755304,
+            "coverage_percent": 34.16616946127108,
+            "changed_percent": 0.0,
+            "inference_seconds": 10.507712860000083
+          },
+          "patch_depth": {
+            "mae": 99.56665792688045,
+            "coverage_percent": 34.16616946127108,
+            "changed_percent": 0.042419224597017365,
+            "inference_seconds": 10.158791142999917
+          }
+        },
+        "nearest_visible_frame_distances": [
+          22,
+          15,
+          7,
+          1,
+          8,
+          16,
+          23,
+          31,
+          38,
+          45,
+          53,
+          60
+        ]
+      },
+      {
+        "case": "dynamic/People_Blogs_TjGFqfBE4oU_0000006/obj_0012",
+        "input_frames": 301,
+        "scored_frames": [
+          0,
+          9,
+          18,
+          227,
+          236,
+          245,
+          255,
+          264,
+          273,
+          282,
+          291,
+          300
+        ],
+        "max_same_time_camera_offset": 0.0,
+        "camera_displacement": 9.01627275263681,
+        "methods": {
+          "ray": {
+            "mae": 53.57600411175676,
+            "coverage_percent": 85.51732911392264,
+            "changed_percent": 0.0,
+            "inference_seconds": 7.25157150799987
+          },
+          "patch_rotation": {
+            "mae": 53.57600411175676,
+            "coverage_percent": 85.51732911392264,
+            "changed_percent": 0.0,
+            "inference_seconds": 9.644640537999976
+          },
+          "patch_depth": {
+            "mae": 53.57600411175676,
+            "coverage_percent": 85.51732911392264,
+            "changed_percent": 0.0,
+            "inference_seconds": 9.370682001999967
+          }
+        },
+        "nearest_visible_frame_distances": [
+          20,
+          11,
+          2,
+          8,
+          17,
+          26,
+          36,
+          45,
+          54,
+          63,
+          72,
+          81
+        ]
+      },
+      {
+        "case": "dynamic/People_Blogs_YWwk6O_FC7M_0000002/obj_0025",
+        "input_frames": 301,
+        "scored_frames": [
+          0,
+          14,
+          29,
+          43,
+          199,
+          214,
+          228,
+          243,
+          257,
+          271,
+          286,
+          300
+        ],
+        "max_same_time_camera_offset": 0.0,
+        "camera_displacement": 17.217275727488584,
+        "methods": {
+          "ray": {
+            "mae": 65.70311843788532,
+            "coverage_percent": 57.53250231208873,
+            "changed_percent": 0.0,
+            "inference_seconds": 6.52728164500013
+          },
+          "patch_rotation": {
+            "mae": 65.70311843788532,
+            "coverage_percent": 57.53250231208873,
+            "changed_percent": 0.0,
+            "inference_seconds": 8.855976405000092
+          },
+          "patch_depth": {
+            "mae": 65.6811876722307,
+            "coverage_percent": 57.53250231208873,
+            "changed_percent": 0.0858277008904624,
+            "inference_seconds": 8.54038067600004
+          }
+        },
+        "nearest_visible_frame_distances": [
+          54,
+          40,
+          25,
+          11,
+          4,
+          19,
+          33,
+          48,
+          62,
+          76,
+          91,
+          105
+        ]
+      },
+      {
+        "case": "dynamic/People_Blogs_XDgdf_aFtJk_0000038/obj_0003",
+        "input_frames": 241,
+        "scored_frames": [
+          0,
+          16,
+          32,
+          48,
+          127,
+          143,
+          160,
+          176,
+          192,
+          208,
+          224,
+          240
+        ],
+        "max_same_time_camera_offset": 0.0,
+        "camera_displacement": 11.638820738276534,
+        "methods": {
+          "ray": {
+            "mae": 52.23784143256828,
+            "coverage_percent": 83.33333333333334,
+            "changed_percent": 0.0,
+            "inference_seconds": 9.001167614999986
+          },
+          "patch_rotation": {
+            "mae": 52.23784143256828,
+            "coverage_percent": 83.33333333333334,
+            "changed_percent": 0.0,
+            "inference_seconds": 10.29603036200001
+          },
+          "patch_depth": {
+            "mae": 52.23784143256828,
+            "coverage_percent": 83.33333333333334,
+            "changed_percent": 0.0,
+            "inference_seconds": 10.671101011000019
+          }
+        },
+        "nearest_visible_frame_distances": [
+          59,
+          43,
+          27,
+          11,
+          6,
+          22,
+          39,
+          55,
+          71,
+          87,
+          103,
+          119
+        ]
+      },
+      {
+        "case": "dynamic/People_Blogs_e7l001y9Ig0_0000000/obj_0009",
+        "input_frames": 240,
+        "scored_frames": [
+          0,
+          6,
+          189,
+          195,
+          200,
+          206,
+          211,
+          217,
+          222,
+          228,
+          233,
+          239
+        ],
+        "max_same_time_camera_offset": 0.0,
+        "camera_displacement": 3.6530192804087545,
+        "methods": {
+          "ray": {
+            "mae": 44.53112525766475,
+            "coverage_percent": 61.54006903533021,
+            "changed_percent": 0.0,
+            "inference_seconds": 7.182940878999943
+          },
+          "patch_rotation": {
+            "mae": 44.53112525766475,
+            "coverage_percent": 61.54006903533021,
+            "changed_percent": 0.0,
+            "inference_seconds": 8.212732908000135
+          },
+          "patch_depth": {
+            "mae": 44.53112525766475,
+            "coverage_percent": 61.54006903533021,
+            "changed_percent": 0.0,
+            "inference_seconds": 8.482309154000177
+          }
+        },
+        "nearest_visible_frame_distances": [
+          11,
+          5,
+          1,
+          7,
+          12,
+          18,
+          23,
+          29,
+          34,
+          40,
+          45,
+          51
+        ]
+      },
+      {
+        "case": "dynamic/People_Blogs_VEne8gZAP00_0000038/obj_0011",
+        "input_frames": 300,
+        "scored_frames": [
+          0,
+          13,
+          26,
+          39,
+          52,
+          65,
+          234,
+          247,
+          260,
+          273,
+          286,
+          299
+        ],
+        "max_same_time_camera_offset": 0.0,
+        "camera_displacement": 14.361835657738608,
+        "methods": {
+          "ray": {
+            "mae": 83.96945587476631,
+            "coverage_percent": 100.0,
+            "changed_percent": 0.0,
+            "inference_seconds": 9.062959958999954
+          },
+          "patch_rotation": {
+            "mae": 83.96945587476631,
+            "coverage_percent": 100.0,
+            "changed_percent": 0.0,
+            "inference_seconds": 13.021141192999949
+          },
+          "patch_depth": {
+            "mae": 83.96945587476631,
+            "coverage_percent": 100.0,
+            "changed_percent": 0.0,
+            "inference_seconds": 12.637565256000016
+          }
+        },
+        "nearest_visible_frame_distances": [
+          71,
+          58,
+          45,
+          32,
+          19,
+          6,
+          7,
+          20,
+          33,
+          46,
+          59,
+          72
+        ]
+      },
+      {
+        "case": "dynamic/People_Blogs_Tom280SZpLU_0000027/obj_0005",
+        "input_frames": 241,
+        "scored_frames": [
+          0,
+          5,
+          191,
+          196,
+          202,
+          207,
+          213,
+          218,
+          224,
+          229,
+          235,
+          240
+        ],
+        "max_same_time_camera_offset": 0.0,
+        "camera_displacement": 132.3787604865715,
+        "methods": {
+          "ray": {
+            "mae": 17.462768283567577,
+            "coverage_percent": 65.50511861287983,
+            "changed_percent": 0.0,
+            "inference_seconds": 6.8456195200001275
+          },
+          "patch_rotation": {
+            "mae": 17.462768283567577,
+            "coverage_percent": 65.50511861287983,
+            "changed_percent": 0.0,
+            "inference_seconds": 9.562826343999859
+          },
+          "patch_depth": {
+            "mae": 17.461962175396987,
+            "coverage_percent": 65.50816053050468,
+            "changed_percent": 0.0030419176248707184,
+            "inference_seconds": 9.063507901999856
+          }
+        },
+        "nearest_visible_frame_distances": [
+          10,
+          5,
+          2,
+          7,
+          13,
+          18,
+          24,
+          29,
+          35,
+          40,
+          46,
+          51
+        ]
+      },
+      {
+        "case": "dynamic/People_Blogs_ct_SG301Uj0_0000033/obj_0026",
+        "input_frames": 251,
+        "scored_frames": [
+          0,
+          7,
+          13,
+          196,
+          203,
+          210,
+          216,
+          223,
+          230,
+          237,
+          243,
+          250
+        ],
+        "max_same_time_camera_offset": 0.0,
+        "camera_displacement": 7.810955431866996,
+        "methods": {
+          "ray": {
+            "mae": 85.00096753228924,
+            "coverage_percent": 100.0,
+            "changed_percent": 0.0,
+            "inference_seconds": 6.728337309999915
+          },
+          "patch_rotation": {
+            "mae": 85.00096753228924,
+            "coverage_percent": 100.0,
+            "changed_percent": 0.0,
+            "inference_seconds": 8.11672889800002
+          },
+          "patch_depth": {
+            "mae": 85.00096753228924,
+            "coverage_percent": 100.0,
+            "changed_percent": 0.0,
+            "inference_seconds": 8.055848556
+          }
+        },
+        "nearest_visible_frame_distances": [
+          14,
+          7,
+          1,
+          7,
+          14,
+          21,
+          27,
+          34,
+          41,
+          48,
+          54,
+          61
+        ]
+      },
+      {
+        "case": "dynamic/People_Blogs_WF08FXLraO0_0000037/obj_0006",
+        "input_frames": 301,
+        "scored_frames": [
+          0,
+          11,
+          23,
+          209,
+          220,
+          232,
+          243,
+          255,
+          266,
+          277,
+          289,
+          300
+        ],
+        "max_same_time_camera_offset": 0.0,
+        "camera_displacement": 36.71832192226425,
+        "methods": {
+          "ray": {
+            "mae": 66.93144839871721,
+            "coverage_percent": 24.83571545917529,
+            "changed_percent": 0.0,
+            "inference_seconds": 6.495232660000056
+          },
+          "patch_rotation": {
+            "mae": 66.93144839871721,
+            "coverage_percent": 24.83571545917529,
+            "changed_percent": 0.0,
+            "inference_seconds": 8.122928451000007
+          },
+          "patch_depth": {
+            "mae": 66.93144839871721,
+            "coverage_percent": 24.83571545917529,
+            "changed_percent": 0.0,
+            "inference_seconds": 8.075448624000046
+          }
+        },
+        "nearest_visible_frame_distances": [
+          29,
+          18,
+          6,
+          6,
+          17,
+          29,
+          40,
+          52,
+          63,
+          74,
+          86,
+          97
+        ]
+      },
+      {
+        "case": "dynamic/People_Blogs_p5g7R15lp9M_0000000/obj_0035",
+        "input_frames": 301,
+        "scored_frames": [
+          0,
+          14,
+          29,
+          186,
+          200,
+          214,
+          229,
+          243,
+          257,
+          271,
+          286,
+          300
+        ],
+        "max_same_time_camera_offset": 0.0,
+        "camera_displacement": 3.5135046923743007,
+        "methods": {
+          "ray": {
+            "mae": 24.643596204661378,
+            "coverage_percent": 95.64579813075515,
+            "changed_percent": 0.0,
+            "inference_seconds": 9.365848029000063
+          },
+          "patch_rotation": {
+            "mae": 24.643596204661378,
+            "coverage_percent": 95.64579813075515,
+            "changed_percent": 0.0,
+            "inference_seconds": 13.807606480000004
+          },
+          "patch_depth": {
+            "mae": 24.643596204661378,
+            "coverage_percent": 95.64579813075515,
+            "changed_percent": 0.0,
+            "inference_seconds": 13.838095959999919
+          }
+        },
+        "nearest_visible_frame_distances": [
+          39,
+          25,
+          10,
+          5,
+          19,
+          33,
+          48,
+          62,
+          76,
+          90,
+          105,
+          119
+        ]
+      }
+    ],
+    "summary": {
+      "ray": {
+        "mae": 59.93019331998819,
+        "coverage_percent": 64.13432204139023,
+        "changed_percent": 0.0,
+        "inference_seconds": 7.367666039999979
+      },
+      "patch_rotation": {
+        "mae": 59.93019331998819,
+        "coverage_percent": 64.13432204139023,
+        "changed_percent": 0.0,
+        "inference_seconds": 9.886184663916689
+      },
+      "patch_depth": {
+        "mae": 59.92725421294671,
+        "coverage_percent": 64.13457553452564,
+        "changed_percent": 0.010940736926029208,
+        "inference_seconds": 9.771952042833314
+      }
+    },
+    "depth_minus_ray_source_bootstrap_ci95": [
+      -0.00731025521820546,
+      0.0
+    ],
+    "scored_frames_outside_32_of_any_visible_input": 71
+  }
+}
