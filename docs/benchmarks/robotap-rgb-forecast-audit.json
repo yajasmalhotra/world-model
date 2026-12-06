@@ -1,0 +1,173 @@
+{
+  "scope": "Convenience subset of retained frozen RoboTAP predictions, not the full benchmark; gaps may include out-of-frame intervals",
+  "clips": 44,
+  "annotated_returns": 1149,
+  "all": {
+    "events": 558,
+    "already_visible_to_base_at_return": 33,
+    "last_track_age_frames_p50_p90": [
+      38.5,
+      135.3
+    ],
+    "fraction_older_than_16": 0.7078853046594982,
+    "mean_px": {
+      "hold": 47.172677204768114,
+      "constant_velocity": 213.23848978452546,
+      "damped_velocity": 59.98707994690019,
+      "gated_damped_velocity": 47.29272302305276,
+      "raw_tracker_at_return": 46.213388332947886
+    },
+    "median_px": {
+      "hold": 32.375102025457416,
+      "constant_velocity": 83.45578766256999,
+      "damped_velocity": 45.637295537685034,
+      "gated_damped_velocity": 32.53040552628583,
+      "raw_tracker_at_return": 31.30251457102733
+    },
+    "within_8_px": {
+      "hold": 0.1881720430107527,
+      "constant_velocity": 0.10752688172043011,
+      "damped_velocity": 0.13620071684587814,
+      "gated_damped_velocity": 0.1827956989247312,
+      "raw_tracker_at_return": 0.22580645161290322
+    }
+  },
+  "by_gap": {
+    "1": {
+      "events": 137,
+      "already_visible_to_base_at_return": 6,
+      "last_track_age_frames_p50_p90": [
+        12.0,
+        117.0
+      ],
+      "fraction_older_than_16": 0.45985401459854014,
+      "mean_px": {
+        "hold": 35.89443716576361,
+        "constant_velocity": 121.58726076400633,
+        "damped_velocity": 45.0636216254994,
+        "gated_damped_velocity": 35.85930495952263,
+        "raw_tracker_at_return": 35.63350620689835
+      },
+      "median_px": {
+        "hold": 14.978114187268519,
+        "constant_velocity": 34.68961564667318,
+        "damped_velocity": 26.002625284703537,
+        "gated_damped_velocity": 14.481029887974316,
+        "raw_tracker_at_return": 14.635749414633976
+      },
+      "within_8_px": {
+        "hold": 0.35036496350364965,
+        "constant_velocity": 0.26277372262773724,
+        "damped_velocity": 0.291970802919708,
+        "gated_damped_velocity": 0.35036496350364965,
+        "raw_tracker_at_return": 0.3722627737226277
+      }
+    },
+    "9": {
+      "events": 163,
+      "already_visible_to_base_at_return": 11,
+      "last_track_age_frames_p50_p90": [
+        24.0,
+        102.80000000000001
+      ],
+      "fraction_older_than_16": 0.6380368098159509,
+      "mean_px": {
+        "hold": 35.750871719122536,
+        "constant_velocity": 144.98421654495408,
+        "damped_velocity": 47.53726224976351,
+        "gated_damped_velocity": 36.03676279817238,
+        "raw_tracker_at_return": 35.01377739874332
+      },
+      "median_px": {
+        "hold": 27.606026689649777,
+        "constant_velocity": 58.86800960008664,
+        "damped_velocity": 36.86785920341244,
+        "gated_damped_velocity": 27.606026689649777,
+        "raw_tracker_at_return": 26.974651008076414
+      },
+      "within_8_px": {
+        "hold": 0.19631901840490798,
+        "constant_velocity": 0.09815950920245399,
+        "damped_velocity": 0.13496932515337423,
+        "gated_damped_velocity": 0.17791411042944785,
+        "raw_tracker_at_return": 0.22699386503067484
+      }
+    },
+    "25": {
+      "events": 258,
+      "already_visible_to_base_at_return": 16,
+      "last_track_age_frames_p50_p90": [
+        67.5,
+        165.20000000000005
+      ],
+      "fraction_older_than_16": 0.8837209302325582,
+      "mean_px": {
+        "hold": 60.3776120090466,
+        "constant_velocity": 305.0278886754607,
+        "damped_velocity": 75.77713449986608,
+        "gated_damped_velocity": 60.47528035390206,
+        "raw_tracker_at_return": 58.90711094358406
+      },
+      "median_px": {
+        "hold": 48.471566873892755,
+        "constant_velocity": 138.07271037383597,
+        "damped_velocity": 64.10001640847028,
+        "gated_damped_velocity": 48.66373086832303,
+        "raw_tracker_at_return": 48.238024464101116
+      },
+      "within_8_px": {
+        "hold": 0.09689922480620156,
+        "constant_velocity": 0.031007751937984496,
+        "damped_velocity": 0.05426356589147287,
+        "gated_damped_velocity": 0.09689922480620156,
+        "raw_tracker_at_return": 0.14728682170542637
+      }
+    }
+  },
+  "clip_names": [
+    "gear1-basket_front_right_rgb_img",
+    "gear_v2_11-basket_front_left_rgb_img-1",
+    "gear_v2_11-wrist_back_rgb_img-1",
+    "gear_v2_15-wrist_front_rgb_img-1",
+    "gear_v2_6-wrist_back_rgb_img-2",
+    "gear_v2_8-basket_front_right_rgb_img-1",
+    "gear_v2_9-basket_front_right_rgb_img-0",
+    "nist_nuts_bolts1-robot0_camera1_rgb_img",
+    "nist_nuts_bolts2-robot0_camera0_rgb_img",
+    "plush5-robot0_camera1_rgb_img",
+    "gear_v2_0-basket_front_left_rgb_img-0",
+    "gear_v2_11-basket_front_right_rgb_img-1",
+    "gear_v2_17-wrist_front_rgb_img-0",
+    "gear_v2_4-basket_back_left_rgb_img-2",
+    "plush1-robot0_camera0_rgb_img",
+    "shoe_colors-sawyer_camera3_rgb_img",
+    "sketchy4-pixels_basket_front_left",
+    "sketchy4-pixels_basket_front_right",
+    "gear_v2_14-basket_front_left_rgb_img-1",
+    "gear_v2_4-basket_front_right_rgb_img-0",
+    "sketchy4-pixels_basket_back_left",
+    "gear_v2_10-basket_front_left_rgb_img-0",
+    "gear_v2_11-basket_back_left_rgb_img-0",
+    "gear_v2_11-basket_back_left_rgb_img-1",
+    "gear_v2_14-basket_front_right_rgb_img-0",
+    "gear_v2_17-basket_back_left_rgb_img-0",
+    "gear_v2_3-wrist_back_rgb_img-0",
+    "gear_v2_6-wrist_front_rgb_img-0",
+    "gear_v2_9-basket_back_left_rgb_img-0",
+    "gear_v2_9-wrist_back_rgb_img-0",
+    "gearsblocks1-basket_front_right_rgb_img",
+    "nist_board2-robot0_camera2_rgb_img",
+    "shoe_colors-sawyer_camera2_rgb_img",
+    "gear_v2_0-wrist_back_rgb_img-0",
+    "gear_v2_1-wrist_front_rgb_img-1",
+    "gear_v2_12-basket_back_left_rgb_img-0",
+    "gear_v2_14-basket_back_left_rgb_img-1",
+    "gear_v2_14-wrist_back_rgb_img-0",
+    "gear_v2_17-basket_front_right_rgb_img-2",
+    "gear_v2_8-wrist_back_rgb_img-0",
+    "gearsblocks2-wrist_back_rgb_img",
+    "gearsblocks3-basket_front_right_rgb_img",
+    "shoe_tall-sawyer_camera0_rgb_img",
+    "sketchy1-pixels_basket_front_right"
+  ]
+}

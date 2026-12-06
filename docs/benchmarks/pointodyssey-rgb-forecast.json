@@ -1,0 +1,208 @@
+{
+  "protocol": {
+    "image_size": 256,
+    "window_frames": 160,
+    "max_points_per_window": 72,
+    "prefix_frames": 8,
+    "damping_tau_frames": 12.0,
+    "gated_max_age": 16,
+    "gated_max_median_speed": 3.0,
+    "gated_max_shift": 12.0,
+    "gated_scatter_rule": "median step scatter <= max(0.75 px, 0.75 * median speed)"
+  },
+  "scenes": 2,
+  "windows": 24,
+  "by_gap": {
+    "1-8": {
+      "events": 3167,
+      "already_visible_to_base_at_return": 20,
+      "last_track_age_frames_p50_p90": [
+        46.0,
+        107.0
+      ],
+      "fraction_older_than_16": 0.783391221976634,
+      "mean_px": {
+        "hold": 39.55543653809082,
+        "constant_velocity": 94.92678604170365,
+        "damped_velocity": 46.31366179406428,
+        "gated_damped_velocity": 39.56670547885055,
+        "raw_tracker_at_return": 39.54378438958005
+      },
+      "median_px": {
+        "hold": 21.41707239839055,
+        "constant_velocity": 42.71314113695986,
+        "damped_velocity": 25.62481709182356,
+        "gated_damped_velocity": 21.467360271117062,
+        "raw_tracker_at_return": 21.404251730767548
+      },
+      "within_8_px": {
+        "hold": 0.1913482791285128,
+        "constant_velocity": 0.14903694347963373,
+        "damped_velocity": 0.19261130407325544,
+        "gated_damped_velocity": 0.19008525418377012,
+        "raw_tracker_at_return": 0.19229554783706979
+      }
+    },
+    "9-24": {
+      "events": 246,
+      "already_visible_to_base_at_return": 3,
+      "last_track_age_frames_p50_p90": [
+        48.5,
+        102.0
+      ],
+      "fraction_older_than_16": 0.7804878048780488,
+      "mean_px": {
+        "hold": 31.869943884630057,
+        "constant_velocity": 87.77279447168996,
+        "damped_velocity": 39.96899867847108,
+        "gated_damped_velocity": 32.160680052299334,
+        "raw_tracker_at_return": 31.837524392086767
+      },
+      "median_px": {
+        "hold": 19.07100369418304,
+        "constant_velocity": 42.18714810686922,
+        "damped_velocity": 22.980015527539244,
+        "gated_damped_velocity": 19.394642997835994,
+        "raw_tracker_at_return": 19.07100369418304
+      },
+      "within_8_px": {
+        "hold": 0.17479674796747968,
+        "constant_velocity": 0.11788617886178862,
+        "damped_velocity": 0.16666666666666666,
+        "gated_damped_velocity": 0.16260162601626016,
+        "raw_tracker_at_return": 0.17886178861788618
+      }
+    },
+    "25-plus": {
+      "events": 102,
+      "already_visible_to_base_at_return": 0,
+      "last_track_age_frames_p50_p90": [
+        47.0,
+        115.30000000000004
+      ],
+      "fraction_older_than_16": 0.8137254901960784,
+      "mean_px": {
+        "hold": 45.15936175437443,
+        "constant_velocity": 169.71122673727334,
+        "damped_velocity": 61.410026563121605,
+        "gated_damped_velocity": 45.12032210565507,
+        "raw_tracker_at_return": 45.15936175437443
+      },
+      "median_px": {
+        "hold": 26.212277545276997,
+        "constant_velocity": 57.75780204445228,
+        "damped_velocity": 28.56833624941068,
+        "gated_damped_velocity": 26.212277545276997,
+        "raw_tracker_at_return": 26.212277545276997
+      },
+      "within_8_px": {
+        "hold": 0.14705882352941177,
+        "constant_velocity": 0.10784313725490197,
+        "damped_velocity": 0.1568627450980392,
+        "gated_damped_velocity": 0.1568627450980392,
+        "raw_tracker_at_return": 0.14705882352941177
+      }
+    }
+  },
+  "all": {
+    "events": 3515,
+    "already_visible_to_base_at_return": 23,
+    "last_track_age_frames_p50_p90": [
+      46.0,
+      107.0
+    ],
+    "fraction_older_than_16": 0.7840682788051209,
+    "mean_px": {
+      "hold": 39.180178836614154,
+      "constant_velocity": 96.59624010279171,
+      "damped_velocity": 46.307699370168805,
+      "gated_damped_velocity": 39.209546628495616,
+      "raw_tracker_at_return": 39.16741139721181
+    },
+    "median_px": {
+      "hold": 21.344383878572145,
+      "constant_velocity": 43.296704491107526,
+      "damped_velocity": 25.593782927497756,
+      "gated_damped_velocity": 21.417159725738735,
+      "raw_tracker_at_return": 21.30435639713287
+    },
+    "within_8_px": {
+      "hold": 0.18890469416785205,
+      "constant_velocity": 0.14566145092460883,
+      "damped_velocity": 0.18975817923186344,
+      "gated_damped_velocity": 0.18719772403982932,
+      "raw_tracker_at_return": 0.19004267425320057
+    }
+  },
+  "by_scene": {
+    "r4_new_f": {
+      "events": 522,
+      "already_visible_to_base_at_return": 4,
+      "last_track_age_frames_p50_p90": [
+        42.0,
+        114.80000000000007
+      ],
+      "fraction_older_than_16": 0.7241379310344828,
+      "mean_px": {
+        "hold": 32.383049935342314,
+        "constant_velocity": 146.88041665543238,
+        "damped_velocity": 48.430802909847216,
+        "gated_damped_velocity": 32.34354381405901,
+        "raw_tracker_at_return": 32.36531907907383
+      },
+      "median_px": {
+        "hold": 20.882937464437344,
+        "constant_velocity": 31.65869778461423,
+        "damped_velocity": 20.811274937140144,
+        "gated_damped_velocity": 20.882937464437344,
+        "raw_tracker_at_return": 20.882937464437344
+      },
+      "within_8_px": {
+        "hold": 0.22030651340996169,
+        "constant_velocity": 0.2049808429118774,
+        "damped_velocity": 0.22413793103448276,
+        "gated_damped_velocity": 0.22988505747126436,
+        "raw_tracker_at_return": 0.21839080459770116
+      }
+    },
+    "scene_d78_0318_3rd": {
+      "events": 2993,
+      "already_visible_to_base_at_return": 19,
+      "last_track_age_frames_p50_p90": [
+        47.0,
+        107.0
+      ],
+      "fraction_older_than_16": 0.7945205479452054,
+      "mean_px": {
+        "hold": 40.36564535397597,
+        "constant_velocity": 87.82633025966481,
+        "damped_velocity": 45.93741535823708,
+        "gated_damped_velocity": 40.40702523495599,
+        "raw_tracker_at_return": 40.353743568968596
+      },
+      "median_px": {
+        "hold": 21.52058027665794,
+        "constant_velocity": 45.25957431527693,
+        "damped_velocity": 27.072039498062466,
+        "gated_damped_velocity": 21.565519771846624,
+        "raw_tracker_at_return": 21.43184343211735
+      },
+      "within_8_px": {
+        "hold": 0.18342799866354828,
+        "constant_velocity": 0.13531573671901104,
+        "damped_velocity": 0.18376211159371866,
+        "gated_damped_velocity": 0.1797527564316739,
+        "raw_tracker_at_return": 0.18509856331440028
+      }
+    }
+  },
+  "totals": {
+    "annotated_returns": 14598,
+    "eligible_returns": 3515,
+    "point_queries": 1728,
+    "point_frames": 259128,
+    "decode_s": 15.18723110399992,
+    "track_s": 27.718985621000115,
+    "forecast_s": 0.015710251000200515
+  }
+}

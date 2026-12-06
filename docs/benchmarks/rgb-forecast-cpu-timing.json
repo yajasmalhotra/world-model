@@ -1,0 +1,22 @@
+{
+  "clip_windows": 24,
+  "queries_per_run": 257400,
+  "platform": "x86_64",
+  "runs": [
+    {
+      "scalar_three_priors_s": 1.3525910270000168,
+      "batched_four_priors_s": 0.07877841100003025,
+      "predictions": 63718
+    },
+    {
+      "scalar_three_priors_s": 1.2737184520001392,
+      "batched_four_priors_s": 0.07140013999992334,
+      "predictions": 63718
+    },
+    {
+      "scalar_three_priors_s": 1.270063618999984,
+      "batched_four_priors_s": 0.051498466000111875,
+      "predictions": 63718
+    }
+  ]
+}
