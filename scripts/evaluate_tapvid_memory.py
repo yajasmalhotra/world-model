@@ -110,7 +110,7 @@ def reacquire(frame, patch, predicted, age):
     return np.array([x0+xx+6, y0+yy+6], dtype=np.float32)
 
 
-def predict_all(frames, query, matrices, mode):
+def predict_all(frames, query, matrices, mode, *, fallback=None, audit=None):
     """Point predictions depend only on video and the point's own initial query."""
     n, tmax = len(query), len(frames)
     pos = np.zeros((n, 2), dtype=np.float32)
@@ -141,6 +141,10 @@ def predict_all(frames, query, matrices, mode):
             age[accepted] = 0
             for idx in np.r_[lost, tracked[~good]]:
                 match = reacquire(frame, patches[idx], forecast[idx], age[idx])
+                if audit is not None:
+                    audit(idx, t, frame, patches[idx], forecast[idx], age[idx], match)
+                if match is None and fallback is not None:
+                    match = fallback(frame, patches[idx], forecast[idx], age[idx])
                 if match is not None:
                     pos[idx] = match
                     age[idx] = 0

@@ -1,0 +1,138 @@
+{
+  "horizons": [
+    0,
+    2,
+    4,
+    8
+  ],
+  "output_order": [
+    "denominator",
+    "baseline",
+    "global_fallback"
+  ],
+  "groups": {
+    "r4_new_f": {
+      "windows": 6,
+      "counts": [
+        [
+          1563,
+          234,
+          234
+        ],
+        [
+          871,
+          115,
+          115
+        ],
+        [
+          658,
+          78,
+          78
+        ],
+        [
+          460,
+          49,
+          49
+        ]
+      ],
+      "false_visible": [
+        15987,
+        3813,
+        3827
+      ],
+      "summed_tracking_seconds": [
+        9.811900721999962,
+        26.28086600399996
+      ],
+      "baseline_missed_return_diagnostics": {
+        "competing_peak_or_nearby_match": 4,
+        "low_texture_template": 40,
+        "no_local_search": 107,
+        "outside_center_crop": 329,
+        "weak_true_location": 849
+      }
+    },
+    "scene_d78_0318_3rd": {
+      "windows": 18,
+      "counts": [
+        [
+          13035,
+          5321,
+          5321
+        ],
+        [
+          6835,
+          2801,
+          2801
+        ],
+        [
+          4750,
+          1961,
+          1961
+        ],
+        [
+          2893,
+          1226,
+          1226
+        ]
+      ],
+      "false_visible": [
+        53478,
+        25828,
+        25945
+      ],
+      "summed_tracking_seconds": [
+        20.99884801299993,
+        56.340612136000004
+      ],
+      "baseline_missed_return_diagnostics": {
+        "competing_peak_or_nearby_match": 499,
+        "low_texture_template": 704,
+        "no_local_search": 1151,
+        "outside_center_crop": 1041,
+        "weak_true_location": 4319
+      }
+    },
+    "combined": {
+      "windows": 24,
+      "counts": [
+        [
+          14598,
+          5555,
+          5555
+        ],
+        [
+          7706,
+          2916,
+          2916
+        ],
+        [
+          5408,
+          2039,
+          2039
+        ],
+        [
+          3353,
+          1275,
+          1275
+        ]
+      ],
+      "false_visible": [
+        69465,
+        29641,
+        29772
+      ],
+      "summed_tracking_seconds": [
+        30.81074873499989,
+        82.62147813999997
+      ],
+      "baseline_missed_return_diagnostics": {
+        "competing_peak_or_nearby_match": 503,
+        "low_texture_template": 744,
+        "no_local_search": 1258,
+        "outside_center_crop": 1370,
+        "weak_true_location": 5168
+      }
+    }
+  }
+}
