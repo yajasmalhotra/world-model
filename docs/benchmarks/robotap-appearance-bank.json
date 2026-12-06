@@ -1,0 +1,364 @@
+{
+  "horizons": [
+    0,
+    2,
+    4,
+    8
+  ],
+  "open_loop_hidden_horizons": [
+    1,
+    4,
+    8,
+    16
+  ],
+  "groups": {
+    "0": {
+      "clips": 6,
+      "denominators": [
+        165,
+        161,
+        153,
+        142
+      ],
+      "hidden_frames": 12198,
+      "modes": {
+        "baseline": {
+          "hits": [
+            15,
+            24,
+            30,
+            36
+          ],
+          "false_visible": 5942,
+          "seconds": 3.0117777700000374,
+          "writes": 0,
+          "recoveries": 0,
+          "macro_average_jaccard": 0.5216100090647104
+        },
+        "ungated": {
+          "hits": [
+            17,
+            25,
+            31,
+            35
+          ],
+          "false_visible": 6481,
+          "seconds": 5.993097722000016,
+          "writes": 2555,
+          "recoveries": 54,
+          "macro_average_jaccard": 0.5183137709704412
+        },
+        "gated": {
+          "hits": [
+            18,
+            26,
+            31,
+            36
+          ],
+          "false_visible": 6557,
+          "seconds": 5.727345265999929,
+          "writes": 1351,
+          "recoveries": 56,
+          "macro_average_jaccard": 0.517715371256292
+        }
+      }
+    },
+    "1": {
+      "clips": 6,
+      "denominators": [
+        178,
+        171,
+        161,
+        146
+      ],
+      "hidden_frames": 11872,
+      "modes": {
+        "baseline": {
+          "hits": [
+            29,
+            35,
+            34,
+            31
+          ],
+          "false_visible": 4215,
+          "seconds": 4.800568650999935,
+          "writes": 0,
+          "recoveries": 0,
+          "macro_average_jaccard": 0.377850526040677
+        },
+        "ungated": {
+          "hits": [
+            30,
+            36,
+            36,
+            34
+          ],
+          "false_visible": 5316,
+          "seconds": 9.724399259000052,
+          "writes": 2415,
+          "recoveries": 122,
+          "macro_average_jaccard": 0.3746344916083511
+        },
+        "gated": {
+          "hits": [
+            30,
+            37,
+            36,
+            32
+          ],
+          "false_visible": 4673,
+          "seconds": 9.118710805999967,
+          "writes": 1127,
+          "recoveries": 112,
+          "macro_average_jaccard": 0.3803878504065617
+        }
+      }
+    },
+    "2": {
+      "clips": 6,
+      "denominators": [
+        265,
+        258,
+        251,
+        224
+      ],
+      "hidden_frames": 23131,
+      "modes": {
+        "baseline": {
+          "hits": [
+            31,
+            37,
+            41,
+            40
+          ],
+          "false_visible": 7039,
+          "seconds": 8.129954379999901,
+          "writes": 0,
+          "recoveries": 0,
+          "macro_average_jaccard": 0.4692538887821441
+        },
+        "ungated": {
+          "hits": [
+            35,
+            43,
+            47,
+            44
+          ],
+          "false_visible": 11040,
+          "seconds": 16.470574433999957,
+          "writes": 3937,
+          "recoveries": 124,
+          "macro_average_jaccard": 0.45841345300817743
+        },
+        "gated": {
+          "hits": [
+            37,
+            46,
+            50,
+            49
+          ],
+          "false_visible": 8991,
+          "seconds": 18.155446925000035,
+          "writes": 1767,
+          "recoveries": 102,
+          "macro_average_jaccard": 0.46690314240908076
+        }
+      }
+    },
+    "3": {
+      "clips": 6,
+      "denominators": [
+        130,
+        130,
+        125,
+        102
+      ],
+      "hidden_frames": 11613,
+      "modes": {
+        "baseline": {
+          "hits": [
+            31,
+            50,
+            53,
+            42
+          ],
+          "false_visible": 3770,
+          "seconds": 3.827943884000092,
+          "writes": 0,
+          "recoveries": 0,
+          "macro_average_jaccard": 0.612387080847924
+        },
+        "ungated": {
+          "hits": [
+            26,
+            46,
+            48,
+            39
+          ],
+          "false_visible": 5352,
+          "seconds": 8.730695050000008,
+          "writes": 2814,
+          "recoveries": 84,
+          "macro_average_jaccard": 0.5964812856106481
+        },
+        "gated": {
+          "hits": [
+            29,
+            48,
+            51,
+            42
+          ],
+          "false_visible": 4186,
+          "seconds": 8.935205015000008,
+          "writes": 1715,
+          "recoveries": 51,
+          "macro_average_jaccard": 0.6075366282203983
+        }
+      }
+    },
+    "4": {
+      "clips": 6,
+      "denominators": [
+        172,
+        163,
+        157,
+        143
+      ],
+      "hidden_frames": 21163,
+      "modes": {
+        "baseline": {
+          "hits": [
+            18,
+            24,
+            27,
+            27
+          ],
+          "false_visible": 3894,
+          "seconds": 6.538461365999979,
+          "writes": 0,
+          "recoveries": 0,
+          "macro_average_jaccard": 0.43127956958826935
+        },
+        "ungated": {
+          "hits": [
+            24,
+            28,
+            31,
+            30
+          ],
+          "false_visible": 6590,
+          "seconds": 15.153669698999977,
+          "writes": 1873,
+          "recoveries": 194,
+          "macro_average_jaccard": 0.4110939903252051
+        },
+        "gated": {
+          "hits": [
+            21,
+            27,
+            29,
+            28
+          ],
+          "false_visible": 6233,
+          "seconds": 13.043868185000008,
+          "writes": 1200,
+          "recoveries": 144,
+          "macro_average_jaccard": 0.41466686402127745
+        }
+      }
+    }
+  },
+  "aggregate": {
+    "clips": 30,
+    "denominators": [
+      910,
+      883,
+      847,
+      757
+    ],
+    "hidden_frames": 79977,
+    "modes": {
+      "baseline": {
+        "hits": [
+          124,
+          170,
+          185,
+          176
+        ],
+        "false_visible": 24860,
+        "seconds": 26.308706050999945,
+        "writes": 0,
+        "recoveries": 0,
+        "macro_average_jaccard": 0.48247621486474496
+      },
+      "ungated": {
+        "hits": [
+          132,
+          178,
+          193,
+          182
+        ],
+        "false_visible": 34779,
+        "seconds": 56.07243616400001,
+        "writes": 13594,
+        "recoveries": 578,
+        "macro_average_jaccard": 0.4717873983045646
+      },
+      "gated": {
+        "hits": [
+          135,
+          184,
+          197,
+          187
+        ],
+        "false_visible": 30640,
+        "seconds": 54.98057619699995,
+        "writes": 7160,
+        "recoveries": 465,
+        "macro_average_jaccard": 0.47744197126272214
+      }
+    }
+  },
+  "clip_ids_in_each_split": {
+    "0": [
+      "gear1-basket_front_right_rgb_img",
+      "gear_v2_11-basket_front_left_rgb_img-1",
+      "gear_v2_8-basket_front_right_rgb_img-1",
+      "gear_v2_9-basket_front_right_rgb_img-0",
+      "nist_nuts_bolts2-robot0_camera0_rgb_img",
+      "plush5-robot0_camera1_rgb_img"
+    ],
+    "1": [
+      "gear_v2_11-basket_front_right_rgb_img-1",
+      "gear_v2_17-wrist_front_rgb_img-0",
+      "gear_v2_4-basket_back_left_rgb_img-2",
+      "shoe_colors-sawyer_camera3_rgb_img",
+      "sketchy4-pixels_basket_front_left",
+      "sketchy4-pixels_basket_front_right"
+    ],
+    "2": [
+      "15402003961862946817",
+      "gear_v2_14-basket_front_left_rgb_img-1",
+      "gear_v2_17-basket_front_left_rgb_img-0",
+      "gear_v2_4-basket_front_right_rgb_img-0",
+      "gear_v2_8-wrist_front_rgb_img-0",
+      "sketchy4-pixels_basket_back_left"
+    ],
+    "3": [
+      "gear_v2_11-basket_back_left_rgb_img-0",
+      "gear_v2_11-basket_back_left_rgb_img-1",
+      "gear_v2_14-basket_front_right_rgb_img-0",
+      "gear_v2_9-basket_back_left_rgb_img-0",
+      "gearsblocks1-basket_front_right_rgb_img",
+      "shoe_colors-sawyer_camera2_rgb_img"
+    ],
+    "4": [
+      "gear_v2_1-wrist_front_rgb_img-1",
+      "gear_v2_12-basket_back_left_rgb_img-0",
+      "gear_v2_8-wrist_back_rgb_img-0",
+      "gearsblocks2-wrist_back_rgb_img",
+      "shoe_tall-sawyer_camera0_rgb_img",
+      "sketchy1-pixels_basket_front_right"
+    ]
+  }
+}

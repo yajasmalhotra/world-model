@@ -110,7 +110,7 @@ def reacquire(frame, patch, predicted, age):
     return np.array([x0+xx+6, y0+yy+6], dtype=np.float32)
 
 
-def predict_all(frames, query, matrices, mode, *, fallback=None, audit=None):
+def predict_all(frames, query, matrices, mode, *, fallback=None, audit=None, memory=None):
     """Point predictions depend only on video and the point's own initial query."""
     n, tmax = len(query), len(frames)
     pos = np.zeros((n, 2), dtype=np.float32)
@@ -139,10 +139,14 @@ def predict_all(frames, query, matrices, mode, *, fallback=None, audit=None):
             vel[accepted] = .65*vel[accepted] + .35*(estimate[good] - prior[accepted])
             visible[accepted] = True
             age[accepted] = 0
+            if memory is not None:
+                memory.observe(t, frame, accepted, pos, np.r_[lost, tracked[~good]])
             for idx in np.r_[lost, tracked[~good]]:
                 match = reacquire(frame, patches[idx], forecast[idx], age[idx])
                 if audit is not None:
                     audit(idx, t, frame, patches[idx], forecast[idx], age[idx], match)
+                if match is None and memory is not None:
+                    match = memory.recover(idx, frame, forecast[idx], age[idx])
                 if match is None and fallback is not None:
                     match = fallback(frame, patches[idx], forecast[idx], age[idx])
                 if match is not None:
@@ -153,6 +157,8 @@ def predict_all(frames, query, matrices, mode, *, fallback=None, audit=None):
         for idx in np.flatnonzero(tquery == t):
             pos[idx] = query[idx, [2, 1]]
             patches[idx] = patch_at(frame, pos[idx])
+            if memory is not None:
+                memory.initialize(idx, patches[idx])
             visible[idx] = True
         tracks[:, t] = pos
         hidden[:, t] = ~visible
