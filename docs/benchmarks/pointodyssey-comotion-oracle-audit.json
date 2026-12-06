@@ -1,0 +1,70 @@
+{
+  "by_source": {
+    "ani12_new_f": {
+      "cases": 154,
+      "emitted_changed": 36,
+      "emitted_oracle_error": 1183.9205322265625,
+      "emitted_actual_error_saved": 50.98527526855469,
+      "camera_error": 7801.00927734375
+    },
+    "dancingroom1": {
+      "cases": 284,
+      "emitted_changed": 28,
+      "emitted_oracle_error": 257.44721603393555,
+      "emitted_actual_error_saved": -3.1464271545410156,
+      "camera_error": 1289.3704833984375
+    },
+    "egobody_egocentric": {
+      "cases": 83,
+      "emitted_changed": 5,
+      "emitted_oracle_error": 133.60575103759766,
+      "emitted_actual_error_saved": 11.856326818466187,
+      "camera_error": 624.6434478759766
+    },
+    "ani2": {
+      "cases": 178,
+      "emitted_changed": 26,
+      "emitted_oracle_error": 619.5264587402344,
+      "emitted_actual_error_saved": 37.168025970458984,
+      "camera_error": 6275.53271484375
+    },
+    "seminar_g110_0315": {
+      "cases": 29,
+      "emitted_changed": 11,
+      "emitted_oracle_error": 107.69723892211914,
+      "emitted_actual_error_saved": -54.47489356994629,
+      "camera_error": 295.17201232910156
+    },
+    "ani14_new_": {
+      "cases": 109,
+      "emitted_changed": 9,
+      "emitted_oracle_error": 195.51189422607422,
+      "emitted_actual_error_saved": 3.109109878540039,
+      "camera_error": 4800.242248535156
+    },
+    "anima5_s": {
+      "cases": 192,
+      "emitted_changed": 24,
+      "emitted_oracle_error": 583.4588623046875,
+      "emitted_actual_error_saved": 11.799932479858398,
+      "camera_error": 9212.51513671875
+    },
+    "cab_e": {
+      "cases": 56,
+      "emitted_changed": 3,
+      "emitted_oracle_error": 70.43597412109375,
+      "emitted_actual_error_saved": 16.750762939453125,
+      "camera_error": 305.00585174560547
+    }
+  },
+  "oracle_error_pixels": 22.766837931520097,
+  "oracle_relative_gain_vs_screen": 0.07566364835135966,
+  "h8_events": 1085,
+  "source_groups": 8,
+  "support_changed": 142,
+  "oracle_relative_gain_vs_camera": 0.11423083697486987,
+  "observed_relative_gain_vs_camera": -0.0039766483510240294,
+  "relative_gain_vs_screen": -0.047690745613813604,
+  "relative_gain_vs_shuffled": -0.0002472978388743249,
+  "all_controls_runtime_ratio": 2.445649881359289
+}

@@ -24,6 +24,7 @@ class NaturalCoMotionTests(unittest.TestCase):
 
     def test_group_alternate_camera_names(self):
         self.assertEqual(source_id("dancingroom1_3rd2"),source_id("dancingroom1_1st"))
+        self.assertEqual(source_id("seminar_g110_0315_ego1"),source_id("seminar_g110_0315_3rd"))
 
 
 if __name__=="__main__":

@@ -127,7 +127,7 @@ def cases(visible,valid,tq):
                 yield j,begin,begin+7
 
 
-def visit(train,query,target,valid,vis,cache=None,causal=False):
+def visit(train,query,target,valid,vis,cache=None,causal=False,audit=False):
     s=perf_counter()
     direct,occ=predict_all(train,query,None,"screen_hold")
     base_s=perf_counter()-s
@@ -150,7 +150,7 @@ def visit(train,query,target,valid,vis,cache=None,causal=False):
     allpred=np.concatenate((direct[None],pred))
     errors=np.linalg.norm(allpred[:,j,t]-target[j,t],axis=-1)
     move=np.linalg.norm(target[j,t]-target[j,start-1],axis=-1)>=4.
-    return dict(cases=len(cand),error_sum=errors.sum(axis=1).tolist(),
+    result=dict(cases=len(cand),error_sum=errors.sum(axis=1).tolist(),
                 support_used=int(used[0,j,t].sum()),shuffled_used=int(used[1,j,t].sum()),
                 tracker_lost=int(occ[j,t].sum()),coverage_ever=int(sum(used[0,k,b:e+1].any() for k,b,e in cand)),
                 moving=int(move.sum()),moving_error_sum=errors[:,move].sum(axis=1).tolist(),
@@ -158,9 +158,15 @@ def visit(train,query,target,valid,vis,cache=None,causal=False):
                 age_bins={label:[int(m.sum()),*errors[:,m].sum(axis=1).tolist()]
                           for label,m in {"direct_visible":ages[j,t]==0,"lost_1_8":(ages[j,t]>0)&(ages[j,t]<=8),"lost_gt8":ages[j,t]>8}.items()},
                 base_seconds=base_s,extra_seconds=extra_s)
+    if audit:
+        changed=np.linalg.norm(allpred[2,j,t]-allpred[1,j,t],axis=-1)>1e-4
+        result.update(emitted_changed=int(changed.sum()),
+                      emitted_oracle_error=float(errors[1,changed].sum()),
+                      emitted_actual_error_saved=float((errors[1,changed]-errors[2,changed]).sum()))
+    return result
 
 
-def cached_window(p,rgb):
+def cached_window(p,rgb,audit=False):
     scene,offset=p.stem.rsplit("-",1)
     st=int(offset)
     with np.load(p,allow_pickle=False) as z:
@@ -168,10 +174,10 @@ def cached_window(p,rgb):
     frames=[decode(rgb/scene/f"rgb_{t:05d}.jpg") for t in range(st,st+gt.shape[1])]
     i=np.arange(len(tq))
     q=np.column_stack((tq,gt[i,tq,1],gt[i,tq,0]))
-    return visit(frames,q,gt,good,ann,(xy,occ),causal=st==0)
+    return visit(frames,q,gt,good,ann,(xy,occ),causal=st==0,audit=audit)
 
 
-def native_window(path,offset):
+def native_window(path,offset,audit=False):
     files=[path/f"rgb_{t:05d}.jpg" for t in range(offset,offset+WINDOW)]
     if not all(f.exists() for f in files):
         raise ValueError(f"Missing fixed frame window: {path.name}/{offset}")
@@ -194,11 +200,11 @@ def native_window(path,offset):
     tq=np.argmax(ann,axis=1)
     i=np.arange(len(tq))
     query=np.column_stack((tq,gt[i,tq,1],gt[i,tq,0]))
-    return visit([decode(f) for f in files],query,gt,valid,ann,causal=offset==0)
+    return visit([decode(f) for f in files],query,gt,valid,ann,causal=offset==0,audit=audit)
 
 
 def source_id(name):
-    return re.sub(r"(?:_(?:1st\d*|3rd\d*|cam\d+|view\d+))+$","",name.lower())
+    return re.sub(r"(?:_(?:1st\d*|3rd\d*|ego\d*|cam\d+|view\d+))+$","",name.lower())
 
 
 def summarize(rows):
@@ -225,6 +231,7 @@ def main():
     p.add_argument("--rgb",type=Path)
     p.add_argument("--holdout",type=Path)
     p.add_argument("--output",type=Path,required=True)
+    p.add_argument("--audit",action="store_true",help="Add emitted support-vs-camera coverage counters")
     args=p.parse_args()
     cv2.setNumThreads(1)
     rows=[]
@@ -232,12 +239,13 @@ def main():
         for f in sorted(args.dev_cache.glob("*-[0-9]*.npz")):
             scene,offset=f.stem.rsplit("-",1)
             if int(offset) not in (0,160): continue
-            rows.append(dict(source=source_id(scene),scene=scene,start=int(offset),**cached_window(f,args.rgb)))
+            rows.append(dict(source=source_id(scene),scene=scene,start=int(offset),**cached_window(f,args.rgb,audit=args.audit)))
     elif args.holdout and not args.dev_cache:
         manifest=json.loads((args.holdout/"manifest.json").read_text())
         groups={}
+        excluded={source_id(x) for x in ("r4_new_f","scene_d78_0318_3rd")}
         for n,size in sorted(manifest["scenes"].items()):
-            if size==321:
+            if size==321 and source_id(n) not in excluded:
                 groups.setdefault(source_id(n),n)
         selected=sorted(groups,key=lambda k:stable_int("comotion-heldout-v1:"+k))[:8]
         if len(selected)!=8:
@@ -245,7 +253,7 @@ def main():
         for s in selected:
             name=groups[s]
             for offset in (0,160):
-                r=native_window(args.holdout/name,offset)
+                r=native_window(args.holdout/name,offset,audit=args.audit)
                 rows.append(dict(source=s,scene=name,start=offset,**r))
                 print(name,offset,r["cases"],flush=True)
     else:
