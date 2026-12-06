@@ -1,0 +1,2880 @@
+{
+  "demo": {
+    "dataset_sha256": "60eb6239c57a9877900c269d14637c2b6eece8fa280f59e4592324c6392031b6",
+    "checkpoint_sha256": "87c1e752cf5ce56e3e2f7da460aeb4d40fc826d04ef2939bade86a5c7495377f",
+    "dev": {
+      "videos": 13,
+      "queries": 280,
+      "scores": {
+        "adaptive:0.10@0.32": {
+          "average_jaccard": 0.6315556791232431,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.9028527638824492
+        },
+        "adaptive:0.10@0.38": {
+          "average_jaccard": 0.6356340249284455,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.9030414945800006
+        },
+        "adaptive:0.10@0.44": {
+          "average_jaccard": 0.6377329953331677,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.9030222422441473
+        },
+        "adaptive:0.10@0.50": {
+          "average_jaccard": 0.6378948008019543,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.8998439573032596
+        },
+        "adaptive:0.10@0.56": {
+          "average_jaccard": 0.6378849784605957,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.8940211738489723
+        },
+        "adaptive:0.10@0.62": {
+          "average_jaccard": 0.6368061467666626,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.8877122121573839
+        },
+        "adaptive:0.10@0.68": {
+          "average_jaccard": 0.6333652128708256,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.8770046292619598
+        },
+        "adaptive:0.20@0.32": {
+          "average_jaccard": 0.6299997568299524,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.9017695880819853
+        },
+        "adaptive:0.20@0.38": {
+          "average_jaccard": 0.6347877426210052,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.902901871674577
+        },
+        "adaptive:0.20@0.44": {
+          "average_jaccard": 0.6364837535363418,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.901486746370707
+        },
+        "adaptive:0.20@0.50": {
+          "average_jaccard": 0.637331167365204,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.8985877634493833
+        },
+        "adaptive:0.20@0.56": {
+          "average_jaccard": 0.6371507931276599,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.8927227629226224
+        },
+        "adaptive:0.20@0.62": {
+          "average_jaccard": 0.6363235402929756,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.886124223461516
+        },
+        "adaptive:0.20@0.68": {
+          "average_jaccard": 0.6337301830427363,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.8772327332674815
+        },
+        "adaptive:0.35@0.32": {
+          "average_jaccard": 0.6245873133329337,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.8974406405744725
+        },
+        "adaptive:0.35@0.38": {
+          "average_jaccard": 0.6319818510921983,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.9016175528701627
+        },
+        "adaptive:0.35@0.44": {
+          "average_jaccard": 0.6348609287204778,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.9001767310511188
+        },
+        "adaptive:0.35@0.50": {
+          "average_jaccard": 0.6355398492383253,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.8951610494782584
+        },
+        "adaptive:0.35@0.56": {
+          "average_jaccard": 0.6358455899617884,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.8905575700592976
+        },
+        "adaptive:0.35@0.62": {
+          "average_jaccard": 0.635040673078077,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.8842673748839405
+        },
+        "adaptive:0.35@0.68": {
+          "average_jaccard": 0.6282254193581651,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.8688318727164028
+        },
+        "confidence@0.32": {
+          "average_jaccard": 0.6331902959511957,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.9039792026895495
+        },
+        "confidence@0.38": {
+          "average_jaccard": 0.6357749884095873,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.9030631640595147
+        },
+        "confidence@0.44": {
+          "average_jaccard": 0.6382170410166453,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.9033470364165999
+        },
+        "confidence@0.50": {
+          "average_jaccard": 0.6383955979895717,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.9003057711780387
+        },
+        "confidence@0.56": {
+          "average_jaccard": 0.6378575695205588,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.8944291202779655
+        },
+        "confidence@0.62": {
+          "average_jaccard": 0.6371438721447379,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.8885296288389732
+        },
+        "confidence@0.68": {
+          "average_jaccard": 0.6336160033431942,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.8776121631697479
+        },
+        "query:0.10@0.32": {
+          "average_jaccard": 0.6324098308318583,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.9034890350395057
+        },
+        "query:0.10@0.38": {
+          "average_jaccard": 0.636015383507183,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.9031144122897184
+        },
+        "query:0.10@0.44": {
+          "average_jaccard": 0.6383267460146678,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.9036501165393902
+        },
+        "query:0.10@0.50": {
+          "average_jaccard": 0.6383446834566774,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.8992843886324215
+        },
+        "query:0.10@0.56": {
+          "average_jaccard": 0.6379607823976262,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.8933990456270821
+        },
+        "query:0.10@0.62": {
+          "average_jaccard": 0.6366151031164144,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.8863594403788404
+        },
+        "query:0.10@0.68": {
+          "average_jaccard": 0.6321371498905182,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.8732001586057775
+        },
+        "query:0.20@0.32": {
+          "average_jaccard": 0.6312675981117983,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.9018292678275013
+        },
+        "query:0.20@0.38": {
+          "average_jaccard": 0.6359143078564388,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.9037264720214976
+        },
+        "query:0.20@0.44": {
+          "average_jaccard": 0.637551866577468,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.9015168365319995
+        },
+        "query:0.20@0.50": {
+          "average_jaccard": 0.6381860004060406,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.8974833242109523
+        },
+        "query:0.20@0.56": {
+          "average_jaccard": 0.6376307249240002,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.8911825589387276
+        },
+        "query:0.20@0.62": {
+          "average_jaccard": 0.6352663476275849,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.8820282644439718
+        },
+        "query:0.20@0.68": {
+          "average_jaccard": 0.6304568027940027,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.8669966321435923
+        },
+        "query:0.35@0.32": {
+          "average_jaccard": 0.6288504421025339,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.9011326222852298
+        },
+        "query:0.35@0.38": {
+          "average_jaccard": 0.6341935567862323,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.9020957237970726
+        },
+        "query:0.35@0.44": {
+          "average_jaccard": 0.6357606783999571,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.8979433551213938
+        },
+        "query:0.35@0.50": {
+          "average_jaccard": 0.6360356080535611,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.8919302810692117
+        },
+        "query:0.35@0.56": {
+          "average_jaccard": 0.6354620527298395,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.8856300452063153
+        },
+        "query:0.35@0.62": {
+          "average_jaccard": 0.6301878515031654,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.8695478454123973
+        },
+        "query:0.35@0.68": {
+          "average_jaccard": 0.6123610990578399,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.8366729986115288
+        },
+        "tapir_default": {
+          "average_jaccard": 0.6383955979895717,
+          "average_pts_within_thresh": 0.7523175592976082,
+          "occlusion_accuracy": 0.9003057711780387
+        }
+      },
+      "paired_aj_delta_ci95": {
+        "confidence@0.50-vs-tapir_default": [
+          0.0,
+          0.0
+        ],
+        "query:0.10@0.50-vs-confidence@0.50": [
+          -0.0010257845923274322,
+          0.0010068557229055467
+        ],
+        "query:0.10@0.50-vs-tapir_default": [
+          -0.0010257845923274322,
+          0.0010068557229055467
+        ]
+      },
+      "per_video": [
+        {
+          "video": "car-roundabout",
+          "queries": 20,
+          "metrics": {
+            "tapir_default": {
+              "average_jaccard": 0.48828874802921585,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8675932699341624
+            },
+            "confidence@0.32": {
+              "average_jaccard": 0.48216461313945025,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8741770299926848
+            },
+            "query:0.10@0.32": {
+              "average_jaccard": 0.47885147634620606,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8756400877834675
+            },
+            "query:0.20@0.32": {
+              "average_jaccard": 0.47586056997189735,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8712509144111192
+            },
+            "query:0.35@0.32": {
+              "average_jaccard": 0.46479738398247494,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8705193855157278
+            },
+            "adaptive:0.10@0.32": {
+              "average_jaccard": 0.4775954081470015,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8741770299926848
+            },
+            "adaptive:0.20@0.32": {
+              "average_jaccard": 0.47510312328398874,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8712509144111192
+            },
+            "adaptive:0.35@0.32": {
+              "average_jaccard": 0.4595219466003795,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8639356254572056
+            },
+            "confidence@0.38": {
+              "average_jaccard": 0.4870826742207048,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8719824433065106
+            },
+            "query:0.10@0.38": {
+              "average_jaccard": 0.4856221624473827,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8741770299926848
+            },
+            "query:0.20@0.38": {
+              "average_jaccard": 0.482541618965809,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8763716166788588
+            },
+            "query:0.35@0.38": {
+              "average_jaccard": 0.4773201817202934,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8741770299926848
+            },
+            "adaptive:0.10@0.38": {
+              "average_jaccard": 0.4856221624473827,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8741770299926848
+            },
+            "adaptive:0.20@0.38": {
+              "average_jaccard": 0.4819006901026114,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8756400877834675
+            },
+            "adaptive:0.35@0.38": {
+              "average_jaccard": 0.47283187996610526,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8712509144111192
+            },
+            "confidence@0.44": {
+              "average_jaccard": 0.4880536263934895,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8712509144111192
+            },
+            "query:0.10@0.44": {
+              "average_jaccard": 0.4880536263934895,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8712509144111192
+            },
+            "query:0.20@0.44": {
+              "average_jaccard": 0.48739589911509046,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8719824433065106
+            },
+            "query:0.35@0.44": {
+              "average_jaccard": 0.48478278478218684,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8719824433065106
+            },
+            "adaptive:0.10@0.44": {
+              "average_jaccard": 0.48789567471715223,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8719824433065106
+            },
+            "adaptive:0.20@0.44": {
+              "average_jaccard": 0.4865835018302816,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8719824433065106
+            },
+            "adaptive:0.35@0.44": {
+              "average_jaccard": 0.4826893780308352,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8705193855157278
+            },
+            "confidence@0.50": {
+              "average_jaccard": 0.48828874802921585,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8675932699341624
+            },
+            "query:0.10@0.50": {
+              "average_jaccard": 0.48725345946896137,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.866861741038771
+            },
+            "query:0.20@0.50": {
+              "average_jaccard": 0.4874125587152095,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8661302121433797
+            },
+            "query:0.35@0.50": {
+              "average_jaccard": 0.48549073234334317,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8646671543525969
+            },
+            "adaptive:0.10@0.50": {
+              "average_jaccard": 0.48725345946896137,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.866861741038771
+            },
+            "adaptive:0.20@0.50": {
+              "average_jaccard": 0.4874125587152095,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8661302121433797
+            },
+            "adaptive:0.35@0.50": {
+              "average_jaccard": 0.4857919462664073,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8653986832479883
+            },
+            "confidence@0.56": {
+              "average_jaccard": 0.4867820191163871,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8639356254572056
+            },
+            "query:0.10@0.56": {
+              "average_jaccard": 0.48778958082022295,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8639356254572056
+            },
+            "query:0.20@0.56": {
+              "average_jaccard": 0.48682308088098675,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8639356254572056
+            },
+            "query:0.35@0.56": {
+              "average_jaccard": 0.4869842160620494,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8632040965618142
+            },
+            "adaptive:0.10@0.56": {
+              "average_jaccard": 0.4874291466001397,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8639356254572056
+            },
+            "adaptive:0.20@0.56": {
+              "average_jaccard": 0.48616122958524316,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8632040965618142
+            },
+            "adaptive:0.35@0.56": {
+              "average_jaccard": 0.48616122958524316,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8632040965618142
+            },
+            "confidence@0.62": {
+              "average_jaccard": 0.4854850808637778,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.858814923189466
+            },
+            "query:0.10@0.62": {
+              "average_jaccard": 0.48482075030702176,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8595464520848574
+            },
+            "query:0.20@0.62": {
+              "average_jaccard": 0.48600151202162606,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.858814923189466
+            },
+            "query:0.35@0.62": {
+              "average_jaccard": 0.48651605393400266,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8624725676664228
+            },
+            "adaptive:0.10@0.62": {
+              "average_jaccard": 0.4841582514464392,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.858814923189466
+            },
+            "adaptive:0.20@0.62": {
+              "average_jaccard": 0.4853366097225907,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8580833942940747
+            },
+            "adaptive:0.35@0.62": {
+              "average_jaccard": 0.48451112796509577,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8595464520848574
+            },
+            "confidence@0.68": {
+              "average_jaccard": 0.4846243273295445,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8566203365032918
+            },
+            "query:0.10@0.68": {
+              "average_jaccard": 0.48432237771057773,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8558888076079005
+            },
+            "query:0.20@0.68": {
+              "average_jaccard": 0.48432810058825915,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8566203365032918
+            },
+            "query:0.35@0.68": {
+              "average_jaccard": 0.49599178853441706,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8522311631309437
+            },
+            "adaptive:0.10@0.68": {
+              "average_jaccard": 0.48432237771057773,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8558888076079005
+            },
+            "adaptive:0.20@0.68": {
+              "average_jaccard": 0.48432237771057773,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.8558888076079005
+            },
+            "adaptive:0.35@0.68": {
+              "average_jaccard": 0.49163953511436687,
+              "average_pts_within_thresh": 0.6517241379310346,
+              "occlusion_accuracy": 0.858814923189466
+            }
+          }
+        },
+        {
+          "video": "motocross-jump",
+          "queries": 25,
+          "metrics": {
+            "tapir_default": {
+              "average_jaccard": 0.6415364972965667,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9231927710843374
+            },
+            "confidence@0.32": {
+              "average_jaccard": 0.634479122801538,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9246987951807228
+            },
+            "query:0.10@0.32": {
+              "average_jaccard": 0.6329490887088498,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9231927710843374
+            },
+            "query:0.20@0.32": {
+              "average_jaccard": 0.632744416318,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9262048192771084
+            },
+            "query:0.35@0.32": {
+              "average_jaccard": 0.6309203538286335,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.927710843373494
+            },
+            "adaptive:0.10@0.32": {
+              "average_jaccard": 0.631426490634286,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9246987951807228
+            },
+            "adaptive:0.20@0.32": {
+              "average_jaccard": 0.6309203538286335,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9307228915662651
+            },
+            "adaptive:0.35@0.32": {
+              "average_jaccard": 0.6273685578981427,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9292168674698795
+            },
+            "confidence@0.38": {
+              "average_jaccard": 0.6360166479682989,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9262048192771084
+            },
+            "query:0.10@0.38": {
+              "average_jaccard": 0.6360166479682989,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9262048192771084
+            },
+            "query:0.20@0.38": {
+              "average_jaccard": 0.6360166479682989,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9262048192771084
+            },
+            "query:0.35@0.38": {
+              "average_jaccard": 0.6370194266025634,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.927710843373494
+            },
+            "adaptive:0.10@0.38": {
+              "average_jaccard": 0.6360166479682989,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9262048192771084
+            },
+            "adaptive:0.20@0.38": {
+              "average_jaccard": 0.634479122801538,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.927710843373494
+            },
+            "adaptive:0.35@0.38": {
+              "average_jaccard": 0.633955068371201,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9307228915662651
+            },
+            "confidence@0.44": {
+              "average_jaccard": 0.6387587944460758,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9246987951807228
+            },
+            "query:0.10@0.44": {
+              "average_jaccard": 0.6391143944970408,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9262048192771084
+            },
+            "query:0.20@0.44": {
+              "average_jaccard": 0.6406747287408807,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9246987951807228
+            },
+            "query:0.35@0.44": {
+              "average_jaccard": 0.6412661256025837,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9231927710843374
+            },
+            "adaptive:0.10@0.44": {
+              "average_jaccard": 0.6391143944970408,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9262048192771084
+            },
+            "adaptive:0.20@0.44": {
+              "average_jaccard": 0.637561719813546,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.927710843373494
+            },
+            "adaptive:0.35@0.44": {
+              "average_jaccard": 0.634479122801538,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.927710843373494
+            },
+            "confidence@0.50": {
+              "average_jaccard": 0.6415364972965667,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9231927710843374
+            },
+            "query:0.10@0.50": {
+              "average_jaccard": 0.6450484330484331,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9246987951807228
+            },
+            "query:0.20@0.50": {
+              "average_jaccard": 0.6460144314849121,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9201807228915663
+            },
+            "query:0.35@0.50": {
+              "average_jaccard": 0.6469777273033013,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9201807228915663
+            },
+            "adaptive:0.10@0.50": {
+              "average_jaccard": 0.6418880483211883,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9246987951807228
+            },
+            "adaptive:0.20@0.50": {
+              "average_jaccard": 0.6412661256025837,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9262048192771084
+            },
+            "adaptive:0.35@0.50": {
+              "average_jaccard": 0.6412661256025837,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9262048192771084
+            },
+            "confidence@0.56": {
+              "average_jaccard": 0.6433849195874409,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9171686746987951
+            },
+            "query:0.10@0.56": {
+              "average_jaccard": 0.6459391191959403,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9156626506024096
+            },
+            "query:0.20@0.56": {
+              "average_jaccard": 0.6459391191959403,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9156626506024096
+            },
+            "query:0.35@0.56": {
+              "average_jaccard": 0.6472476129250979,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9171686746987951
+            },
+            "adaptive:0.10@0.56": {
+              "average_jaccard": 0.6453214624704272,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9171686746987951
+            },
+            "adaptive:0.20@0.56": {
+              "average_jaccard": 0.6443250803432199,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9186746987951807
+            },
+            "adaptive:0.35@0.56": {
+              "average_jaccard": 0.6450229725663635,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9216867469879518
+            },
+            "confidence@0.62": {
+              "average_jaccard": 0.645263391730239,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9126506024096386
+            },
+            "query:0.10@0.62": {
+              "average_jaccard": 0.6455995718398903,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9141566265060241
+            },
+            "query:0.20@0.62": {
+              "average_jaccard": 0.6462248504952618,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9126506024096386
+            },
+            "query:0.35@0.62": {
+              "average_jaccard": 0.6362996799593097,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.8960843373493976
+            },
+            "adaptive:0.10@0.62": {
+              "average_jaccard": 0.6455995718398903,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9141566265060241
+            },
+            "adaptive:0.20@0.62": {
+              "average_jaccard": 0.6455995718398903,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9141566265060241
+            },
+            "adaptive:0.35@0.62": {
+              "average_jaccard": 0.6424931807621346,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9126506024096386
+            },
+            "confidence@0.68": {
+              "average_jaccard": 0.6455599257825104,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9096385542168675
+            },
+            "query:0.10@0.68": {
+              "average_jaccard": 0.6455599257825104,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9096385542168675
+            },
+            "query:0.20@0.68": {
+              "average_jaccard": 0.647541739680912,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9081325301204819
+            },
+            "query:0.35@0.68": {
+              "average_jaccard": 0.6179861757148403,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.875
+            },
+            "adaptive:0.10@0.68": {
+              "average_jaccard": 0.6455599257825104,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9096385542168675
+            },
+            "adaptive:0.20@0.68": {
+              "average_jaccard": 0.6446543461593567,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.9096385542168675
+            },
+            "adaptive:0.35@0.68": {
+              "average_jaccard": 0.6266031215189567,
+              "average_pts_within_thresh": 0.721276595744681,
+              "occlusion_accuracy": 0.8885542168674698
+            }
+          }
+        },
+        {
+          "video": "soapbox",
+          "queries": 25,
+          "metrics": {
+            "tapir_default": {
+              "average_jaccard": 0.5976180571809546,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.8271111111111111
+            },
+            "confidence@0.32": {
+              "average_jaccard": 0.6089247203525731,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.8546666666666667
+            },
+            "query:0.10@0.32": {
+              "average_jaccard": 0.6098135319405384,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.8555555555555555
+            },
+            "query:0.20@0.32": {
+              "average_jaccard": 0.6099380209297037,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.8551111111111112
+            },
+            "query:0.35@0.32": {
+              "average_jaccard": 0.606349439571882,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.8528888888888889
+            },
+            "adaptive:0.10@0.32": {
+              "average_jaccard": 0.6094223516302446,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.856
+            },
+            "adaptive:0.20@0.32": {
+              "average_jaccard": 0.6087102651061329,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.86
+            },
+            "adaptive:0.35@0.32": {
+              "average_jaccard": 0.604137433748236,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.8577777777777778
+            },
+            "confidence@0.38": {
+              "average_jaccard": 0.608464660659341,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.8497777777777777
+            },
+            "query:0.10@0.38": {
+              "average_jaccard": 0.6087535469480125,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.8488888888888889
+            },
+            "query:0.20@0.38": {
+              "average_jaccard": 0.6077381609446413,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.8475555555555555
+            },
+            "query:0.35@0.38": {
+              "average_jaccard": 0.6062713797805726,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.844
+            },
+            "adaptive:0.10@0.38": {
+              "average_jaccard": 0.6086534759176164,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.8502222222222222
+            },
+            "adaptive:0.20@0.38": {
+              "average_jaccard": 0.6093708135343027,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.8524444444444444
+            },
+            "adaptive:0.35@0.38": {
+              "average_jaccard": 0.6064897735045132,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.8546666666666667
+            },
+            "confidence@0.44": {
+              "average_jaccard": 0.5997491134393146,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.8355555555555556
+            },
+            "query:0.10@0.44": {
+              "average_jaccard": 0.6027828668436209,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.8368888888888889
+            },
+            "query:0.20@0.44": {
+              "average_jaccard": 0.603072133215747,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.8342222222222222
+            },
+            "query:0.35@0.44": {
+              "average_jaccard": 0.602784553812843,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.8266666666666667
+            },
+            "adaptive:0.10@0.44": {
+              "average_jaccard": 0.6041208978413959,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.8413333333333334
+            },
+            "adaptive:0.20@0.44": {
+              "average_jaccard": 0.6030402542642168,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.8408888888888889
+            },
+            "adaptive:0.35@0.44": {
+              "average_jaccard": 0.6068059547863112,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.8475555555555555
+            },
+            "confidence@0.50": {
+              "average_jaccard": 0.5976180571809546,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.8271111111111111
+            },
+            "query:0.10@0.50": {
+              "average_jaccard": 0.5969876300507898,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.8222222222222222
+            },
+            "query:0.20@0.50": {
+              "average_jaccard": 0.5968615562355932,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.8186666666666667
+            },
+            "query:0.35@0.50": {
+              "average_jaccard": 0.5919618390434185,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.8075555555555556
+            },
+            "adaptive:0.10@0.50": {
+              "average_jaccard": 0.5985855739225978,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.8288888888888889
+            },
+            "adaptive:0.20@0.50": {
+              "average_jaccard": 0.6000987514236407,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.8306666666666667
+            },
+            "adaptive:0.35@0.50": {
+              "average_jaccard": 0.6018285505276645,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.8324444444444444
+            },
+            "confidence@0.56": {
+              "average_jaccard": 0.5936493449706848,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.8133333333333334
+            },
+            "query:0.10@0.56": {
+              "average_jaccard": 0.5925943313247182,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.8102222222222222
+            },
+            "query:0.20@0.56": {
+              "average_jaccard": 0.5897399465715961,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.8044444444444444
+            },
+            "query:0.35@0.56": {
+              "average_jaccard": 0.5765323479075372,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.7857777777777778
+            },
+            "adaptive:0.10@0.56": {
+              "average_jaccard": 0.5954057820461391,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.8155555555555556
+            },
+            "adaptive:0.20@0.56": {
+              "average_jaccard": 0.5956080056511011,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.8182222222222222
+            },
+            "adaptive:0.35@0.56": {
+              "average_jaccard": 0.5955383972425119,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.8191111111111111
+            },
+            "confidence@0.62": {
+              "average_jaccard": 0.58230324246359,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.7937777777777778
+            },
+            "query:0.10@0.62": {
+              "average_jaccard": 0.579755540035667,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.7902222222222223
+            },
+            "query:0.20@0.62": {
+              "average_jaccard": 0.5726310412004074,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.7808888888888889
+            },
+            "query:0.35@0.62": {
+              "average_jaccard": 0.559600226660444,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.7644444444444445
+            },
+            "adaptive:0.10@0.62": {
+              "average_jaccard": 0.5872876793749946,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.8013333333333333
+            },
+            "adaptive:0.20@0.62": {
+              "average_jaccard": 0.585694464254352,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.7991111111111111
+            },
+            "adaptive:0.35@0.62": {
+              "average_jaccard": 0.586554998407103,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.8013333333333333
+            },
+            "confidence@0.68": {
+              "average_jaccard": 0.5682570891979,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.7751111111111111
+            },
+            "query:0.10@0.68": {
+              "average_jaccard": 0.5619925080986093,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.7657777777777778
+            },
+            "query:0.20@0.68": {
+              "average_jaccard": 0.554483040412441,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.7551111111111111
+            },
+            "query:0.35@0.68": {
+              "average_jaccard": 0.5337292073323187,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.7262222222222222
+            },
+            "adaptive:0.10@0.68": {
+              "average_jaccard": 0.5693059939268201,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.7773333333333333
+            },
+            "adaptive:0.20@0.68": {
+              "average_jaccard": 0.5705661241332083,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.7795555555555556
+            },
+            "adaptive:0.35@0.68": {
+              "average_jaccard": 0.5691197809411925,
+              "average_pts_within_thresh": 0.7236858379715523,
+              "occlusion_accuracy": 0.7782222222222223
+            }
+          }
+        },
+        {
+          "video": "dogs-jump",
+          "queries": 25,
+          "metrics": {
+            "tapir_default": {
+              "average_jaccard": 0.6339467618621917,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.9069293478260869
+            },
+            "confidence@0.32": {
+              "average_jaccard": 0.6367681376242801,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.9259510869565217
+            },
+            "query:0.10@0.32": {
+              "average_jaccard": 0.6357827733284769,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.9273097826086957
+            },
+            "query:0.20@0.32": {
+              "average_jaccard": 0.6328457717628971,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.9266304347826086
+            },
+            "query:0.35@0.32": {
+              "average_jaccard": 0.6221667350246853,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.9198369565217391
+            },
+            "adaptive:0.10@0.32": {
+              "average_jaccard": 0.6358510552867227,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.9293478260869565
+            },
+            "adaptive:0.20@0.32": {
+              "average_jaccard": 0.6335761982765424,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.9300271739130435
+            },
+            "adaptive:0.35@0.32": {
+              "average_jaccard": 0.6211061636792989,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.9211956521739131
+            },
+            "confidence@0.38": {
+              "average_jaccard": 0.6369501977539913,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.921875
+            },
+            "query:0.10@0.38": {
+              "average_jaccard": 0.6397875970172461,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.9273097826086957
+            },
+            "query:0.20@0.38": {
+              "average_jaccard": 0.6367820784799101,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.9259510869565217
+            },
+            "query:0.35@0.38": {
+              "average_jaccard": 0.6283363246081772,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.920516304347826
+            },
+            "adaptive:0.10@0.38": {
+              "average_jaccard": 0.639407766061357,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.9273097826086957
+            },
+            "adaptive:0.20@0.38": {
+              "average_jaccard": 0.6368423362692659,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.9266304347826086
+            },
+            "adaptive:0.35@0.38": {
+              "average_jaccard": 0.6270956449596309,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.9211956521739131
+            },
+            "confidence@0.44": {
+              "average_jaccard": 0.6368750697766055,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.9171195652173914
+            },
+            "query:0.10@0.44": {
+              "average_jaccard": 0.6385386363856064,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.921875
+            },
+            "query:0.20@0.44": {
+              "average_jaccard": 0.636289911360772,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.9198369565217391
+            },
+            "query:0.35@0.44": {
+              "average_jaccard": 0.6347027688408697,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.9211956521739131
+            },
+            "adaptive:0.10@0.44": {
+              "average_jaccard": 0.6380663514784516,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.921875
+            },
+            "adaptive:0.20@0.44": {
+              "average_jaccard": 0.637357361176176,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.9225543478260869
+            },
+            "adaptive:0.35@0.44": {
+              "average_jaccard": 0.6343483535812041,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.923233695652174
+            },
+            "confidence@0.50": {
+              "average_jaccard": 0.6339467618621917,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.9069293478260869
+            },
+            "query:0.10@0.50": {
+              "average_jaccard": 0.632803966953088,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.9069293478260869
+            },
+            "query:0.20@0.50": {
+              "average_jaccard": 0.635352951267468,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.9150815217391305
+            },
+            "query:0.35@0.50": {
+              "average_jaccard": 0.6336140402746946,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.9150815217391305
+            },
+            "adaptive:0.10@0.50": {
+              "average_jaccard": 0.6329437551512995,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.907608695652174
+            },
+            "adaptive:0.20@0.50": {
+              "average_jaccard": 0.6349361823172532,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.9157608695652174
+            },
+            "adaptive:0.35@0.50": {
+              "average_jaccard": 0.6343378878616515,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.9177989130434783
+            },
+            "confidence@0.56": {
+              "average_jaccard": 0.6278279148904548,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.8980978260869565
+            },
+            "query:0.10@0.56": {
+              "average_jaccard": 0.6295098783745756,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.9014945652173914
+            },
+            "query:0.20@0.56": {
+              "average_jaccard": 0.6303409600479655,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.9021739130434783
+            },
+            "query:0.35@0.56": {
+              "average_jaccard": 0.6304908243086983,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.904891304347826
+            },
+            "adaptive:0.10@0.56": {
+              "average_jaccard": 0.6295098783745756,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.9014945652173914
+            },
+            "adaptive:0.20@0.56": {
+              "average_jaccard": 0.6306199722978365,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.9035326086956522
+            },
+            "adaptive:0.35@0.56": {
+              "average_jaccard": 0.6327874145297849,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.9130434782608695
+            },
+            "confidence@0.62": {
+              "average_jaccard": 0.622324286177288,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.889266304347826
+            },
+            "query:0.10@0.62": {
+              "average_jaccard": 0.622939068240626,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.889266304347826
+            },
+            "query:0.20@0.62": {
+              "average_jaccard": 0.6233087719188739,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.8899456521739131
+            },
+            "query:0.35@0.62": {
+              "average_jaccard": 0.6253302021413618,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.8858695652173914
+            },
+            "adaptive:0.10@0.62": {
+              "average_jaccard": 0.622025782016952,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.8885869565217391
+            },
+            "adaptive:0.20@0.62": {
+              "average_jaccard": 0.6243817438677081,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.8926630434782609
+            },
+            "adaptive:0.35@0.62": {
+              "average_jaccard": 0.6288122849415064,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.9001358695652174
+            },
+            "confidence@0.68": {
+              "average_jaccard": 0.6123021044019559,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.8729619565217391
+            },
+            "query:0.10@0.68": {
+              "average_jaccard": 0.615502437910737,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.873641304347826
+            },
+            "query:0.20@0.68": {
+              "average_jaccard": 0.6159345633105477,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.8702445652173914
+            },
+            "query:0.35@0.68": {
+              "average_jaccard": 0.6145092686445615,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.8668478260869565
+            },
+            "adaptive:0.10@0.68": {
+              "average_jaccard": 0.616635817649571,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.8777173913043478
+            },
+            "adaptive:0.20@0.68": {
+              "average_jaccard": 0.6187654869128796,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.8797554347826086
+            },
+            "adaptive:0.35@0.68": {
+              "average_jaccard": 0.6154599744921649,
+              "average_pts_within_thresh": 0.7454379562043795,
+              "occlusion_accuracy": 0.8729619565217391
+            }
+          }
+        },
+        {
+          "video": "india",
+          "queries": 25,
+          "metrics": {
+            "tapir_default": {
+              "average_jaccard": 0.6410007374174138,
+              "average_pts_within_thresh": 0.7534954407294834,
+              "occlusion_accuracy": 0.9325
+            },
+            "confidence@0.32": {
+              "average_jaccard": 0.6466635510746649,
+              "average_pts_within_thresh": 0.7534954407294834,
+              "occlusion_accuracy": 0.9435
+            },
+            "query:0.10@0.32": {
+              "average_jaccard": 0.6463244269115859,
+              "average_pts_within_thresh": 0.7534954407294834,
+              "occlusion_accuracy": 0.9435
+            },
+            "query:0.20@0.32": {
+              "average_jaccard": 0.645568404355749,
+              "average_pts_within_thresh": 0.7534954407294834,
+              "occlusion_accuracy": 0.9445
+            },
+            "query:0.35@0.32": {
+              "average_jaccard": 0.6453246369499147,
+              "average_pts_within_thresh": 0.7534954407294834,
+              "occlusion_accuracy": 0.945
+            },
+            "adaptive:0.10@0.32": {
+              "average_jaccard": 0.6457214901318056,
+              "average_pts_within_thresh": 0.7534954407294834,
+              "occlusion_accuracy": 0.9435
+            },
+            "adaptive:0.20@0.32": {
+              "average_jaccard": 0.643667953905583,
+              "average_pts_within_thresh": 0.7534954407294834,
+              "occlusion_accuracy": 0.943
+            },
+            "adaptive:0.35@0.32": {
+              "average_jaccard": 0.6411704492994209,
+              "average_pts_within_thresh": 0.7534954407294834,
+              "occlusion_accuracy": 0.942
+            },
+            "confidence@0.38": {
+              "average_jaccard": 0.6487774132365423,
+              "average_pts_within_thresh": 0.7534954407294834,
+              "occlusion_accuracy": 0.944
+            },
+            "query:0.10@0.38": {
+              "average_jaccard": 0.6484991125851417,
+              "average_pts_within_thresh": 0.7534954407294834,
+              "occlusion_accuracy": 0.944
+            },
+            "query:0.20@0.38": {
+              "average_jaccard": 0.6486108368886698,
+              "average_pts_within_thresh": 0.7534954407294834,
+              "occlusion_accuracy": 0.945
+            },
+            "query:0.35@0.38": {
+              "average_jaccard": 0.648339242747718,
+              "average_pts_within_thresh": 0.7534954407294834,
+              "occlusion_accuracy": 0.947
+            },
+            "adaptive:0.10@0.38": {
+              "average_jaccard": 0.6478888159193165,
+              "average_pts_within_thresh": 0.7534954407294834,
+              "occlusion_accuracy": 0.944
+            },
+            "adaptive:0.20@0.38": {
+              "average_jaccard": 0.649147735261491,
+              "average_pts_within_thresh": 0.7534954407294834,
+              "occlusion_accuracy": 0.947
+            },
+            "adaptive:0.35@0.38": {
+              "average_jaccard": 0.6463673429670187,
+              "average_pts_within_thresh": 0.7534954407294834,
+              "occlusion_accuracy": 0.946
+            },
+            "confidence@0.44": {
+              "average_jaccard": 0.6463710634978986,
+              "average_pts_within_thresh": 0.7534954407294834,
+              "occlusion_accuracy": 0.939
+            },
+            "query:0.10@0.44": {
+              "average_jaccard": 0.648285133413877,
+              "average_pts_within_thresh": 0.7534954407294834,
+              "occlusion_accuracy": 0.9415
+            },
+            "query:0.20@0.44": {
+              "average_jaccard": 0.6491918607346714,
+              "average_pts_within_thresh": 0.7534954407294834,
+              "occlusion_accuracy": 0.9435
+            },
+            "query:0.35@0.44": {
+              "average_jaccard": 0.6479747713210582,
+              "average_pts_within_thresh": 0.7534954407294834,
+              "occlusion_accuracy": 0.944
+            },
+            "adaptive:0.10@0.44": {
+              "average_jaccard": 0.6485884505368542,
+              "average_pts_within_thresh": 0.7534954407294834,
+              "occlusion_accuracy": 0.942
+            },
+            "adaptive:0.20@0.44": {
+              "average_jaccard": 0.6497502141955958,
+              "average_pts_within_thresh": 0.7534954407294834,
+              "occlusion_accuracy": 0.9445
+            },
+            "adaptive:0.35@0.44": {
+              "average_jaccard": 0.6481756427769432,
+              "average_pts_within_thresh": 0.7534954407294834,
+              "occlusion_accuracy": 0.945
+            },
+            "confidence@0.50": {
+              "average_jaccard": 0.6410007374174138,
+              "average_pts_within_thresh": 0.7534954407294834,
+              "occlusion_accuracy": 0.9325
+            },
+            "query:0.10@0.50": {
+              "average_jaccard": 0.6417054862669105,
+              "average_pts_within_thresh": 0.7534954407294834,
+              "occlusion_accuracy": 0.9335
+            },
+            "query:0.20@0.50": {
+              "average_jaccard": 0.6436011869154386,
+              "average_pts_within_thresh": 0.7534954407294834,
+              "occlusion_accuracy": 0.936
+            },
+            "query:0.35@0.50": {
+              "average_jaccard": 0.6468947960655926,
+              "average_pts_within_thresh": 0.7534954407294834,
+              "occlusion_accuracy": 0.9365
+            },
+            "adaptive:0.10@0.50": {
+              "average_jaccard": 0.6417951902664651,
+              "average_pts_within_thresh": 0.7534954407294834,
+              "occlusion_accuracy": 0.9335
+            },
+            "adaptive:0.20@0.50": {
+              "average_jaccard": 0.6451883419518948,
+              "average_pts_within_thresh": 0.7534954407294834,
+              "occlusion_accuracy": 0.9375
+            },
+            "adaptive:0.35@0.50": {
+              "average_jaccard": 0.6476812881714112,
+              "average_pts_within_thresh": 0.7534954407294834,
+              "occlusion_accuracy": 0.939
+            },
+            "confidence@0.56": {
+              "average_jaccard": 0.6392709931898465,
+              "average_pts_within_thresh": 0.7534954407294834,
+              "occlusion_accuracy": 0.9295
+            },
+            "query:0.10@0.56": {
+              "average_jaccard": 0.6405919642613295,
+              "average_pts_within_thresh": 0.7534954407294834,
+              "occlusion_accuracy": 0.929
+            },
+            "query:0.20@0.56": {
+              "average_jaccard": 0.6428957099503128,
+              "average_pts_within_thresh": 0.7534954407294834,
+              "occlusion_accuracy": 0.9275
+            },
+            "query:0.35@0.56": {
+              "average_jaccard": 0.6463660536444356,
+              "average_pts_within_thresh": 0.7534954407294834,
+              "occlusion_accuracy": 0.9275
+            },
+            "adaptive:0.10@0.56": {
+              "average_jaccard": 0.6407150892820367,
+              "average_pts_within_thresh": 0.7534954407294834,
+              "occlusion_accuracy": 0.93
+            },
+            "adaptive:0.20@0.56": {
+              "average_jaccard": 0.642573012618769,
+              "average_pts_within_thresh": 0.7534954407294834,
+              "occlusion_accuracy": 0.93
+            },
+            "adaptive:0.35@0.56": {
+              "average_jaccard": 0.646406553127604,
+              "average_pts_within_thresh": 0.7534954407294834,
+              "occlusion_accuracy": 0.934
+            },
+            "confidence@0.62": {
+              "average_jaccard": 0.6386702241695705,
+              "average_pts_within_thresh": 0.7534954407294834,
+              "occlusion_accuracy": 0.921
+            },
+            "query:0.10@0.62": {
+              "average_jaccard": 0.6401253639598341,
+              "average_pts_within_thresh": 0.7534954407294834,
+              "occlusion_accuracy": 0.9205
+            },
+            "query:0.20@0.62": {
+              "average_jaccard": 0.6407493902082255,
+              "average_pts_within_thresh": 0.7534954407294834,
+              "occlusion_accuracy": 0.919
+            },
+            "query:0.35@0.62": {
+  …17939 tokens truncated…_pts_within_thresh": 0.9241655540720961,
+              "occlusion_accuracy": 0.9374358974358974
+            },
+            "query:0.20@0.68": {
+              "average_jaccard": 0.815139971551903,
+              "average_pts_within_thresh": 0.9241655540720961,
+              "occlusion_accuracy": 0.9384615384615385
+            },
+            "query:0.35@0.68": {
+              "average_jaccard": 0.7530759575637915,
+              "average_pts_within_thresh": 0.9241655540720961,
+              "occlusion_accuracy": 0.884102564102564
+            },
+            "adaptive:0.10@0.68": {
+              "average_jaccard": 0.8146547662805039,
+              "average_pts_within_thresh": 0.9241655540720961,
+              "occlusion_accuracy": 0.9384615384615385
+            },
+            "adaptive:0.20@0.68": {
+              "average_jaccard": 0.815139971551903,
+              "average_pts_within_thresh": 0.9241655540720961,
+              "occlusion_accuracy": 0.9384615384615385
+            },
+            "adaptive:0.35@0.68": {
+              "average_jaccard": 0.7997895878371322,
+              "average_pts_within_thresh": 0.9241655540720961,
+              "occlusion_accuracy": 0.9251282051282051
+            }
+          }
+        },
+        {
+          "video": "scooter-black",
+          "queries": 25,
+          "metrics": {
+            "tapir_default": {
+              "average_jaccard": 0.483195922968212,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.8373305526590198
+            },
+            "confidence@0.32": {
+              "average_jaccard": 0.48826551241545496,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.8759124087591241
+            },
+            "query:0.10@0.32": {
+              "average_jaccard": 0.488818194705064,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.8738269030239834
+            },
+            "query:0.20@0.32": {
+              "average_jaccard": 0.48958445039632376,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.8686131386861314
+            },
+            "query:0.35@0.32": {
+              "average_jaccard": 0.4899478048453368,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.8633993743482794
+            },
+            "adaptive:0.10@0.32": {
+              "average_jaccard": 0.4886332912522546,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.8738269030239834
+            },
+            "adaptive:0.20@0.32": {
+              "average_jaccard": 0.48958445039632376,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.8686131386861314
+            },
+            "adaptive:0.35@0.32": {
+              "average_jaccard": 0.48917171017149413,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.8644421272158499
+            },
+            "confidence@0.38": {
+              "average_jaccard": 0.48851677308136904,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.8654848800834203
+            },
+            "query:0.10@0.38": {
+              "average_jaccard": 0.4881681179531265,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.8602711157455682
+            },
+            "query:0.20@0.38": {
+              "average_jaccard": 0.4891999195946071,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.8581856100104275
+            },
+            "query:0.35@0.38": {
+              "average_jaccard": 0.49004346522481335,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.8519290928050052
+            },
+            "adaptive:0.10@0.38": {
+              "average_jaccard": 0.4884372519335066,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.8613138686131386
+            },
+            "adaptive:0.20@0.38": {
+              "average_jaccard": 0.4882168608128824,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.8571428571428571
+            },
+            "adaptive:0.35@0.38": {
+              "average_jaccard": 0.4896615849842821,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.8540145985401459
+            },
+            "confidence@0.44": {
+              "average_jaccard": 0.486498017685937,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.8540145985401459
+            },
+            "query:0.10@0.44": {
+              "average_jaccard": 0.48736078057575194,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.8529718456725756
+            },
+            "query:0.20@0.44": {
+              "average_jaccard": 0.4870629913909242,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.8456725755995829
+            },
+            "query:0.35@0.44": {
+              "average_jaccard": 0.48085396075926423,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.8248175182481752
+            },
+            "adaptive:0.10@0.44": {
+              "average_jaccard": 0.48787772171807575,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.8540145985401459
+            },
+            "adaptive:0.20@0.44": {
+              "average_jaccard": 0.4884621320702511,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.8508863399374348
+            },
+            "adaptive:0.35@0.44": {
+              "average_jaccard": 0.4877034973152373,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.8425443169968717
+            },
+            "confidence@0.50": {
+              "average_jaccard": 0.483195922968212,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.8373305526590198
+            },
+            "query:0.10@0.50": {
+              "average_jaccard": 0.4819811520141328,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.8289885297184567
+            },
+            "query:0.20@0.50": {
+              "average_jaccard": 0.47802292069022984,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.8143899895724713
+            },
+            "query:0.35@0.50": {
+              "average_jaccard": 0.46659924705141476,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.7747653806047967
+            },
+            "adaptive:0.10@0.50": {
+              "average_jaccard": 0.4827952581328604,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.8331595411887383
+            },
+            "adaptive:0.20@0.50": {
+              "average_jaccard": 0.4833116642091223,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.8269030239833159
+            },
+            "adaptive:0.35@0.50": {
+              "average_jaccard": 0.4800373127046103,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.8133472367049009
+            },
+            "confidence@0.56": {
+              "average_jaccard": 0.47698259193409476,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.808133472367049
+            },
+            "query:0.10@0.56": {
+              "average_jaccard": 0.4709064272590064,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.7872784150156413
+            },
+            "query:0.20@0.56": {
+              "average_jaccard": 0.46310493441959616,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.7601668404588112
+            },
+            "query:0.35@0.56": {
+              "average_jaccard": 0.4473107526952356,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.7069864442127216
+            },
+            "adaptive:0.10@0.56": {
+              "average_jaccard": 0.47428105553614397,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.7966631908237748
+            },
+            "adaptive:0.20@0.56": {
+              "average_jaccard": 0.4711044717551244,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.786235662148071
+            },
+            "adaptive:0.35@0.56": {
+              "average_jaccard": 0.4663139601538363,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.7653806047966631
+            },
+            "confidence@0.62": {
+              "average_jaccard": 0.46557250155183433,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.7737226277372263
+            },
+            "query:0.10@0.62": {
+              "average_jaccard": 0.4562429754757553,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.7424400417101147
+            },
+            "query:0.20@0.62": {
+              "average_jaccard": 0.44729517094860916,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.7069864442127216
+            },
+            "query:0.35@0.62": {
+              "average_jaccard": 0.41905780820464533,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.6277372262773723
+            },
+            "adaptive:0.10@0.62": {
+              "average_jaccard": 0.46224215078333913,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.7612095933263816
+            },
+            "adaptive:0.20@0.62": {
+              "average_jaccard": 0.4606735091054112,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.7466110531803962
+            },
+            "adaptive:0.35@0.62": {
+              "average_jaccard": 0.4567851133260441,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.735140771637122
+            },
+            "confidence@0.68": {
+              "average_jaccard": 0.45166983836169805,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.7236704900938478
+            },
+            "query:0.10@0.68": {
+              "average_jaccard": 0.4408223240316967,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.6830031282586028
+            },
+            "query:0.20@0.68": {
+              "average_jaccard": 0.42513228172601536,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.6360792492179353
+            },
+            "query:0.35@0.68": {
+              "average_jaccard": 0.36517137590663207,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.5245046923879041
+            },
+            "adaptive:0.10@0.68": {
+              "average_jaccard": 0.4486070446616643,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.7111574556830031
+            },
+            "adaptive:0.20@0.68": {
+              "average_jaccard": 0.448802868818003,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.7059436913451512
+            },
+            "adaptive:0.35@0.68": {
+              "average_jaccard": 0.4303463210322046,
+              "average_pts_within_thresh": 0.605183585313175,
+              "occlusion_accuracy": 0.6746611053180396
+            }
+          }
+        },
+        {
+          "video": "horsejump-high",
+          "queries": 25,
+          "metrics": {
+            "tapir_default": {
+              "average_jaccard": 0.6688888283338222,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.9258635214827295
+            },
+            "confidence@0.32": {
+              "average_jaccard": 0.6712314995281161,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.9418702611625948
+            },
+            "query:0.10@0.32": {
+              "average_jaccard": 0.6718935142088419,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.9427127211457456
+            },
+            "query:0.20@0.32": {
+              "average_jaccard": 0.6718935142088419,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.9427127211457456
+            },
+            "query:0.35@0.32": {
+              "average_jaccard": 0.6716530795189377,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.9418702611625948
+            },
+            "adaptive:0.10@0.32": {
+              "average_jaccard": 0.672005524258654,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.9435551811288964
+            },
+            "adaptive:0.20@0.32": {
+              "average_jaccard": 0.6716022984126828,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.9435551811288964
+            },
+            "adaptive:0.35@0.32": {
+              "average_jaccard": 0.6713618208317872,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.9427127211457456
+            },
+            "confidence@0.38": {
+              "average_jaccard": 0.6684016132711725,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.9334456613310868
+            },
+            "query:0.10@0.38": {
+              "average_jaccard": 0.6697580620776661,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.9359730412805392
+            },
+            "query:0.20@0.38": {
+              "average_jaccard": 0.6709701716129512,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.93681550126369
+            },
+            "query:0.35@0.38": {
+              "average_jaccard": 0.6720949588568756,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.9401853411962932
+            },
+            "adaptive:0.10@0.38": {
+              "average_jaccard": 0.6703492482427965,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.93681550126369
+            },
+            "adaptive:0.20@0.38": {
+              "average_jaccard": 0.6711906524752677,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.9385004212299916
+            },
+            "adaptive:0.35@0.38": {
+              "average_jaccard": 0.6717995955071727,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.941027801179444
+            },
+            "confidence@0.44": {
+              "average_jaccard": 0.6684540482456264,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.9309182813816343
+            },
+            "query:0.10@0.44": {
+              "average_jaccard": 0.6679385465066593,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.9300758213984835
+            },
+            "query:0.20@0.44": {
+              "average_jaccard": 0.668623163209982,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.928390901432182
+            },
+            "query:0.35@0.44": {
+              "average_jaccard": 0.6705995193152858,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.9292333614153327
+            },
+            "adaptive:0.10@0.44": {
+              "average_jaccard": 0.6680483457306903,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.9309182813816343
+            },
+            "adaptive:0.20@0.44": {
+              "average_jaccard": 0.6693254527259934,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.9300758213984835
+            },
+            "adaptive:0.35@0.44": {
+              "average_jaccard": 0.670815240290105,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.9309182813816343
+            },
+            "confidence@0.50": {
+              "average_jaccard": 0.6688888283338222,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.9258635214827295
+            },
+            "query:0.10@0.50": {
+              "average_jaccard": 0.6687012838693321,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.9241786015164279
+            },
+            "query:0.20@0.50": {
+              "average_jaccard": 0.6685542495531512,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.9199663016006739
+            },
+            "query:0.35@0.50": {
+              "average_jaccard": 0.6674147403912067,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.9165964616680707
+            },
+            "adaptive:0.10@0.50": {
+              "average_jaccard": 0.6685003050806884,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.9250210614995787
+            },
+            "adaptive:0.20@0.50": {
+              "average_jaccard": 0.6683634886032348,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.9233361415332771
+            },
+            "adaptive:0.35@0.50": {
+              "average_jaccard": 0.6692410654904244,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.9241786015164279
+            },
+            "confidence@0.56": {
+              "average_jaccard": 0.6649756329689225,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.9106992417860151
+            },
+            "query:0.10@0.56": {
+              "average_jaccard": 0.6671989688652741,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.9149115417017691
+            },
+            "query:0.20@0.56": {
+              "average_jaccard": 0.6668103167319857,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.9140690817186183
+            },
+            "query:0.35@0.56": {
+              "average_jaccard": 0.6601073225241908,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.8980623420387531
+            },
+            "adaptive:0.10@0.56": {
+              "average_jaccard": 0.6671989688652741,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.9149115417017691
+            },
+            "adaptive:0.20@0.56": {
+              "average_jaccard": 0.666784848596586,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.9149115417017691
+            },
+            "adaptive:0.35@0.56": {
+              "average_jaccard": 0.665806150784419,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.9140690817186183
+            },
+            "confidence@0.62": {
+              "average_jaccard": 0.6629148297676711,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.9056444818871103
+            },
+            "query:0.10@0.62": {
+              "average_jaccard": 0.6621051330940331,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.9031171019376579
+            },
+            "query:0.20@0.62": {
+              "average_jaccard": 0.6583215557715978,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.8904802021903959
+            },
+            "query:0.35@0.62": {
+              "average_jaccard": 0.651071677574789,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.8584667228306655
+            },
+            "adaptive:0.10@0.62": {
+              "average_jaccard": 0.6640480536422771,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.9073294018534119
+            },
+            "adaptive:0.20@0.62": {
+              "average_jaccard": 0.6644300262508431,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.9048020219039595
+            },
+            "adaptive:0.35@0.62": {
+              "average_jaccard": 0.6623420252514787,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.8955349620893007
+            },
+            "confidence@0.68": {
+              "average_jaccard": 0.6579378626764936,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.8896377422072451
+            },
+            "query:0.10@0.68": {
+              "average_jaccard": 0.6533305480744355,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.8778433024431339
+            },
+            "query:0.20@0.68": {
+              "average_jaccard": 0.6503614063758272,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.8643639427127211
+            },
+            "query:0.35@0.68": {
+              "average_jaccard": 0.6177706164418557,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.793597304128054
+            },
+            "adaptive:0.10@0.68": {
+              "average_jaccard": 0.6566428498349373,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.8845829823083403
+            },
+            "adaptive:0.20@0.68": {
+              "average_jaccard": 0.6557664573017569,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.8820556023588879
+            },
+            "adaptive:0.35@0.68": {
+              "average_jaccard": 0.6524560998202672,
+              "average_pts_within_thresh": 0.7773972602739727,
+              "occlusion_accuracy": 0.8694187026116259
+            }
+          }
+        }
+      ]
+    },
+    "selection": {
+      "confidence": "confidence@0.50",
+      "memory": "query:0.10@0.50"
+    },
+    "holdout": {
+      "videos": 17,
+      "queries": 370,
+      "scores": {
+        "confidence@0.50": {
+          "average_jaccard": 0.5641467598287063,
+          "average_pts_within_thresh": 0.6955073298137967,
+          "occlusion_accuracy": 0.8481061574889046
+        },
+        "query:0.10@0.50": {
+          "average_jaccard": 0.564429218726117,
+          "average_pts_within_thresh": 0.6955073298137967,
+          "occlusion_accuracy": 0.8479367036372488
+        },
+        "tapir_default": {
+          "average_jaccard": 0.5641467598287063,
+          "average_pts_within_thresh": 0.6955073298137967,
+          "occlusion_accuracy": 0.8481061574889046
+        }
+      },
+      "paired_aj_delta_ci95": {
+        "confidence@0.50-vs-tapir_default": [
+          0.0,
+          0.0
+        ],
+        "query:0.10@0.50-vs-confidence@0.50": [
+          -0.0014340404759047788,
+          0.0018495062745978264
+        ],
+        "query:0.10@0.50-vs-tapir_default": [
+          -0.0014340404759047788,
+          0.0018495062745978264
+        ]
+      },
+      "per_video": [
+        {
+          "video": "goat",
+          "queries": 5,
+          "metrics": {
+            "query:0.10@0.50": {
+              "average_jaccard": 0.6493549647312754,
+              "average_pts_within_thresh": 0.7303370786516854,
+              "occlusion_accuracy": 1.0
+            },
+            "confidence@0.50": {
+              "average_jaccard": 0.6493549647312754,
+              "average_pts_within_thresh": 0.7303370786516854,
+              "occlusion_accuracy": 1.0
+            },
+            "tapir_default": {
+              "average_jaccard": 0.6493549647312754,
+              "average_pts_within_thresh": 0.7303370786516854,
+              "occlusion_accuracy": 1.0
+            }
+          }
+        },
+        {
+          "video": "breakdance",
+          "queries": 25,
+          "metrics": {
+            "query:0.10@0.50": {
+              "average_jaccard": 0.5983414143882659,
+              "average_pts_within_thresh": 0.7272455089820359,
+              "occlusion_accuracy": 0.8733401430030644
+            },
+            "confidence@0.50": {
+              "average_jaccard": 0.5966064578606391,
+              "average_pts_within_thresh": 0.7272455089820359,
+              "occlusion_accuracy": 0.8707865168539326
+            },
+            "tapir_default": {
+              "average_jaccard": 0.5966064578606391,
+              "average_pts_within_thresh": 0.7272455089820359,
+              "occlusion_accuracy": 0.8707865168539326
+            }
+          }
+        },
+        {
+          "video": "drift-chicane",
+          "queries": 25,
+          "metrics": {
+            "query:0.10@0.50": {
+              "average_jaccard": 0.6680717739277109,
+              "average_pts_within_thresh": 0.8414125200642054,
+              "occlusion_accuracy": 0.8859934853420195
+            },
+            "confidence@0.50": {
+              "average_jaccard": 0.6665885074747997,
+              "average_pts_within_thresh": 0.8414125200642054,
+              "occlusion_accuracy": 0.8843648208469055
+            },
+            "tapir_default": {
+              "average_jaccard": 0.6665885074747997,
+              "average_pts_within_thresh": 0.8414125200642054,
+              "occlusion_accuracy": 0.8843648208469055
+            }
+          }
+        },
+        {
+          "video": "drift-straight",
+          "queries": 25,
+          "metrics": {
+            "query:0.10@0.50": {
+              "average_jaccard": 0.7715760779825385,
+              "average_pts_within_thresh": 0.8757894736842105,
+              "occlusion_accuracy": 0.9857502095557418
+            },
+            "confidence@0.50": {
+              "average_jaccard": 0.7715760779825385,
+              "average_pts_within_thresh": 0.8757894736842105,
+              "occlusion_accuracy": 0.9857502095557418
+            },
+            "tapir_default": {
+              "average_jaccard": 0.7715760779825385,
+              "average_pts_within_thresh": 0.8757894736842105,
+              "occlusion_accuracy": 0.9857502095557418
+            }
+          }
+        },
+        {
+          "video": "judo",
+          "queries": 25,
+          "metrics": {
+            "query:0.10@0.50": {
+              "average_jaccard": 0.5617333540761059,
+              "average_pts_within_thresh": 0.7428571428571429,
+              "occlusion_accuracy": 0.8131188118811881
+            },
+            "confidence@0.50": {
+              "average_jaccard": 0.5567294904746805,
+              "average_pts_within_thresh": 0.7428571428571429,
+              "occlusion_accuracy": 0.8106435643564357
+            },
+            "tapir_default": {
+              "average_jaccard": 0.5567294904746805,
+              "average_pts_within_thresh": 0.7428571428571429,
+              "occlusion_accuracy": 0.8106435643564357
+            }
+          }
+        },
+        {
+          "video": "parkour",
+          "queries": 25,
+          "metrics": {
+            "query:0.10@0.50": {
+              "average_jaccard": 0.21474089817579553,
+              "average_pts_within_thresh": 0.3559962228517469,
+              "occlusion_accuracy": 0.6071987480438185
+            },
+            "confidence@0.50": {
+              "average_jaccard": 0.21849531744322598,
+              "average_pts_within_thresh": 0.3559962228517469,
+              "occlusion_accuracy": 0.6150234741784038
+            },
+            "tapir_default": {
+              "average_jaccard": 0.21849531744322598,
+              "average_pts_within_thresh": 0.3559962228517469,
+              "occlusion_accuracy": 0.6150234741784038
+            }
+          }
+        },
+        {
+          "video": "cows",
+          "queries": 10,
+          "metrics": {
+            "query:0.10@0.50": {
+              "average_jaccard": 0.8560873945545164,
+              "average_pts_within_thresh": 0.913529411764706,
+              "occlusion_accuracy": 0.9883495145631068
+            },
+            "confidence@0.50": {
+              "average_jaccard": 0.8572138655975072,
+              "average_pts_within_thresh": 0.913529411764706,
+              "occlusion_accuracy": 0.9893203883495145
+            },
+            "tapir_default": {
+              "average_jaccard": 0.8572138655975072,
+              "average_pts_within_thresh": 0.913529411764706,
+              "occlusion_accuracy": 0.9893203883495145
+            }
+          }
+        },
+        {
+          "video": "gold-fish",
+          "queries": 25,
+          "metrics": {
+            "query:0.10@0.50": {
+              "average_jaccard": 0.5510415801509131,
+              "average_pts_within_thresh": 0.6598750000000001,
+              "occlusion_accuracy": 0.9154145798553144
+            },
+            "confidence@0.50": {
+              "average_jaccard": 0.5478316487188616,
+              "average_pts_within_thresh": 0.6598750000000001,
+              "occlusion_accuracy": 0.9104062326099054
+            },
+            "tapir_default": {
+              "average_jaccard": 0.5478316487188616,
+              "average_pts_within_thresh": 0.6598750000000001,
+              "occlusion_accuracy": 0.9104062326099054
+            }
+          }
+        },
+        {
+          "video": "paragliding-launch",
+          "queries": 25,
+          "metrics": {
+            "query:0.10@0.50": {
+              "average_jaccard": 0.4305295705437313,
+              "average_pts_within_thresh": 0.5752421959095801,
+              "occlusion_accuracy": 0.6891823260538344
+            },
+            "confidence@0.50": {
+              "average_jaccard": 0.4317422981775989,
+              "average_pts_within_thresh": 0.5752421959095801,
+              "occlusion_accuracy": 0.6907059421025902
+            },
+            "tapir_default": {
+              "average_jaccard": 0.4317422981775989,
+              "average_pts_within_thresh": 0.5752421959095801,
+              "occlusion_accuracy": 0.6907059421025902
+            }
+          }
+        },
+        {
+          "video": "blackswan",
+          "queries": 5,
+          "metrics": {
+            "query:0.10@0.50": {
+              "average_jaccard": 0.9118736737961649,
+              "average_pts_within_thresh": 0.9444897959183673,
+              "occlusion_accuracy": 1.0
+            },
+            "confidence@0.50": {
+              "average_jaccard": 0.9118736737961649,
+              "average_pts_within_thresh": 0.9444897959183673,
+              "occlusion_accuracy": 1.0
+            },
+            "tapir_default": {
+              "average_jaccard": 0.9118736737961649,
+              "average_pts_within_thresh": 0.9444897959183673,
+              "occlusion_accuracy": 1.0
+            }
+          }
+        },
+        {
+          "video": "bike-packing",
+          "queries": 25,
+          "metrics": {
+            "query:0.10@0.50": {
+              "average_jaccard": 0.5329116577607834,
+              "average_pts_within_thresh": 0.6976967370441459,
+              "occlusion_accuracy": 0.8637873754152824
+            },
+            "confidence@0.50": {
+              "average_jaccard": 0.5337481217403873,
+              "average_pts_within_thresh": 0.6976967370441459,
+              "occlusion_accuracy": 0.8664451827242525
+            },
+            "tapir_default": {
+              "average_jaccard": 0.5337481217403873,
+              "average_pts_within_thresh": 0.6976967370441459,
+              "occlusion_accuracy": 0.8664451827242525
+            }
+          }
+        },
+        {
+          "video": "shooting",
+          "queries": 25,
+          "metrics": {
+            "query:0.10@0.50": {
+              "average_jaccard": 0.32503275172374757,
+              "average_pts_within_thresh": 0.5223476297968397,
+              "occlusion_accuracy": 0.7236693091732729
+            },
+            "confidence@0.50": {
+              "average_jaccard": 0.33421947128345175,
+              "average_pts_within_thresh": 0.5223476297968397,
+              "occlusion_accuracy": 0.7338618346545867
+            },
+            "tapir_default": {
+              "average_jaccard": 0.33421947128345175,
+              "average_pts_within_thresh": 0.5223476297968397,
+              "occlusion_accuracy": 0.7338618346545867
+            }
+          }
+        },
+        {
+          "video": "lab-coat",
+          "queries": 25,
+          "metrics": {
+            "query:0.10@0.50": {
+              "average_jaccard": 0.5683198000862258,
+              "average_pts_within_thresh": 0.6957377049180328,
+              "occlusion_accuracy": 0.8495652173913043
+            },
+            "confidence@0.50": {
+              "average_jaccard": 0.5681122813866031,
+              "average_pts_within_thresh": 0.6957377049180328,
+              "occlusion_accuracy": 0.8486956521739131
+            },
+            "tapir_default": {
+              "average_jaccard": 0.5681122813866031,
+              "average_pts_within_thresh": 0.6957377049180328,
+              "occlusion_accuracy": 0.8486956521739131
+            }
+          }
+        },
+        {
+          "video": "bmx-trees",
+          "queries": 25,
+          "metrics": {
+            "query:0.10@0.50": {
+              "average_jaccard": 0.4571987216109659,
+              "average_pts_within_thresh": 0.652428810720268,
+              "occlusion_accuracy": 0.7414608512874409
+            },
+            "confidence@0.50": {
+              "average_jaccard": 0.45510839395312697,
+              "average_pts_within_thresh": 0.652428810720268,
+              "occlusion_accuracy": 0.7398843930635838
+            },
+            "tapir_default": {
+              "average_jaccard": 0.45510839395312697,
+              "average_pts_within_thresh": 0.652428810720268,
+              "occlusion_accuracy": 0.7398843930635838
+            }
+          }
+        },
+        {
+          "video": "libby",
+          "queries": 25,
+          "metrics": {
+            "query:0.10@0.50": {
+              "average_jaccard": 0.30618347192568507,
+              "average_pts_within_thresh": 0.4344827586206897,
+              "occlusion_accuracy": 0.667447306791569
+            },
+            "confidence@0.50": {
+              "average_jaccard": 0.2993322071211192,
+              "average_pts_within_thresh": 0.4344827586206897,
+              "occlusion_accuracy": 0.6604215456674473
+            },
+            "tapir_default": {
+              "average_jaccard": 0.2993322071211192,
+              "average_pts_within_thresh": 0.4344827586206897,
+              "occlusion_accuracy": 0.6604215456674473
+            }
+          }
+        },
+        {
+          "video": "mbike-trick",
+          "queries": 25,
+          "metrics": {
+            "query:0.10@0.50": {
+              "average_jaccard": 0.5554874630117597,
+              "average_pts_within_thresh": 0.704005252790545,
+              "occlusion_accuracy": 0.8466666666666667
+            },
+            "confidence@0.50": {
+              "average_jaccard": 0.5558979271337179,
+              "average_pts_within_thresh": 0.704005252790545,
+              "occlusion_accuracy": 0.8492307692307692
+            },
+            "tapir_default": {
+              "average_jaccard": 0.5558979271337179,
+              "average_pts_within_thresh": 0.704005252790545,
+              "occlusion_accuracy": 0.8492307692307692
+            }
+          }
+        },
+        {
+          "video": "loading",
+          "queries": 25,
+          "metrics": {
+            "query:0.10@0.50": {
+              "average_jaccard": 0.636812149897801,
+              "average_pts_within_thresh": 0.7501513622603431,
+              "occlusion_accuracy": 0.9639794168096055
+            },
+            "confidence@0.50": {
+              "average_jaccard": 0.6360642122123087,
+              "average_pts_within_thresh": 0.7501513622603431,
+              "occlusion_accuracy": 0.9622641509433962
+            },
+            "tapir_default": {
+              "average_jaccard": 0.6360642122123087,
+              "average_pts_within_thresh": 0.7501513622603431,
+              "occlusion_accuracy": 0.9622641509433962
+            }
+          }
+        }
+      ]
+    }
+  },
+  "logistic": {
+    "development_videos": 13,
+    "holdout_videos": 17,
+    "thresholds": {
+      "confidence": 0.68,
+      "memory": 0.68
+    },
+    "development_cross_validation_aj": {
+      "confidence": {
+        "0.32": 0.6012530857335734,
+        "0.38": 0.6085494706794543,
+        "0.44": 0.6147162341818929,
+        "0.5": 0.6194633964274993,
+        "0.56": 0.6235695940746783,
+        "0.62": 0.6286063463486623,
+        "0.68": 0.6328642095529571
+      },
+      "memory": {
+        "0.32": 0.5976584765762675,
+        "0.38": 0.6039427657109528,
+        "0.44": 0.6089520476319497,
+        "0.5": 0.6154686733805093,
+        "0.56": 0.6214436944446737,
+        "0.62": 0.625525525108935,
+        "0.68": 0.630331716394143
+      }
+    },
+    "heldout_scores": {
+      "tapir_default": {
+        "average_jaccard": 0.5641467598287063,
+        "average_pts_within_thresh": 0.6955073298137967,
+        "occlusion_accuracy": 0.8481061574889046
+      },
+      "confidence": {
+        "average_jaccard": 0.5639542331922806,
+        "average_pts_within_thresh": 0.6955073298137967,
+        "occlusion_accuracy": 0.8603819255484491
+      },
+      "memory": {
+        "average_jaccard": 0.5628738972107357,
+        "average_pts_within_thresh": 0.6955073298137967,
+        "occlusion_accuracy": 0.8592539757583015
+      }
+    },
+    "appearance_delta_vs_baseline_ci95": {
+      "tapir_default": [
+        -0.0063570519949449735,
+        0.0031911740081211697
+      ],
+      "confidence": [
+        -0.0016788082570412435,
+        -0.0005282670754304222
+      ]
+    },
+    "per_video": [
+      {
+        "video": "goat",
+        "scores": {
+          "tapir_default": {
+            "average_jaccard": 0.6493549647312754,
+            "average_pts_within_thresh": 0.7303370786516854,
+            "occlusion_accuracy": 1.0
+          },
+          "confidence": {
+            "average_jaccard": 0.6493549647312754,
+            "average_pts_within_thresh": 0.7303370786516854,
+            "occlusion_accuracy": 1.0
+          },
+          "memory": {
+            "average_jaccard": 0.6493549647312754,
+            "average_pts_within_thresh": 0.7303370786516854,
+            "occlusion_accuracy": 1.0
+          }
+        }
+      },
+      {
+        "video": "breakdance",
+        "scores": {
+          "tapir_default": {
+            "average_jaccard": 0.5966064578606391,
+            "average_pts_within_thresh": 0.7272455089820359,
+            "occlusion_accuracy": 0.8707865168539326
+          },
+          "confidence": {
+            "average_jaccard": 0.5910739960920626,
+            "average_pts_within_thresh": 0.7272455089820359,
+            "occlusion_accuracy": 0.8718079673135853
+          },
+          "memory": {
+            "average_jaccard": 0.5872805418536203,
+            "average_pts_within_thresh": 0.7272455089820359,
+            "occlusion_accuracy": 0.8672114402451481
+          }
+        }
+      },
+      {
+        "video": "drift-chicane",
+        "scores": {
+          "tapir_default": {
+            "average_jaccard": 0.6665885074747997,
+            "average_pts_within_thresh": 0.8414125200642054,
+            "occlusion_accuracy": 0.8843648208469055
+          },
+          "confidence": {
+            "average_jaccard": 0.6637193438920692,
+            "average_pts_within_thresh": 0.8414125200642054,
+            "occlusion_accuracy": 0.8892508143322475
+          },
+          "memory": {
+            "average_jaccard": 0.6637193438920692,
+            "average_pts_within_thresh": 0.8414125200642054,
+            "occlusion_accuracy": 0.8892508143322475
+          }
+        }
+      },
+      {
+        "video": "drift-straight",
+        "scores": {
+          "tapir_default": {
+            "average_jaccard": 0.7715760779825385,
+            "average_pts_within_thresh": 0.8757894736842105,
+            "occlusion_accuracy": 0.9857502095557418
+          },
+          "confidence": {
+            "average_jaccard": 0.7435836227767975,
+            "average_pts_within_thresh": 0.8757894736842105,
+            "occlusion_accuracy": 0.972338642078793
+          },
+          "memory": {
+            "average_jaccard": 0.7419064161090423,
+            "average_pts_within_thresh": 0.8757894736842105,
+            "occlusion_accuracy": 0.9715004191114837
+          }
+        }
+      },
+      {
+        "video": "judo",
+        "scores": {
+          "tapir_default": {
+            "average_jaccard": 0.5567294904746805,
+            "average_pts_within_thresh": 0.7428571428571429,
+            "occlusion_accuracy": 0.8106435643564357
+          },
+          "confidence": {
+            "average_jaccard": 0.5641316423449512,
+            "average_pts_within_thresh": 0.7428571428571429,
+            "occlusion_accuracy": 0.8292079207920792
+          },
+          "memory": {
+            "average_jaccard": 0.5632867101615935,
+            "average_pts_within_thresh": 0.7428571428571429,
+            "occlusion_accuracy": 0.8304455445544554
+          }
+        }
+      },
+      {
+        "video": "parkour",
+        "scores": {
+          "tapir_default": {
+            "average_jaccard": 0.21849531744322598,
+            "average_pts_within_thresh": 0.3559962228517469,
+            "occlusion_accuracy": 0.6150234741784038
+          },
+          "confidence": {
+            "average_jaccard": 0.23564159282945588,
+            "average_pts_within_thresh": 0.3559962228517469,
+            "occlusion_accuracy": 0.6494522691705791
+          },
+          "memory": {
+            "average_jaccard": 0.2365741984328938,
+            "average_pts_within_thresh": 0.3559962228517469,
+            "occlusion_accuracy": 0.6504955659885238
+          }
+        }
+      },
+      {
+        "video": "cows",
+        "scores": {
+          "tapir_default": {
+            "average_jaccard": 0.8572138655975072,
+            "average_pts_within_thresh": 0.913529411764706,
+            "occlusion_accuracy": 0.9893203883495145
+          },
+          "confidence": {
+            "average_jaccard": 0.8485635818316594,
+            "average_pts_within_thresh": 0.913529411764706,
+            "occlusion_accuracy": 0.9786407766990292
+          },
+          "memory": {
+            "average_jaccard": 0.8481370283500379,
+            "average_pts_within_thresh": 0.913529411764706,
+            "occlusion_accuracy": 0.9786407766990292
+          }
+        }
+      },
+      {
+        "video": "gold-fish",
+        "scores": {
+          "tapir_default": {
+            "average_jaccard": 0.5478316487188616,
+            "average_pts_within_thresh": 0.6598750000000001,
+            "occlusion_accuracy": 0.9104062326099054
+          },
+          "confidence": {
+            "average_jaccard": 0.5485750709659403,
+            "average_pts_within_thresh": 0.6598750000000001,
+            "occlusion_accuracy": 0.9126321647189761
+          },
+          "memory": {
+            "average_jaccard": 0.5466577710107332,
+            "average_pts_within_thresh": 0.6598750000000001,
+            "occlusion_accuracy": 0.9104062326099054
+          }
+        }
+      },
+      {
+        "video": "paragliding-launch",
+        "scores": {
+          "tapir_default": {
+            "average_jaccard": 0.4317422981775989,
+            "average_pts_within_thresh": 0.5752421959095801,
+            "occlusion_accuracy": 0.6907059421025902
+          },
+          "confidence": {
+            "average_jaccard": 0.43749342238190697,
+            "average_pts_within_thresh": 0.5752421959095801,
+            "occlusion_accuracy": 0.7150837988826816
+          },
+          "memory": {
+            "average_jaccard": 0.4362982501870924,
+            "average_pts_within_thresh": 0.5752421959095801,
+            "occlusion_accuracy": 0.7110208227526663
+          }
+        }
+      },
+      {
+        "video": "blackswan",
+        "scores": {
+          "tapir_default": {
+            "average_jaccard": 0.9118736737961649,
+            "average_pts_within_thresh": 0.9444897959183673,
+            "occlusion_accuracy": 1.0
+          },
+          "confidence": {
+            "average_jaccard": 0.9118736737961649,
+            "average_pts_within_thresh": 0.9444897959183673,
+            "occlusion_accuracy": 1.0
+          },
+          "memory": {
+            "average_jaccard": 0.9118736737961649,
+            "average_pts_within_thresh": 0.9444897959183673,
+            "occlusion_accuracy": 1.0
+          }
+        }
+      },
+      {
+        "video": "bike-packing",
+        "scores": {
+          "tapir_default": {
+            "average_jaccard": 0.5337481217403873,
+            "average_pts_within_thresh": 0.6976967370441459,
+            "occlusion_accuracy": 0.8664451827242525
+          },
+          "confidence": {
+            "average_jaccard": 0.5417195561935501,
+            "average_pts_within_thresh": 0.6976967370441459,
+            "occlusion_accuracy": 0.8850498338870432
+          },
+          "memory": {
+            "average_jaccard": 0.5415478984141477,
+            "average_pts_within_thresh": 0.6976967370441459,
+            "occlusion_accuracy": 0.8863787375415283
+          }
+        }
+      },
+      {
+        "video": "shooting",
+        "scores": {
+          "tapir_default": {
+            "average_jaccard": 0.33421947128345175,
+            "average_pts_within_thresh": 0.5223476297968397,
+            "occlusion_accuracy": 0.7338618346545867
+          },
+          "confidence": {
+            "average_jaccard": 0.346817297972614,
+            "average_pts_within_thresh": 0.5223476297968397,
+            "occlusion_accuracy": 0.7893544733861835
+          },
+          "memory": {
+            "average_jaccard": 0.34454902965363854,
+            "average_pts_within_thresh": 0.5223476297968397,
+            "occlusion_accuracy": 0.7836919592298981
+          }
+        }
+      },
+      {
+        "video": "lab-coat",
+        "scores": {
+          "tapir_default": {
+            "average_jaccard": 0.5681122813866031,
+            "average_pts_within_thresh": 0.6957377049180328,
+            "occlusion_accuracy": 0.8486956521739131
+          },
+          "confidence": {
+            "average_jaccard": 0.5733791204597989,
+            "average_pts_within_thresh": 0.6957377049180328,
+            "occlusion_accuracy": 0.9069565217391304
+          },
+          "memory": {
+            "average_jaccard": 0.5708129129654023,
+            "average_pts_within_thresh": 0.6957377049180328,
+            "occlusion_accuracy": 0.9026086956521739
+          }
+        }
+      },
+      {
+        "video": "bmx-trees",
+        "scores": {
+          "tapir_default": {
+            "average_jaccard": 0.45510839395312697,
+            "average_pts_within_thresh": 0.652428810720268,
+            "occlusion_accuracy": 0.7398843930635838
+          },
+          "confidence": {
+            "average_jaccard": 0.4489484192247195,
+            "average_pts_within_thresh": 0.652428810720268,
+            "occlusion_accuracy": 0.743037309511298
+          },
+          "memory": {
+            "average_jaccard": 0.44609639004976354,
+            "average_pts_within_thresh": 0.652428810720268,
+            "occlusion_accuracy": 0.7419863373620599
+          }
+        }
+      },
+      {
+        "video": "libby",
+        "scores": {
+          "tapir_default": {
+            "average_jaccard": 0.2993322071211192,
+            "average_pts_within_thresh": 0.4344827586206897,
+            "occlusion_accuracy": 0.6604215456674473
+          },
+          "confidence": {
+            "average_jaccard": 0.2939675964927088,
+            "average_pts_within_thresh": 0.4344827586206897,
+            "occlusion_accuracy": 0.6697892271662763
+          },
+          "memory": {
+            "average_jaccard": 0.2939675964927088,
+            "average_pts_within_thresh": 0.4344827586206897,
+            "occlusion_accuracy": 0.6697892271662763
+          }
+        }
+      },
+      {
+        "video": "mbike-trick",
+        "scores": {
+          "tapir_default": {
+            "average_jaccard": 0.5558979271337179,
+            "average_pts_within_thresh": 0.704005252790545,
+            "occlusion_accuracy": 0.8492307692307692
+          },
+          "confidence": {
+            "average_jaccard": 0.5543102578998341,
+            "average_pts_within_thresh": 0.704005252790545,
+            "occlusion_accuracy": 0.8507692307692307
+          },
+          "memory": {
+            "average_jaccard": 0.5527247220990594,
+            "average_pts_within_thresh": 0.704005252790545,
+            "occlusion_accuracy": 0.8507692307692307
+          }
+        }
+      },
+      {
+        "video": "loading",
+        "scores": {
+          "tapir_default": {
+            "average_jaccard": 0.6360642122123087,
+            "average_pts_within_thresh": 0.7501513622603431,
+            "occlusion_accuracy": 0.9622641509433962
+          },
+          "confidence": {
+            "average_jaccard": 0.6340688043832612,
+            "average_pts_within_thresh": 0.7501513622603431,
+            "occlusion_accuracy": 0.9631217838765008
+          },
+          "memory": {
+            "average_jaccard": 0.6340688043832612,
+            "average_pts_within_thresh": 0.7501513622603431,
+            "occlusion_accuracy": 0.9631217838765008
+          }
+        }
+      }
+    ]
+  },
+  "table": {
+    "Original CPU tracker": {
+      "average_jaccard": 0.368582728234419,
+      "average_pts_within_thresh": 0.498155016028925,
+      "occlusion_accuracy": 0.7127217642449978
+    },
+    "Original CPU tracker plus prior DAVIS visibility blend": {
+      "average_jaccard": 0.37264593151234693,
+      "average_pts_within_thresh": 0.498155016028925,
+      "occlusion_accuracy": 0.7133561522194876
+    },
+    "Frozen online BootsTAPIR": {
+      "average_jaccard": 0.5641467598287063,
+      "average_pts_within_thresh": 0.6955073298137967,
+      "occlusion_accuracy": 0.8481061574889046
+    },
+    "BootsTAPIR + tuned confidence threshold": {
+      "average_jaccard": 0.5641467598287063,
+      "average_pts_within_thresh": 0.6955073298137967,
+      "occlusion_accuracy": 0.8481061574889046
+    },
+    "BootsTAPIR + tuned appearance blend": {
+      "average_jaccard": 0.564429218726117,
+      "average_pts_within_thresh": 0.6955073298137967,
+      "occlusion_accuracy": 0.8479367036372488
+    },
+    "BootsTAPIR + learned calibration (no appearance)": {
+      "average_jaccard": 0.5639542331922806,
+      "average_pts_within_thresh": 0.6955073298137967,
+      "occlusion_accuracy": 0.8603819255484491
+    },
+    "BootsTAPIR + learned calibration (with appearance)": {
+      "average_jaccard": 0.5628738972107357,
+      "average_pts_within_thresh": 0.6955073298137967,
+      "occlusion_accuracy": 0.8592539757583015
+    }
+  },
+  "public_tracker_delta_vs_original_ci95": [
+    0.15257310418476763,
+    0.23875660822733438
+  ]
+}
