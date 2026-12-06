@@ -19,6 +19,7 @@ class TestVerifiedAnchor(unittest.TestCase):
     def test_excludes_underlying_scene_even_with_different_recording_suffix(self):
         self.assertEqual(group_id("scene_d78_0318_3rd"),group_id("scene_d78_ego1"))
         self.assertEqual(group_id("ani12_new_f"),group_id("anima12_3rd"))
+        self.assertEqual(group_id("egobody_egocentric"),group_id("egobody_3rd"))
 
     def test_confirms_matching_observation_not_distractor_and_is_prefix_causal(self):
         rng=np.random.default_rng(17)

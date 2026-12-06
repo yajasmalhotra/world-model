@@ -105,12 +105,16 @@ def replay(direct,query,eligible,accept,strata,*,seed=None):
     rng=np.random.default_rng(seed)
     anchor=np.zeros((n,2),dtype=np.float32)
     result=np.zeros_like(direct)
+    stamp=np.full((n,length),-1,dtype=int)
+    last_write=np.full(n,-1,dtype=int)
     for t in range(length):
         write=eligible[:,t] if seed is None else choose_placebo(eligible[:,t],accept[:,t],strata[:,t],rng)
         write=write|(t==tquery)
         anchor[write]=direct[write,t]
+        last_write[write]=t
+        stamp[:,t]=last_write
         result[:,t]=anchor
-    return result
+    return result,stamp
 
 
 def camera_baseline(frames,direct,occ,query):
@@ -146,9 +150,10 @@ def visit(frames,query,target,valid,vis,cache=None,causal=False,audit=False):
         return row
     j,begin,t=np.array(cand).T
     cam=camera_baseline(frames,direct,occ,query)
-    all_eligible=replay(direct,query,eligible,accept,strata)
-    losses=np.stack([err(replay(direct,query,eligible,accept,strata,seed=s),j,t)
-                     for s in range(CONTROL_TRIALS)])
+    all_eligible,all_stamp=replay(direct,query,eligible,accept,strata)
+    placebo=[replay(direct,query,eligible,accept,strata,seed=s) for s in range(CONTROL_TRIALS)]
+    losses=np.stack([err(pos,j,t) for pos,_ in placebo])
+    placebo_stamps=np.stack([written[j,t] for _,written in placebo])
     errors=np.array([err(direct,j,t),err(cam,j,t),err(predicted,j,t),losses.mean(0),err(all_eligible,j,t)])
     last=np.maximum.accumulate(np.where(~occ,np.arange(occ.shape[-1])[None],-1),axis=1)
     stale=t-last[j,t]>8
@@ -159,13 +164,16 @@ def visit(frames,query,target,valid,vis,cache=None,causal=False,audit=False):
                onset_verified=float(err(predicted,j,onset).sum()),
                control_errors=losses.sum(axis=1,dtype=np.float64).tolist(),
                h8_changed=int((np.linalg.norm(predicted[j,t]-direct[j,t],axis=-1)>1e-4).sum()),
-               h8_mean_saved_age=float((t-stamp[j,t]).mean()),
+               h8_age_sum=[int((t-last[j,t]).sum()),int((t-stamp[j,t]).sum()),
+                           float((t[None]-placebo_stamps).mean(axis=0).sum()),int((t-all_stamp[j,t]).sum())],
+               h8_old_query_only=int((stamp[j,t]==query[j,0]).sum()),
+               h8_old_query_only_when_eligible=int(((stamp[j,t]==query[j,0])&np.maximum.accumulate(eligible,axis=1)[j,t]).sum()),
                stale_origin_age_sum=int((onset[stale]-last[j[stale],onset[stale]]).sum()))
     return row
 
 
 def group_id(name):
-    name=protocol.source_id(name)
+    name=protocol.source_id(re.sub(r"_(?:ego|exo)centric$", "", name.lower()))
     stem=re.match(r"^(scene_[a-z]\d+|seminar_g\d+|r\d+|ani(?:ma)?\d+)(?:_|$)",name)
     if not stem:
         return name
@@ -192,7 +200,8 @@ def summarize(rows):
         groups[source]=dict(cases=n,macro=(np.sum([r["errors"] for r in rr],axis=0)/n).tolist(),
                             per_seed=(np.sum([r["control_errors"] for r in rr],axis=0)/n).tolist(),
                             onset_direct=sum(r["onset_direct"] for r in rr)/n,
-                            onset_verified=sum(r["onset_verified"] for r in rr)/n)
+                            onset_verified=sum(r["onset_verified"] for r in rr)/n,
+                            h8_ages=(np.sum([r["h8_age_sum"] for r in rr],axis=0)/n).tolist())
     macro=np.mean([r["macro"] for r in groups.values()],axis=0)
     error_by_seed=np.mean([r["per_seed"] for r in groups.values()],axis=0)
     paired=np.array([g["macro"][0]-g["macro"][2] for g in groups.values()])
@@ -203,8 +212,11 @@ def summarize(rows):
                 source_macro=macro.tolist(),per_seed_source_macro=error_by_seed.tolist(),
                 paired_source_bootstrap_improvement_vs_screen_hold=ci.tolist(),
                 runtime_ratio=(base_s+gate_s)/base_s,
+                h8_age_source_macro=np.mean([g["h8_ages"] for g in groups.values()],axis=0).tolist(),
+                h8_age_order=["screen_hold","verified_write","write_matched_random","all_eligible"],
                 pooled_counts={k:sum(r.get(k,0) for r in rows) for k in
-                               ("candidates","writes","stale_n","h8_changed","stale_origin_age_sum")},
+                               ("candidates","writes","stale_n","h8_changed","stale_origin_age_sum",
+                                "h8_old_query_only","h8_old_query_only_when_eligible")},
                 rows=rows)
 
 

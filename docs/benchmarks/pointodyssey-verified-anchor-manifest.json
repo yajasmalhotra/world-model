@@ -1,0 +1,21 @@
+{
+  "sha256": "ed3dcac39968c08a220a3bf31d566d7a528d3cb0b8081b263d692e11a652d4f3",
+  "bytes": 20399261433,
+  "scenes": {
+    "scene_recording_20210910_S05_S06_0_ego1": 321,
+    "scene_d78_ego1": 321,
+    "r1_new_f": 321,
+    "egobody_3rd": 321,
+    "ani1_new_f": 321,
+    "cnb_dlab_0215_ego2": 321,
+    "r1_new_": 321,
+    "ani10_new_f": 321,
+    "ani14_new_f": 321,
+    "scene_d78_ego2": 321,
+    "scene_d78_3rd": 321,
+    "ani16_new_": 321,
+    "ani3_new_": 321,
+    "cnb_dlab_0225_ego2": 321,
+    "ani1_new_": 321
+  }
+}
