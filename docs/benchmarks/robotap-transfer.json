@@ -1,0 +1,82 @@
+{
+  "videos": 265,
+  "queries": 11592,
+  "split_complete": 5,
+  "rd_durations": [
+    1,
+    4,
+    16,
+    64,
+    256
+  ],
+  "rd_counts": [
+    5977,
+    5706,
+    4418,
+    1892,
+    105
+  ],
+  "rd_videos": [
+    260,
+    259,
+    252,
+    197,
+    15
+  ],
+  "scores": {
+    "screen_baseline": {
+      "average_jaccard": 0.44460050491533215,
+      "average_pts_within_thresh": 0.6214281623853151,
+      "occlusion_accuracy": 0.7476800097502875
+    },
+    "screen_color@0.42": {
+      "average_jaccard": 0.4640229908524935,
+      "average_pts_within_thresh": 0.6214281623853151,
+      "occlusion_accuracy": 0.7463280317684777
+    }
+  },
+  "rd_by_duration": {
+    "screen_baseline": [
+      0.13625253701523224,
+      0.13475182252382717,
+      0.12197210173755407,
+      0.09226555999295932,
+      0.025807130112472612
+    ],
+    "screen_color@0.42": [
+      0.12663470857200743,
+      0.12466904638283194,
+      0.11580602713872809,
+      0.09039961490895022,
+      0.039081831067768594
+    ]
+  },
+  "aj_delta_ci95": [
+    0.011148662517054653,
+    0.027997883674301706
+  ],
+  "rd": {
+    "screen_baseline": 0.12784654951741098,
+    "screen_color@0.42": 0.11809052726030249
+  },
+  "exploratory_views": {
+    "wrist_camera_name": {
+      "clips": 82,
+      "aj_delta": -0.03491291721976324,
+      "aj_gain": 21,
+      "aj_loss": 61
+    },
+    "other_camera_name": {
+      "clips": 183,
+      "aj_delta": 0.043769497187805116,
+      "aj_gain": 131,
+      "aj_loss": 52
+    }
+  },
+  "prefix_cluster_delta_ci95": [
+    0.012291657903638576,
+    0.025990884464757065
+  ],
+  "archive_generation": "1693927735577112",
+  "scorer_sha256": "90cd01e53e23f6d489d3a6cd840cfd93fed4c1a6f4a0dfd373933cc164f0e570"
+}
