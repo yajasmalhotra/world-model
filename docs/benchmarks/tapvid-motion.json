@@ -1,0 +1,118 @@
+{
+  "DAVIS": {
+    "videos": 30,
+    "queries": 650,
+    "mean": {
+      "screen_hold": {
+        "occlusion_accuracy": 0.700269476906396,
+        "pts_within_1": 0.2344375875937182,
+        "jaccard_1": 0.15725850070736289,
+        "pts_within_2": 0.37045060876979247,
+        "jaccard_2": 0.27068300585002114,
+        "pts_within_4": 0.5004911433188355,
+        "jaccard_4": 0.3884911266853122,
+        "pts_within_8": 0.6169093593406062,
+        "jaccard_8": 0.48623963177485696,
+        "pts_within_16": 0.7104965671643827,
+        "jaccard_16": 0.5409968707816741,
+        "average_jaccard": 0.36873382715984543,
+        "average_pts_within_thresh": 0.4865570532374671
+      },
+      "camera_hold": {
+        "occlusion_accuracy": 0.6972551783685497,
+        "pts_within_1": 0.24094265212809737,
+        "jaccard_1": 0.15780094188570357,
+        "pts_within_2": 0.3825028326061917,
+        "jaccard_2": 0.2720106844721591,
+        "pts_within_4": 0.5232093909122506,
+        "jaccard_4": 0.389960337417909,
+        "pts_within_8": 0.6352079593918313,
+        "jaccard_8": 0.4876593672621766,
+        "pts_within_16": 0.7097513871876251,
+        "jaccard_16": 0.5415275430717513,
+        "average_jaccard": 0.3697917748219399,
+        "average_pts_within_thresh": 0.49832284444519914
+      },
+      "camera_damped": {
+        "occlusion_accuracy": 0.6979128624248464,
+        "pts_within_1": 0.2415062795509472,
+        "jaccard_1": 0.15766621005892578,
+        "pts_within_2": 0.3839039846785571,
+        "jaccard_2": 0.2718185617893882,
+        "pts_within_4": 0.5227010659734065,
+        "jaccard_4": 0.389881573574833,
+        "pts_within_8": 0.6393676847926535,
+        "jaccard_8": 0.48747285786832834,
+        "pts_within_16": 0.7242084105093245,
+        "jaccard_16": 0.5422137480155501,
+        "average_jaccard": 0.3698105902614051,
+        "average_pts_within_thresh": 0.5023374851009778
+      }
+    },
+    "camera_damped_vs_screen_hold_aj_delta_ci95": [
+      -0.0026834058905914294,
+      0.006251964419605823
+    ],
+    "metric_source_sha256": "90cd01e53e23f6d489d3a6cd840cfd93fed4c1a6f4a0dfd373933cc164f0e570",
+    "query_mode": "first",
+    "archive_sha256": "60eb6239c57a9877900c269d14637c2b6eece8fa280f59e4592324c6392031b6"
+  },
+  "RGB-Stacking": {
+    "videos": 50,
+    "queries": 1498,
+    "mean": {
+      "screen_hold": {
+        "occlusion_accuracy": 0.4009783008872006,
+        "pts_within_1": 0.5832134307904427,
+        "jaccard_1": 0.12050104868881452,
+        "pts_within_2": 0.6562733498641333,
+        "jaccard_2": 0.15253515695640338,
+        "pts_within_4": 0.7313874803936044,
+        "jaccard_4": 0.18881059590258814,
+        "pts_within_8": 0.7829727616708176,
+        "jaccard_8": 0.2169914549271946,
+        "pts_within_16": 0.8361704074986305,
+        "jaccard_16": 0.24181478710135307,
+        "average_jaccard": 0.18413060871527076,
+        "average_pts_within_thresh": 0.7180034860435256
+      },
+      "camera_hold": {
+        "occlusion_accuracy": 0.39888765392701936,
+        "pts_within_1": 0.17204751253461306,
+        "jaccard_1": 0.1212057794037485,
+        "pts_within_2": 0.22506373994028006,
+        "jaccard_2": 0.15279441488239975,
+        "pts_within_4": 0.2978888213605505,
+        "jaccard_4": 0.1897305101166108,
+        "pts_within_8": 0.3913939597741499,
+        "jaccard_8": 0.21916495827986313,
+        "pts_within_16": 0.5418677208043756,
+        "jaccard_16": 0.24291375681282004,
+        "average_jaccard": 0.18516188389908844,
+        "average_pts_within_thresh": 0.3256523508827938
+      },
+      "camera_damped": {
+        "occlusion_accuracy": 0.3957700556103667,
+        "pts_within_1": 0.17170926951723559,
+        "jaccard_1": 0.12101332587938965,
+        "pts_within_2": 0.22478217905979408,
+        "jaccard_2": 0.15309160617975348,
+        "pts_within_4": 0.29707038850915973,
+        "jaccard_4": 0.18979576986616387,
+        "pts_within_8": 0.38908664815743477,
+        "jaccard_8": 0.21749928607592736,
+        "pts_within_16": 0.5422632140249124,
+        "jaccard_16": 0.24022808037753385,
+        "average_jaccard": 0.18432561367575365,
+        "average_pts_within_thresh": 0.32498233985370734
+      }
+    },
+    "camera_damped_vs_screen_hold_aj_delta_ci95": [
+      -0.0031577808146388366,
+      0.0035961379705156246
+    ],
+    "metric_source_sha256": "90cd01e53e23f6d489d3a6cd840cfd93fed4c1a6f4a0dfd373933cc164f0e570",
+    "query_mode": "first",
+    "archive_sha256": "ba0cec640deb65ab510bc3920cdaf8b7a2e756fce9fb339199c557ade436b0cc"
+  }
+}
